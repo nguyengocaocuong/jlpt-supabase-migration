@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>JLPT N1 MP3 Downloader</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>JLPT N1 — Tải MP3 nghe (Moodle)</h1>
+  <p class="hint">Mở trang <b>làm bài</b> của 1 kỳ nghe trên luyenthitiengnhat.edu.vn (đã đăng nhập), rồi bấm <b>Quét trang này</b>. Extension chỉ tải file mp3 trên trang đó, đặt tên đúng quy ước để ghép vào web luyện thi.</p>
+
+  <div class="row">
+    <button id="scanBtn">Quét trang này</button>
+    <span id="status" class="status"></span>
+  </div>
+
+  <div id="sessionBox" class="hidden">
+    <label>Kỳ thi (tự nhận từ quiz, sửa tay nếu sai):
+      <select id="sessionSelect"></select>
+    </label>
+    <div id="expected" class="hint"></div>
+  </div>
+
+  <div id="resultBox" class="hidden">
+    <p id="summary"></p>
+    <table>
+      <thead><tr><th>File gốc (Moodle)</th><th>Tải về thành</th><th>Câu hỏi</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="row">
+      <button id="downloadBtn" class="primary">Tải tất cả về</button>
+      <button id="manifestBtn">Tải manifest JSON</button>
+    </div>
+    <p id="progress" class="status"></p>
+    <p id="warn" class="warn"></p>
+  </div>
+
+  <p class="hint">File tải về: <code>Downloads/JLPT-N1-listening/&lt;kỳ&gt;/l…mp3</code> — copy cả thư mục <code>&lt;kỳ&gt;</code> vào <code>app/public/audio/listening/</code> là xong, không cần đổi tên. Xem <code>README.md</code> kèm theo để biết cách ghép và các trường hợp đặc biệt (P5, file trùng tên, kỳ thiếu file).</p>
+  <script src="sessions.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
