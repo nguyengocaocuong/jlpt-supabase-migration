@@ -1,0 +1,1083 @@
+{
+  "id": "N2-2013-07",
+  "session": "2013-07",
+  "level": "N2",
+  "title": "JLPT N2 — 2013年7月",
+  "exam_date": "2013-07-01",
+  "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201307/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu). Q33 trên trang hiển thị tiền tố lạ \"33.Y\" trước câu — stem giữ sạch, không kèm tiền tố.",
+  "images": null,
+  "meta": {
+    "timeMinutes": null
+  },
+  "sections": [
+    {
+      "id": "language",
+      "name": "言語知識",
+      "nameVi": "Kiến thức ngôn ngữ",
+      "timeMinutes": null,
+      "images": null,
+      "meta": {},
+      "parts": [
+        {
+          "id": "p1",
+          "title": "問題1",
+          "type": null,
+          "instruction": "問題1 ＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn cách đọc đúng nhất của từ được gạch dưới。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q1",
+              "number": "1",
+              "stem": "新聞を読めば、［世の中］の動きを知ることができる。",
+              "target": null,
+              "options": [
+                "よのなか",
+                "せのなか",
+                "ようのなか",
+                "せいのなか"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Đọc báo thì có thể biết được động tĩnh của xã hội (世の中, よのなか). Đáp án đúng là よのなか: 世 đọc よ, 中 đọc なか, đây là cách đọc quen dùng (熟字訓) của từ 世の中, nghĩa là xã hội, đời sống xung quanh. せのなか sai vì 世 không đọc せ trong từ này. ようのなか sai vì 世 không đọc よう ở đây (よう là âm Hán của 世 trong 世間 せけん thì khác). せいのなか sai vì ghép âm Hán せい của 世 với なか, không phải cách đọc của từ ghép này. Dễ nhầm: 世間 (せけん, xã hội) và 世の中 (よのなか) đều chỉ xã hội nhưng cách đọc khác nhau, cần học thuộc từng từ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q2",
+              "number": "2",
+              "stem": "新入生をサークルに［勧誘］した。",
+              "target": null,
+              "options": [
+                "かんゆ",
+                "かんげい",
+                "かんゆう",
+                "かんげ"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Tôi đã rủ (mời) sinh viên mới vào câu lạc bộ. 勧誘 (かんゆう) nghĩa là rủ rê, mời gọi ai tham gia tổ chức, câu lạc bộ; đọc かんゆう, trong đó 誘 đọc ゆう (âm Hán). かんゆ sai vì thiếu trường âm う ở cuối, không phải cách đọc hoàn chỉnh của 誘. かんげい sai vì đó là cách đọc của 歓迎 (かんげい, hoan nghênh), một từ khác hẳn, nghĩa là chào đón nồng nhiệt. かんげ sai vì ghép 勧 (かん) với âm げ không tồn tại trong từ này. Dễ nhầm: 勧誘 (rủ vào nhóm) với 歓迎 (chào đón) và 勧める (すすめる, khuyên), đều có chữ 勧 nhưng nghĩa và cách đọc khác nhau.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q3",
+              "number": "3",
+              "stem": "当日必要な資料などについても［改］めてご連絡します。",
+              "target": null,
+              "options": [
+                "たしかめて",
+                "あらためて",
+                "まとめて",
+                "ふくめて"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Về các tài liệu cần thiết trong ngày hôm đó, chúng tôi sẽ liên lạc lại với quý vị sau. 改めて (あらためて) nghĩa là một lần nữa, lại một lần nữa, làm lại từ đầu; ở đây là sẽ liên lạc lại sau. たしかめて sai vì đó là 確かめて (xác nhận), nghĩa không hợp: câu nói về việc liên lạc lại, không phải xác nhận tài liệu. まとめて sai vì 纏めて nghĩa là gộp lại, tổng hợp lại, không hợp ngữ cảnh liên lạc. ふくめて sai vì 含めて nghĩa là bao gồm cả, cũng không hợp. Lưu ý: 改めて còn dùng trong 改めてお礼を申し上げます (xin cảm ơn một lần nữa), và dễ nhầm với 新たに (あらたに, một cách mới).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q4",
+              "number": "4",
+              "stem": "海外市場に進出するために販売部門を［拡充］した。",
+              "target": null,
+              "options": [
+                "こうじゅ",
+                "かくじゅ",
+                "こうじゅう",
+                "かくじゅう"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Để tiến ra thị trường nước ngoài, công ty đã mở rộng (tăng cường) bộ phận bán hàng. 拡充 (かくじゅう) nghĩa là mở rộng, tăng cường quy mô; 拡 đọc かく, 充 đọc じゅう. こうじゅ sai vì 拡 không đọc こう. かくじゅ sai vì 充 không đọc ngắn じゅ trong từ này mà là じゅう (trường âm). こうじゅう sai vì 拡 không đọc こう. Dễ nhầm: 拡充 (mở rộng tổ chức, quy mô) với 拡大 (かくだい, mở rộng nói chung) và 拡散 (かくさん, lan rộng); trong đó 充 còn gặp trong 充実 (じゅうじつ, đầy đủ, sung túc).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q5",
+              "number": "5",
+              "stem": "教師は生徒の［模範］となるような行動をとるべきだ。",
+              "target": null,
+              "options": [
+                "もうほん",
+                "もうはん",
+                "もほん",
+                "もはん"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Giáo viên nên có hành động sao cho trở thành tấm gương (模範, もはん) cho học sinh. 模範 nghĩa là mẫu mực, tấm gương; đọc もはん, 模 đọc も, 範 đọc はん. もうほん sai vì 模 không đọc もう và 範 không đọc ほん ở đây. もうはん sai vì 模 không đọc もう. もほん sai vì 範 không đọc ほん. Dễ nhầm: 模範 (tấm gương) với 模様 (もよう, hoa văn, tình hình) và 模倣 (もほう, bắt chước); chữ 範 còn gặp trong 範囲 (はんい, phạm vi) nhưng đọc はん chứ không phải ほん.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "title": "問題2",
+          "type": null,
+          "instruction": "問題2 ＿＿＿の言葉を漢字で書く時、最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn cách viết Hán tự đúng nhất。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q6",
+              "number": "6",
+              "stem": "食費をこれ以上［けずる］ことはできない。",
+              "target": null,
+              "options": [
+                "縮る",
+                "減る",
+                "略る",
+                "削る"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Không thể cắt giảm chi phí ăn uống hơn nữa. 削る (けずる) nghĩa là gọt, cắt giảm, bào mòn; 食費を削る là cách nói quen thuộc chỉ cắt giảm chi phí ăn uống. 縮る không phải cách viết đúng: 縮む (ちぢむ) nghĩa là co lại, không dùng với けずる. 減る (へる) đọc khác (へる, giảm) và là nội động từ chỉ số lượng tự giảm, không phải tha động từ けずる. 略る sai vì 略す (りゃくす) nghĩa là lược bỏ, rút gọn, đọc りゃく chứ không phải けず. Dễ nhầm: 削る (cắt giảm chi phí) với 減らす (へらす, làm giảm) và 節約する (せつやくする, tiết kiệm).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q7",
+              "number": "7",
+              "stem": "今学期の［こうぎ］は来週までです。",
+              "target": null,
+              "options": [
+                "構義",
+                "講議",
+                "講義",
+                "構議"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Các buổi giảng (講義, こうぎ) của học kỳ này kéo dài đến tuần sau. 講義 nghĩa là bài giảng ở trường đại học; 講 là giảng, 義 là nghĩa. 構義 sai vì 構 (かまえる, cấu tạo) không dùng trong từ chỉ bài giảng. 講議 sai vì 議 (nghị luận, bàn bạc) không hợp: bài giảng là 講義 chứ không phải bàn bạc. 構議 sai cả hai chữ. Dễ nhầm: 講義 (bài giảng) với 講演 (こうえん, bài diễn thuyết) và 講座 (こうざ, khóa học); chữ 講 còn gặp trong 講師 (こうし, giảng viên).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q8",
+              "number": "8",
+              "stem": "いつのまにか看板が［かたむい］ていた。",
+              "target": null,
+              "options": [
+                "傾いて",
+                "頃いて",
+                "倒いて",
+                "到いて"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Không biết từ lúc nào tấm biển quảng cáo đã nghiêng đi. 傾く (かたむく) nghĩa là nghiêng, ngả; 看板が傾く là cách nói tự nhiên. 頃いて sai vì 頃 (ころ, khoảng thời gian) không có nghĩa nghiêng và không đọc かたむ. 倒いて sai vì 倒れる (たおれる) nghĩa là đổ, ngã hẳn, khác với nghiêng dần; hơn nữa 倒 không đọc かたむ. 到いて sai vì 到 (đến, tới) không liên quan đến nghiêng. Dễ nhầm: 傾く (nghiêng) với 倒れる (đổ ngã) và 曲がる (まがる, cong); 傾く còn dùng trong 心が傾く (lòng nghiêng về phía nào).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q9",
+              "number": "9",
+              "stem": "自分に与えられた役割をしっかり［はたす］つもりだ。",
+              "target": null,
+              "options": [
+                "果たす",
+                "務たす",
+                "担たす",
+                "任たす"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Tôi dự định sẽ hoàn thành tốt vai trò được giao cho mình. 果たす (はたす) nghĩa là hoàn thành, thực hiện (vai trò, nhiệm vụ, lời hứa); 役割を果たす là collocation quen thuộc. 務たす sai vì 務める (つとめる, đảm nhiệm) có nghĩa gần nhưng không đọc はたす và không viết như vậy. 担たす sai vì 担う (になう, gánh vác) cũng không đọc はたす. 任たす sai vì 任せる (まかせる, giao phó) nghĩa khác và không đọc はたす. Dễ nhầm: 果たす (hoàn thành nhiệm vụ) với 務める (đảm nhiệm chức vụ) và 担う (gánh vác trách nhiệm); cả ba đều đi với 役割 nhưng động từ khác nhau.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q10",
+              "number": "10",
+              "stem": "今度は田中さんも［しょうたい］するつもりです。",
+              "target": null,
+              "options": [
+                "招待",
+                "招介",
+                "紹介",
+                "紹待"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Lần này tôi cũng dự định sẽ mời anh Tanaka. 招待 (しょうたい) nghĩa là mời (khách đến dự tiệc, sự kiện); 招 là mời, 待 là chờ đón. 招介 sai vì 介 (giới thiệu, xen vào) không hợp với nghĩa mời khách. 紹介 (しょうかい) nghĩa là giới thiệu người này với người kia, không phải mời đến dự. 紹待 sai vì ghép 紹 (giới thiệu) với 待, không thành từ có nghĩa mời. Dễ nhầm: 招待する (mời đến dự) với 招く (まねく, mời) và 誘う (さそう, rủ); 招待 thường dùng cho tiệc, lễ trang trọng hơn 誘う.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "title": "問題3",
+          "type": null,
+          "instruction": "問題3 （　　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn từ điền vào chỗ trống thích hợp nhất。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q11",
+              "number": "11",
+              "stem": "初めて出た大会で（ ）決勝まで進むことができた。",
+              "target": null,
+              "options": [
+                "前",
+                "副",
+                "次",
+                "準"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Lần đầu tham gia giải đấu, tôi đã có thể tiến tới tận trận bán kết. Chữ cần điền là 準 (じゅん): 準決勝 (じゅんけっしょう) nghĩa là trận bán kết. 前 sai vì 前決勝 không phải từ có nghĩa. 副 sai vì 副 (phó, phụ) dùng trong 副会長 (phó hội trưởng) chứ không ghép với 決勝. 次 sai vì 次決勝 không phải từ; 次 chỉ thứ tự tiếp theo chứ không chỉ vòng bán kết. Dễ nhầm: 準決勝 (bán kết) với 決勝 (けっしょう, chung kết) và 準優勝 (じゅんゆうしょう, á quân); tiền tố 準 còn gặp trong 準会員 (hội viên dự bị).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q12",
+              "number": "12",
+              "stem": "このレストランは、いつも親子（ ）の客で込んでいる。",
+              "target": null,
+              "options": [
+                "添え",
+                "連れ",
+                "伴い",
+                "付き"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Nhà hàng này lúc nào cũng đông khách đi theo gia đình, cha mẹ dắt con theo. Chữ cần điền là 連れ (づれ): 親子連れ (おやこづれ) nghĩa là cha mẹ đi cùng con, khách đi theo dạng gia đình. 添え sai vì 添える (そえる, thêm vào, đính kèm) không dùng để chỉ người đi cùng. 伴い sai vì 伴う (ともなう, đi cùng) là động từ, dạng 連れ mới tạo thành danh từ ghép 親子連れ. 付き sai vì 付き (つき, kèm theo) không tạo thành từ 親子付き với nghĩa này. Dễ nhầm: 親子連れ với 家族連れ (かぞくづれ, cả gia đình đi cùng) và 子連れ (こづれ, dắt con theo); 連れる còn là động từ 連れる (つれる, dắt theo).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q13",
+              "number": "13",
+              "stem": "日当たりが悪いので、この部屋は昼でも（ ）暗い。",
+              "target": null,
+              "options": [
+                "浅",
+                "軽",
+                "薄",
+                "弱"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Vì ánh nắng kém nên phòng này dù ban ngày vẫn tối mờ mờ. Chữ cần điền là 薄 (うす): 薄暗い (うすぐらい) nghĩa là tối mờ, hơi tối, dùng cho ánh sáng yếu. 浅 sai vì 浅い (あさい, nông, cạn) chỉ độ sâu hoặc mức độ nhẹ, không ghép thành 浅暗い. 軽 sai vì 軽い (かるい, nhẹ) chỉ trọng lượng, không chỉ độ tối. 弱 sai vì 弱い (よわい, yếu) có thể nói 光が弱い (ánh sáng yếu) nhưng không tạo thành 弱暗い. Dễ nhầm: 薄暗い (tối mờ) với 真っ暗 (まっくら, tối đen) và 暗い (くらい, tối); 薄 còn gặp trong 薄い (mỏng, nhạt) như 色が薄い (màu nhạt).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q14",
+              "number": "14",
+              "stem": "子供が風邪（ ）なので、今日は学校を休ませることにした。",
+              "target": null,
+              "options": [
+                "気味",
+                "具合",
+                "寄り",
+                "向き"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Con bị cảm hơi hơi (có dấu hiệu cảm) nên hôm nay tôi quyết định cho con nghỉ học. Chữ cần điền là 気味 (ぎみ): 風邪気味 (かぜぎみ) nghĩa là hơi có dấu hiệu bị cảm, chớm cảm. 具合 sai vì 具合 (ぐあい, tình trạng sức khỏe) dùng trong 具合が悪い (không khỏe) chứ không ghép thành 風邪具合. 寄り sai vì 寄り (より, hơi nghiêng về) không dùng với bệnh. 向き sai vì 向き (むき, hướng, phù hợp với) không chỉ dấu hiệu bệnh. Dễ nhầm: 〜気味 (hơi có dấu hiệu, như 疲れ気味, hơi mệt) với 〜がち (dễ bị, như 病気がち, hay ốm) và 〜っぽい (có vẻ, như 子供っぽい).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q15",
+              "number": "15",
+              "stem": "食器（ ）は、この箱に詰めてください。",
+              "target": null,
+              "options": [
+                "型",
+                "種",
+                "属",
+                "類"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Xin hãy xếp đồ dùng ăn uống (bát đĩa) vào hộp này. Chữ cần điền là 類 (るい): 食器類 (しょっきるい) nghĩa là các loại đồ dùng ăn uống, nhóm đồ cùng loại. 型 sai vì 型 (かた, kiểu, khuôn mẫu) chỉ mẫu mã, không chỉ nhóm đồ vật. 種 sai vì 種 (しゅ, loại) có thể nói 種類 (しゅるい, chủng loại) nhưng 食器種 không phải từ quen dùng. 属 sai vì 属 (ぞく, thuộc về, họ) dùng trong 金属 (きんぞく, kim loại) chứ không ghép với 食器. Dễ nhầm: 〜類 (nhóm đồ cùng loại, như 文房具類) với 〜種 (loại, giống) và 〜型 (kiểu mẫu); 類 còn gặp trong 人類 (じんるい, nhân loại).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "title": "問題4",
+          "type": null,
+          "instruction": "問題4 （　　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn từ điền vào chỗ trống thích hợp nhất。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q16",
+              "number": "16",
+              "stem": "駅前を歩いていたら、テレビのリポーターに突然（ ）、インタビューを受けた。",
+              "target": null,
+              "options": [
+                "聞き取られて",
+                "呼び止められて",
+                "問い合わせられて",
+                "見分けられて"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Đang đi bộ trước ga thì tôi đột nhiên bị phóng viên truyền hình gọi lại và được phỏng vấn. Đáp án đúng là 呼び止められて (よびとめられて): 呼び止める nghĩa là gọi ai đang đi để giữ lại, đúng ngữ cảnh phóng viên chặn người đi đường để phỏng vấn. 聞き取られて sai vì 聞き取る (nghe và hiểu được) không hợp: không ai bị nghe hiểu rồi phỏng vấn. 問い合わせられて sai vì 問い合わせる (hỏi thăm, liên hệ hỏi) thường dùng khi liên hệ cơ quan, không phải chặn người đi đường. 見分けられて sai vì 見分ける (phân biệt bằng mắt) không hợp ngữ cảnh. Dễ nhầm: 呼び止める (gọi giữ lại) với 呼びかける (gọi, bắt chuyện) và 声をかける (bắt chuyện).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q17",
+              "number": "17",
+              "stem": "明日のハイキングは午前10時集合、午後4時（ ）の予定です。",
+              "target": null,
+              "options": [
+                "解散",
+                "解放",
+                "退出",
+                "退場"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Buổi đi bộ đường dài ngày mai tập trung lúc 10 giờ sáng, dự kiến giải tán lúc 4 giờ chiều. Đáp án đúng là 解散 (かいさん): 解散 nghĩa là giải tán (nhóm, đoàn) sau khi kết thúc hoạt động chung, đúng với chuyến đi tập thể. 解放 (かいほう) sai vì nghĩa là giải phóng, thả ra (tù nhân, khỏi ràng buộc), không dùng cho kết thúc chuyến đi. 退出 (たいしゅつ) sai vì nghĩa là rời khỏi phòng, hội trường, không dùng cho đoàn người giải tán. 退場 (たいじょう) sai vì nghĩa là rời khỏi sân khấu, sân vận động, cũng không hợp. Dễ nhầm: 解散 (giải tán đoàn) với 集合 (しゅうごう, tập trung) là cặp đối nghĩa trong chuyến đi tập thể.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q18",
+              "number": "18",
+              "stem": "司会をしてくれる人がいると、話し合いが（ ）進む。",
+              "target": null,
+              "options": [
+                "シンプルに",
+                "スムーズに",
+                "ソフトに",
+                "クリアに"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Nếu có người làm MC (dẫn chương trình) thì buổi thảo luận sẽ tiến triển trôi chảy. Đáp án đúng là スムーズに (su-mu-zu ni): スムーズ nghĩa là trôi chảy, suôn sẻ, đúng với việc thảo luận tiến triển thuận lợi. シンプルに sai vì シンプル nghĩa là đơn giản, không nói về mức độ trôi chảy của thảo luận. ソフトに sai vì ソフト nghĩa là mềm mại, nhẹ nhàng, không hợp với tiến triển của cuộc thảo luận. クリアに sai vì クリア nghĩa là rõ ràng, trong suốt, thường dùng cho âm thanh, hình ảnh rõ nét, không hợp ở đây. Dễ nhầm: スムーズに進む (tiến triển trôi chảy) với 円滑に (えんかつに, trôi chảy, trang trọng hơn).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q19",
+              "number": "19",
+              "stem": "転校する日はクラスのみんなと別れるのが（ ）、涙が止まらなかった。",
+              "target": null,
+              "options": [
+                "にくくて",
+                "つらくて",
+                "痛ましくて",
+                "重苦しくて"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Ngày chuyển trường, chia tay mọi người trong lớp thật đau lòng, nước mắt tôi không ngừng rơi. Đáp án đúng là つらくて: 辛い (つらい) nghĩa là đau khổ, buồn bã trong lòng, đúng với cảm xúc chia tay. にくくて sai vì 憎い (にくい, đáng ghét) chỉ sự căm ghét, không hợp với chia tay bạn bè. 痛ましくて sai vì 痛ましい (いたましい, đau thương, đáng thương) thường dùng khi chứng kiến cảnh thương tâm của người khác, không dùng cho nỗi buồn chia tay của chính mình. 重苦しくて sai vì 重苦しい (おもくるしい, nặng nề, u ám) chỉ không khí nặng nề, ngột ngạt, không hợp. Dễ nhầm: 辛い (đau lòng) với 悲しい (かなしい, buồn) và 苦しい (くるしい, khổ sở); 辛い nhấn mạnh sự chịu đựng khó khăn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q20",
+              "number": "20",
+              "stem": "自分のやったことがきちんと評価されると、仕事への（ ）も高まる。",
+              "target": null,
+              "options": [
+                "活気",
+                "根気",
+                "意図",
+                "意欲"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Khi việc mình làm được đánh giá đúng mức thì động lực (意欲, いよく) làm việc cũng tăng lên. Đáp án đúng là 意欲: 意欲 nghĩa là ý muốn, động lực, ham muốn làm việc gì, đúng với ngữ cảnh được đánh giá thì muốn làm việc hơn. 活気 (かっき) sai vì nghĩa là sức sống, không khí sôi nổi của nơi chốn, không phải động lực cá nhân. 根気 (こんき) sai vì nghĩa là sự kiên nhẫn, bền bỉ, không phải động lực tăng lên khi được khen. 意図 (いと) sai vì nghĩa là ý đồ, mục đích, không hợp: được đánh giá thì ý đồ không tăng lên. Dễ nhầm: 意欲 (động lực) với やる気 (động lực, khẩu ngữ) và 意志 (いし, ý chí); 意欲が高まる là collocation quen thuộc.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q21",
+              "number": "21",
+              "stem": "試験が近くなってきたので、アルバイトはやめて、勉強に（ ）することにした。",
+              "target": null,
+              "options": [
+                "特定",
+                "統一",
+                "専念",
+                "注目"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Vì kỳ thi đã đến gần nên tôi quyết định nghỉ làm thêm để chuyên tâm vào việc học. Đáp án đúng là 専念 (せんねん): 専念する nghĩa là chuyên tâm, dồn hết tâm sức vào một việc, đúng với 勉強に専念する. 特定 (とくてい) sai vì nghĩa là xác định cụ thể (đối tượng), không phải chuyên tâm. 統一 (とういつ) sai vì nghĩa là thống nhất, hợp nhất, không hợp với việc học. 注目 (ちゅうもく) sai vì 注目する nghĩa là chú ý, tập trung sự chú ý, nhưng 勉強に注目する không phải collocation tự nhiên; muốn nói chuyên tâm phải dùng 専念. Dễ nhầm: 専念する (chuyên tâm) với 集中する (しゅうちゅうする, tập trung) và 没頭する (ぼっとうする, say mê, đắm chìm).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q22",
+              "number": "22",
+              "stem": "卒業パーティーには、ちゃんとした（ ）で行ったほうがいいのかな。",
+              "target": null,
+              "options": [
+                "様子",
+                "容姿",
+                "外見",
+                "格好"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Đi dự tiệc tốt nghiệp thì nên đi với trang phục (格好, かっこう) chỉnh tề thì hơn nhỉ. Đáp án đúng là 格好: 格好 nghĩa là vẻ ngoài, trang phục, cách ăn mặc, đúng với ngữ cảnh chọn quần áo đi tiệc. 様子 (ようす) sai vì nghĩa là dáng vẻ, tình hình, trạng thái, không chỉ trang phục. 容姿 (ようし) sai vì nghĩa là dung mạo, ngoại hình bẩm sinh (khuôn mặt, vóc dáng), không phải quần áo mặc. 外見 (がいけん) sai vì nghĩa là bề ngoài nói chung, rộng hơn trang phục và không dùng trong câu hỏi nên mặc gì đi tiệc. Dễ nhầm: 格好 (trang phục, cách ăn mặc) với 服装 (ふくそう, trang phục, trang trọng hơn) và 身なり (みなり, cách ăn mặc).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "title": "問題5",
+          "type": null,
+          "instruction": "問題5 ＿＿＿の言葉に意味が最も近いものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn từ có nghĩa gần nhất với từ được gạch dưới。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q23",
+              "number": "23",
+              "stem": "できるだけ早く仕事を［済］ますようにします。",
+              "target": null,
+              "options": [
+                "覚える",
+                "終える",
+                "始める",
+                "教える"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Tôi sẽ cố gắng hoàn thành công việc càng sớm càng tốt. Từ gạch dưới là 済ます (すます): 済ます nghĩa là làm xong, hoàn thành việc gì; đáp án gần nghĩa nhất là 終える (おえる, kết thúc, làm xong). 覚える (おぼえる) sai vì nghĩa là nhớ, học thuộc, không liên quan đến hoàn thành. 始める (はじめる) sai vì nghĩa ngược lại: bắt đầu, không phải kết thúc. 教える (おしえる) sai vì nghĩa là dạy, chỉ bảo, không liên quan. Dễ nhầm: 済ます (làm xong việc) với 済む (すむ, xong, kết thúc, nội động từ) và 終わる (おわる, kết thúc); 済ます là tha động từ, chủ ngữ làm cho việc xong.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q24",
+              "number": "24",
+              "stem": "昨日のあの人の態度は［あいまい］だった。",
+              "target": null,
+              "options": [
+                "ていねいだった",
+                "はっきりしなかった",
+                "りっぱだった",
+                "なさけなかった"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Thái độ của người đó hôm qua thật mơ hồ, không rõ ràng. あいまい (曖昧) nghĩa là mơ hồ, không rõ ràng; đáp án gần nghĩa nhất là はっきりしなかった (không rõ ràng). ていねいだった sai vì 丁寧 (ていねい, lịch sự, cẩn thận) chỉ thái độ lễ phép, không phải mơ hồ. りっぱだった sai vì 立派 (りっぱ, xuất sắc, đáng nể) chỉ sự tốt đẹp, không liên quan. なさけなかった sai vì 情けない (なさけない, đáng thương, thảm hại) chỉ sự đáng thất vọng, không phải mơ hồ. Dễ nhầm: あいまい (mơ hồ) với はっきりしない (không rõ ràng) là cặp gần nghĩa; trái nghĩa là 明確 (めいかく, rõ ràng).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q25",
+              "number": "25",
+              "stem": "昨日、学校で［思いがけない］出来事があった。",
+              "target": null,
+              "options": [
+                "おもしろい",
+                "悲しい",
+                "意外な",
+                "ふしぎな"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Hôm qua ở trường đã xảy ra một chuyện bất ngờ. 思いがけない (おもいがけない) nghĩa là không ngờ tới, bất ngờ; đáp án gần nghĩa nhất là 意外な (いがいな, bất ngờ, ngoài dự đoán). おもしろい sai vì nghĩa là thú vị, hài hước, không phải bất ngờ. 悲しい (かなしい) sai vì nghĩa là buồn, chỉ cảm xúc, không phải tính bất ngờ. ふしぎな sai vì 不思議な (ふしぎな, kỳ lạ, bí ẩn) chỉ sự khó hiểu, khác với bất ngờ ngoài dự đoán. Dễ nhầm: 思いがけない với 予想外 (よそうがい, ngoài dự đoán) và 突然 (とつぜん, đột ngột); 思いがけない nhấn mạnh điều không hề nghĩ tới.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q26",
+              "number": "26",
+              "stem": "彼は大学を卒業した後、［みずから］会社を立ち上げる。",
+              "target": null,
+              "options": [
+                "自分で",
+                "すぐに",
+                "仲間と",
+                "しばらくして"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Sau khi tốt nghiệp đại học, anh ấy tự mình thành lập công ty. みずから (自ら) nghĩa là tự mình, đích thân; đáp án gần nghĩa nhất là 自分で (じぶんで, tự mình). すぐに sai vì nghĩa là ngay lập tức, chỉ thời gian, không phải tự mình làm. 仲間と sai vì nghĩa là cùng với bạn bè, ngược với tự mình làm. しばらくして sai vì nghĩa là sau một lúc, chỉ thời gian trôi qua, không liên quan. Dễ nhầm: 自ら (tự mình, trang trọng) với 自分で (tự mình, thông thường) và 自分自身 (bản thân mình); 自ら còn dùng trong 自ら進んで (tự nguyện tiến lên).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q27",
+              "number": "27",
+              "stem": "もう全員［そろい］ましたか。",
+              "target": null,
+              "options": [
+                "集まりました",
+                "訪ねました",
+                "出発しました",
+                "案内しました"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Mọi người đã tập hợp đủ chưa ạ? そろう (揃う) nghĩa là tập hợp đầy đủ, đủ mặt; đáp án gần nghĩa nhất là 集まりました (あつまりました, đã tập hợp). 訪ねました sai vì 訪ねる (たずねる, thăm hỏi, đến thăm) không phải tập hợp. 出発しました sai vì 出発する (xuất phát) là rời đi, ngược với tập hợp lại. 案内しました sai vì 案内する (hướng dẫn, dẫn đường) không liên quan. Dễ nhầm: 揃う (đủ mặt, nội động từ) với 揃える (そろえる, chuẩn bị đầy đủ, tha động từ) và 集まる (あつまる, tụ tập); 全員そろう là collocation quen thuộc.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "title": "問題6",
+          "type": null,
+          "instruction": "問題6 次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn câu dùng từ đã cho đúng nhất。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q28",
+              "number": "28",
+              "stem": "［掲示］",
+              "target": null,
+              "options": [
+                "山田氏は有名な科学者で、いくつもの本に研究論文を掲示している。",
+                "テレビでよく掲示されている洗剤が安くなっていたので、試しに買ってみた。",
+                "最近は名刺に自分の写真を掲示しているビジネスマンも多い。",
+                "マンションの入り口に、水道工事のお知らせが掲示されていた。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch từ cần xét: 掲示 (けいじ) nghĩa là niêm yết, dán thông báo lên bảng để mọi người cùng xem. Câu đúng: Ở lối vào chung cư có dán thông báo về công trình nước — お知らせが掲示されていた, tân ngữ là thông báo dán nơi công cộng, đúng cách dùng. Câu về nhà khoa học đăng luận văn lên sách sai vì luận văn được 掲載する (đăng tải) hoặc 発表する (công bố), không phải 掲示する. Câu về chất tẩy rửa trên TV sai vì quảng cáo trên TV là 宣伝する (quảng cáo) hoặc 紹介する, không phải dán niêm yết. Câu về danh thiếp có ảnh sai vì ảnh trên danh thiếp là 載せる (in lên) hoặc 印刷する, không phải 掲示. Dễ nhầm: 掲示 (niêm yết thông báo) với 掲載 (đăng bài) và 掲げる (かかげる, treo lên, giương cao).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q29",
+              "number": "29",
+              "stem": "［快い］",
+              "target": null,
+              "options": [
+                "要らないパソコンでしたら、快くもらっていきます。",
+                "遠慮しないでいつでも快く遊びに来てください。",
+                "急な仕事だったが、彼が快く引き受けてくれて助かった。",
+                "親友の森さんには、どんな悩みも快く打ち明けられる。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch từ cần xét: 快い (こころよい) nghĩa là vui vẻ, sẵn lòng, dễ chịu; dạng phó từ là 快く (こころよく). Câu đúng: Dù là công việc đột xuất nhưng anh ấy đã vui vẻ nhận làm, tôi được giúp đỡ — 快く引き受ける là collocation quen thuộc, tân ngữ là việc nhận làm một cách sẵn lòng. Câu lấy máy tính không cần thì sai vì もらう (nhận) không đi với 快く theo cách này; nói 快くもらう nghe không tự nhiên. Câu mời đến chơi sai vì 遊びに来る là hành động của khách, không phải việc mình sẵn lòng làm; 快く thường bổ nghĩa cho hành động giúp đỡ, nhận lời. Câu tâm sự với bạn thân sai vì 打ち明けられる (có thể tâm sự) là khả năng, không phải việc sẵn lòng nhận làm. Dễ nhầm: 快い với 気持ちいい (dễ chịu về cảm giác) và 喜んで (vui vẻ làm gì).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q30",
+              "number": "30",
+              "stem": "［分野］",
+              "target": null,
+              "options": [
+                "保証の分野を超えた修理に関しては、費用がかかります。",
+                "明日は朝から冷え込んで、山に近い分野では雪になるそうだ。",
+                "セミナーには心理学や言語学の分野から多数の専門家が参加した。",
+                "小説のこの分野には筆者の実際の体験が書かれている。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch từ cần xét: 分野 (ぶんや) nghĩa là lĩnh vực (học thuật, chuyên môn). Câu đúng: Hội thảo có nhiều chuyên gia từ các lĩnh vực tâm lý học, ngôn ngữ học tham gia — 分野 đi với tên ngành học, đúng cách dùng. Câu về bảo hành sai vì 保証の範囲 (phạm vi bảo hành) mới đúng, không nói 保証の分野. Câu về tuyết ở vùng núi sai vì 分野 không chỉ vùng địa lý; phải dùng 地域 (ちいき, khu vực) hoặc 地方. Câu về tiểu thuyết sai vì đoạn trong tiểu thuyết là 部分 (ぶぶん, phần) hoặc 場面, không phải 分野. Dễ nhầm: 分野 (lĩnh vực chuyên môn) với 領域 (りょういき, lĩnh vực, phạm vi) và 範囲 (はんい, phạm vi); 分野 thường đi với 学問, 研究.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q31",
+              "number": "31",
+              "stem": "［生き生き］",
+              "target": null,
+              "options": [
+                "私は体が生き生きしているうちに、あちこち旅行をしたいと思う。",
+                "子供が熱を出したが、薬を飲ませたらだんだん生き生きしてきた。",
+                "彼は、好きなサッカーをしているときが一番生き生きしている。",
+                "記憶が生き生きしているので、今なら間違えずに答えることができる。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch từ cần xét: 生き生き (いきいき) nghĩa là tràn đầy sức sống, sinh động, hào hứng. Câu đúng: Khi chơi bóng đá mình thích thì anh ấy tràn đầy sức sống nhất — 生き生きする chỉ trạng thái tinh thần phấn chấn khi làm điều yêu thích. Câu muốn đi du lịch khi cơ thể còn khỏe sai vì cơ thể khỏe mạnh là 元気なうちに (khi còn khỏe), không nói 体が生き生きしているうちに. Câu trẻ hết sốt sau khi uống thuốc sai vì hồi phục sức khỏe là 元気になる, không phải 生き生きしてきた. Câu nhớ rõ nên trả lời đúng sai vì trí nhớ rõ ràng là はっきり覚えている, không dùng 生き生き. Dễ nhầm: 生き生き (tràn đầy sức sống) với 元気 (khỏe mạnh, vui vẻ) và 活発 (かっぱつ, năng động); 生き生き nhấn mạnh vẻ sinh động, rạng rỡ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q32",
+              "number": "32",
+              "stem": "［隔てる］",
+              "target": null,
+              "options": [
+                "この二つの問題は隔てて考えるべきだ。",
+                "大きな川が二つの市を隔てている。",
+                "5分ほど休憩を隔てて、11時から再開します。",
+                "試験のときは、隣の人と隔てて座ってください。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch từ cần xét: 隔てる (へだてる) nghĩa là ngăn cách, chia cách hai vật bằng một ranh giới vật lý. Câu đúng: Một con sông lớn ngăn cách hai thành phố — 川が市を隔てる, tân ngữ là hai nơi chốn bị ngăn cách bởi vật ở giữa, đúng cách dùng. Câu hai vấn đề nên tách ra suy nghĩ sai vì tách vấn đề để suy nghĩ là 分けて考える, không dùng 隔てる. Câu nghỉ 5 phút rồi bắt đầu lại sai vì khoảng nghỉ giữa hai việc là 休憩をはさんで, không phải 隔てて. Câu ngồi cách người bên cạnh khi thi sai vì ngồi tách ra là 離れて座る, không dùng 隔てる. Dễ nhầm: 隔てる (ngăn cách về không gian) với 分ける (chia ra) và 離す (はなす, tách xa); 隔てる cần có vật ngăn ở giữa.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "title": "問題7",
+          "type": null,
+          "instruction": "問題7 次の文の（　　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn đáp án điền vào chỗ trống thích hợp nhất (ngữ pháp)。",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2013-07-n2-q33",
+              "number": "33",
+              "stem": "遊園地の昨年の入場者数は、1000万人（ ）上った。",
+              "target": null,
+              "options": [
+                "に",
+                "で",
+                "が",
+                "と"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Số lượng khách vào công viên giải trí năm ngoái đã lên tới 10 triệu người. Đáp án đúng là に: mẫu 〜に上る (にのぼる) nghĩa là lên tới, đạt tới con số nào đó, dùng với số lượng; 1000万人に上った là cách nói quen thuộc. で sai vì で chỉ phương tiện, nơi chốn hoặc nguyên nhân, không đi với 上る theo nghĩa đạt tới con số. が sai vì が đánh dấu chủ ngữ, trong khi 1000万人 là bổ ngữ chỉ mức đạt tới, không phải chủ ngữ của 上る. と sai vì と chỉ cùng với, trích dẫn hoặc điều kiện, không hợp. Dễ nhầm: 〜に上る (đạt tới số lượng) với 〜に達する (たっする, đạt tới) và 〜を超える (こえる, vượt quá); に上る thường dùng trong văn viết, tin tức.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q34",
+              "number": "34",
+              "stem": "鉄道会社と自治体による長期間の議論（ ）、新駅の建設が決定された。",
+              "target": null,
+              "options": [
+                "をめぐり",
+                "を込めて",
+                "の末に",
+                "のことで"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Sau quá trình thảo luận kéo dài giữa công ty đường sắt và chính quyền địa phương, việc xây dựng ga mới đã được quyết định. Đáp án đúng là の末に (のすえに): mẫu 〜の末に nghĩa là sau khi trải qua quá trình dài, cuối cùng thì..., đúng với 長期間の議論 (thảo luận dài hạn) dẫn đến quyết định. をめぐり sai vì 〜をめぐって nghĩa là xoay quanh, về vấn đề gì, chỉ chủ đề tranh luận chứ không chỉ kết quả sau quá trình dài. を込めて sai vì 〜を込めて nghĩa là với tất cả (tình cảm, tâm huyết), không hợp với 議論. のことで sai vì 〜のことで nghĩa là về việc gì, chỉ chủ đề, không diễn tả kết quả sau thời gian dài. Dễ nhầm: 〜の末に (cuối cùng sau quá trình dài) với 〜の末 (kết cục) và 〜あげく (kết cục xấu).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q35",
+              "number": "35",
+              "stem": "今日は午後から晴れるという予報だったが、午後になっても雨はやまず、むしろ（ ）ばかりだった。",
+              "target": null,
+              "options": [
+                "強い",
+                "強く",
+                "強かった",
+                "強くなる"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Dự báo nói chiều nay trời sẽ nắng, nhưng đến chiều mưa vẫn không tạnh, trái lại mưa càng lúc càng mạnh. Đáp án đúng là 強くなる: mẫu 〜なるばかりだ nghĩa là càng ngày càng..., diễn tả sự thay đổi tiến triển; 雨が強くなるばかりだった nghĩa là mưa cứ mạnh dần lên. 強い sai vì tính từ nguyên dạng không kết hợp được với ばかりだった để diễn tả tiến triển. 強く sai vì dạng く của tính từ không đứng trước ばかり trong mẫu này. 強かった sai vì quá khứ của tính từ không diễn tả được sự tiến triển càng lúc càng... Dễ nhầm: 〜ばかりだ (càng ngày càng) với 〜ていく (diễn biến tiếp tục) và 〜つつある (đang dần); ばかり ở đây không phải ばかり chỉ giới hạn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q36",
+              "number": "36",
+              "stem": "哲学Ⅱの授業は、哲学Ⅰの単位を取得（ ）、受けることができません。",
+              "target": null,
+              "options": [
+                "してからか",
+                "してからでないと",
+                "してからで",
+                "してからでなくて"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Lớp Triết học II thì không thể học nếu chưa lấy được tín chỉ của lớp Triết học I. Đáp án đúng là してからでないと: mẫu 〜てからでないと〜ない nghĩa là nếu chưa làm... thì không thể..., diễn tả điều kiện bắt buộc; 取得してからでないと受けることができません nghĩa là chưa lấy tín chỉ thì không học được. してからか sai vì か là câu hỏi, không tạo thành điều kiện. してからで sai vì thiếu ないと, câu trở nên không hoàn chỉnh về nghĩa điều kiện phủ định. してからでなくて sai vì でなくて là dạng nối câu phủ định, không tạo thành mẫu điều kiện 〜ないと. Dễ nhầm: 〜てからでないと với 〜なければ và 〜ないと; cả ba đều diễn tả điều kiện cần thiết.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q37",
+              "number": "37",
+              "stem": "（広告で）現在、数量限定半額セールを実施中。商品が（ ）終了しますので、お早めに。",
+              "target": null,
+              "options": [
+                "なくなり次第",
+                "なくなった以上",
+                "なくなるうちに",
+                "なくなっては"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch (quảng cáo): Hiện đang giảm giá một nửa với số lượng có hạn. Hàng sẽ hết ngay khi hết (bán hết thì kết thúc), nên quý khách hãy nhanh tay. Đáp án đúng là なくなり次第 (なくなりしだい): mẫu 〜次第 nghĩa là ngay khi..., ngay sau khi..., đúng với ý hàng hết là kết thúc ngay. なくなった以上 sai vì 〜以上 nghĩa là vì đã..., một khi đã..., chỉ lý do hoặc điều kiện đã xác định, không hợp với ý ngay khi hết hàng. なくなるうちに sai vì 〜うちに nghĩa là trong lúc..., trong khi còn..., không hợp với kết thúc ngay khi hết. なくなっては sai vì 〜ては nghĩa là nếu... thì (hậu quả xấu), không diễn tả ngay khi. Dễ nhầm: 〜次第 (ngay khi) với 〜とたんに (ngay lúc) và 〜次第で (tùy thuộc vào).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q38",
+              "number": "38",
+              "stem": "（花屋のホームページで）ご予算に合わせて、花束をお作りします。送料無料で日にち指定の全国発送も（ ）。",
+              "target": null,
+              "options": [
+                "申し上げます",
+                "差し上げます",
+                "いただきます",
+                "うけたまわります"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch (trang web tiệm hoa): Chúng tôi sẽ làm bó hoa phù hợp với ngân sách của quý khách. Chúng tôi cũng nhận giao hàng toàn quốc, chỉ định ngày, miễn phí vận chuyển. Đáp án đúng là うけたまわります: 承ります (うけたまわります) là khiêm nhường ngữ của 引き受ける (nhận làm, nhận đơn), dùng khi cửa hàng nhận yêu cầu của khách, rất lịch sự và đúng ngữ cảnh dịch vụ. 申し上げます sai vì 申す là khiêm nhường ngữ của 言う (nói), không phải nhận đơn hàng. 差し上げます sai vì 差し上げる là khiêm nhường ngữ của あげる (tặng, đưa cho), hướng hành động ngược lại. いただきます sai vì いただく là khiêm nhường ngữ của もらう (nhận), nhưng ở đây cửa hàng nhận làm dịch vụ chứ không phải nhận vật từ khách; 承る mới đúng cho nhận yêu cầu. Dễ nhầm: 承る (nhận yêu cầu) với 引き受ける và お引き受けします.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q39",
+              "number": "39",
+              "stem": "夫「行ってきます。」妻「え？会社、行くの？まだ熱があるんでしょう？」夫「大事な会議があるから、（ ）んだ。」",
+              "target": null,
+              "options": [
+                "休んでもおかしくない",
+                "休みっこない",
+                "休むわけにはいかない",
+                "休むほかない"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Chồng: Anh đi đây. Vợ: Hả? Anh đi làm à? Anh vẫn còn sốt mà? Chồng: Vì có cuộc họp quan trọng nên anh không thể nghỉ được. Đáp án đúng là 休むわけにはいかない: mẫu 〜わけにはいかない nghĩa là không thể làm... (vì lý do đạo đức, trách nhiệm, hoàn cảnh), đúng với ý dù ốm vẫn phải đi họp. 休んでもおかしくない sai vì nghĩa là nghỉ cũng không có gì lạ, ngược với ý phải đi làm. 休みっこない sai vì 〜っこない nghĩa là chắc chắn không làm, nhưng 休みっこない không phải dạng tự nhiên ở đây và không diễn tả nghĩa không thể nghỉ vì trách nhiệm. 休むほかない sai vì 〜ほかない nghĩa là chỉ còn cách..., không còn cách nào khác ngoài nghỉ, ngược hoàn toàn với ý phải đi họp. Dễ nhầm: 〜わけにはいかない (không thể vì lý do khách quan) với 〜わけがない (không thể nào, không có lý nào) và 〜ざるを得ない (đành phải).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q40",
+              "number": "40",
+              "stem": "Ａ「ねえ見て、このゲーム。面白そうだから、買っちゃった。」Ｂ「あ、それって、最近雑誌（ ）よく取り上げられてるゲームでしょう？」",
+              "target": null,
+              "options": [
+                "か何かを",
+                "や何かで",
+                "か何かか",
+                "や何かは"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: A: Này nhìn này, trò chơi này. Trông thú vị nên tớ mua luôn rồi. B: À, đó có phải là trò chơi hay được giới thiệu trên tạp chí hay gì đó không nhỉ? Đáp án đúng là や何かで: mẫu 〜や何かで nghĩa là trên tạp chí hay cái gì đó, liệt kê ví dụ không xác định kèm で chỉ phương tiện, nơi đăng tải; 雑誌や何かで取り上げられる là cách nói tự nhiên. か何かを sai vì か何か dùng để liệt kê vật không xác định nhưng を là tân ngữ, không hợp với động từ bị động 取り上げられる và nơi đăng tải. か何かか sai vì か cuối câu là câu hỏi, không nối được với động từ sau. や何かは sai vì は là chủ đề, không chỉ phương tiện đăng tải như で. Dễ nhầm: 〜や何か (hay cái gì đó, liệt kê mơ hồ) với 〜とか (hay, vân vân) và 〜など (vân vân).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q41",
+              "number": "41",
+              "stem": "砂糖、塩、酢、しょうゆ、みそ、これらは日本食を作る（ ）調味料です。",
+              "target": null,
+              "options": [
+                "のに欠かせない",
+                "ことは欠かさない",
+                "のを欠かさない",
+                "ことも欠かせない"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Đường, muối, giấm, nước tương, miso — đây là những gia vị không thể thiếu khi nấu món Nhật. Đáp án đúng là のに欠かせない: mẫu 〜のに欠かせない nghĩa là không thể thiếu đối với việc..., 日本食を作るのに欠かせない là collocation quen thuộc. ことは欠かさない sai vì 欠かさない (không bỏ sót, luôn làm) khác với 欠かせない (không thể thiếu); ことは欠かさない nghe không tự nhiên với 調味料. のを欠かさない sai vì を欠かさない cũng mang nghĩa không bỏ qua việc gì, không hợp với gia vị không thể thiếu. ことも欠かせない sai vì こと không nối được với のに trong mẫu này; mẫu đúng là Vるのに欠かせない. Dễ nhầm: 欠かせない (không thể thiếu) với 欠かさない (không bỏ sót, luôn duy trì) và 不可欠 (ふかけつ, không thể thiếu, trang trọng).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q42",
+              "number": "42",
+              "stem": "うちの犬は、私が（ ）、寂しそうな目で私を見る。",
+              "target": null,
+              "options": [
+                "出かけるところに",
+                "出かけようとしたまま",
+                "出かけるところみたいで",
+                "出かけようとするたびに"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Mỗi lần tôi định ra ngoài, con chó nhà tôi lại nhìn tôi bằng ánh mắt buồn bã. Đáp án đúng là 出かけようとするたびに: mẫu 〜たびに nghĩa là mỗi lần..., diễn tả sự việc lặp lại; 出かけようとするたびに nghĩa là mỗi lần định ra ngoài, đúng với hành động lặp lại của chó. 出かけるところに sai vì ところに chỉ thời điểm, địa điểm, không diễn tả mỗi lần lặp lại. 出かけようとしたまま sai vì 〜たまま nghĩa là giữ nguyên trạng thái, không hợp với mỗi lần. 出かけるところみたいで sai vì みたいだ nghĩa là có vẻ như, chỉ suy đoán, không diễn tả sự lặp lại. Dễ nhầm: 〜たびに (mỗi lần) với 〜ごとに (mỗi, cứ mỗi) và 〜するたびに; たびに nhấn mạnh mỗi lần sự việc xảy ra thì việc khác cũng xảy ra.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q43",
+              "number": "43",
+              "stem": "私は、ストレスは悪い（ ）思っていたので、良いストレスもあると知って驚いた。",
+              "target": null,
+              "options": [
+                "ものだとなんて",
+                "ものだとばかり",
+                "などのことだと",
+                "のみでのことだと"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: Tôi đã từng nghĩ rằng stress chỉ toàn là xấu, nên khi biết cũng có stress tốt thì tôi rất ngạc nhiên. Đáp án đúng là ものだとばかり: mẫu 〜ものだとばかり思っていた nghĩa là cứ tưởng rằng..., cứ đinh ninh rằng..., diễn tả niềm tin sai lầm trước đây; 悪いものだとばかり思っていた là cách nói quen thuộc. ものだとなんて sai vì なんて là nhấn mạnh ngạc nhiên hoặc khinh miệt, không kết hợp với 思っていた theo mẫu này. などのことだと sai vì など là liệt kê vân vân, không tạo thành mẫu cứ tưởng rằng. のみでのことだと sai vì のみ nghĩa là chỉ, duy nhất, không hợp với ý đinh ninh. Dễ nhầm: 〜ものだとばかり思っていた (cứ tưởng rằng) với 〜ものだと思っていた và 〜と思い込んでいた (tin chắc một cách sai lầm).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2013-07-n2-q44",
+              "number": "44",
+              "stem": "司会者「お二人は、子供が外で遊ばなくなったのはなぜだと思いますか。」山田「子供が安心して遊べる場所がなくなったからだと思います。」西川「確かに（ ）が、遊びの種類が変わったことも理由の一つだと思います。」",
+              "target": null,
+              "options": [
+                "そうします",
+                "そのつもりです",
+                "それもあるかもしれません",
+                "それではありません"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "explanation": "Dịch: MC: Hai vị nghĩ tại sao trẻ con không còn chơi ngoài trời nữa? Anh Yamada: Tôi nghĩ vì không còn nơi an toàn để trẻ chơi. Anh Nishikawa: Đúng là cũng có thể như vậy, nhưng tôi nghĩ việc loại hình trò chơi thay đổi cũng là một lý do. Đáp án đúng là それもあるかもしれません: mẫu này nghĩa là cũng có thể là như vậy, vừa đồng tình một phần với ý kiến trước vừa đưa thêm lý do khác, đúng với 確かに...が (đúng là... nhưng). そうします sai vì そうする nghĩa là sẽ làm như vậy, không phải đồng tình với ý kiến. そのつもりです sai vì nghĩa là tôi dự định như vậy, chỉ ý định, không hợp với việc đồng tình. それではありません sai vì nghĩa là không phải như vậy, phủ định ý kiến trước, ngược với 確かに (đúng là). Dễ nhầm: それもあるかもしれません (cũng có thể đúng) với そのとおりです (đúng như vậy, đồng tình hoàn toàn) và 確かにそうですね (đúng vậy).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "N1-2025-12",
+    "session": "2025-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2025年12月",
+    "exam_date": "2025-12-07",
+    "notes": "問題1–問題6 (сâu 1–40, từ vựng + ngữ pháp). Kỳ thi ngày 2025-12-07. Đề gốc trích từ PDF JLPT N1-2025-12; đáp án theo MOJi辞書 老师回忆版 (giáo viên 宵寒老师 hồi tưởng lại) — không phải đáp án chính thức của JEES (JLPT không công bố đáp án chính thức); từng đáp án đã đối chiếu với đề gốc và đều là lựa chọn duy nhất hợp ngữ pháp/ngữ nghĩa. Chưa đối chiếu được với nguồn đáp án độc lập thứ hai: 沪江 có đăng đáp án N1 từ vựng/ngữ pháp dạng ảnh nhưng không lấy được URL trực tiếp; PassJapanese khóa VIP; onjlpt.com kỳ 2025-12 chưa có dữ liệu (đã kiểm tra 2026-12-05). Giữ nguyên các lỗi/chính tả lạ của PDF gốc: Q9 thân câu ghi 'とちらが' (đúng ra 'どちらが'); Q11 lựa chọn 4 '果敵な' (có thể là lỗi OCR của '果敢な'); Q13 thân câu ' していたたが' (thừa một 'た'); Q20 lựa chọn 4 '監替' (đúng ra '監督'); Q22 lựa chọn 1 '連絡がかすれいた友人' (câu gốc bị lỗi OCR, nghĩa không rõ); Q23 lựa chọn 3 '階段で' (đúng ra '階段で'); Q38 lựa chọn 2 '長年会社務めをしてきた' (thiếu 'に': '長年会社に務めてきた'). Từ gạch dưới trong đề đánh dấu bằng ［ ］.",
+    "questionCount": 40,
+    "hasListening": false
+  },
+  {
+    "id": "N2-2025-12",
+    "session": "2025-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2025年12月",
+    "exam_date": "2025-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202512/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp màn hình nên đã đối chiếu trực tiếp từ ảnh). Q7 trên trang hiển thị \"日陰ですずんだ\" — giữ nguyên như trang.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2025-07",
+    "session": "2025-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2025年7月",
+    "exam_date": "2025-07-06",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Đề thi ngày 6/7/2025 (Chủ nhật). Đề trích từ Scribd — JLPT N1 2025-7 (https://www.scribd.com/document/1043657945/JLPT-N1-2025-7-1); đáp án tham khảo từ tiengnhatdongian.com — Đáp án tham khảo N1 T7-2025 (PDF), đối chiếu chéo kosei.vn (Đáp án đề thi JLPT tháng 7/2025) và keedu.cn (2025年7月JLPT N1对答案回忆版). onjlpt.com không có kỳ 2025-07 (tìm kiếm không ra trang cho kỳ này). Đáp án là đáp án tham khảo, KHÔNG phải đáp án chính thức của JEES. 3 câu đáp án có nguồn mâu thuẫn nên đánh answerDisputed=true: Q8 (Kosei ghi 4 手際, tiengnhat + keedu ghi 3 手先), Q15 (Kosei ghi 2, tiengnhat ghi 4 傾向), Q20 (PDF tiengnhat đánh số ❸ nhưng câu trích dẫn trong chính PDF đó là lựa chọn 2 返答を保留; Kosei + keedu ghi 2). Q36: bản Scribd ghi “一生買いそうにない” nhưng trilu.edu.vn và PDF tiengnhat đều ghi “一生買えそうにない” nên dùng “買えそうにない”. Ký tự ｡ trong bản scan đã chuẩn hoá thành 。; từ gạch dưới đánh dấu bằng ［ ］.",
+    "questionCount": 40,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2024-12",
+    "session": "2024-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2024年12月",
+    "exam_date": "2024-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202412/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (14 câu 1–6, 11, 13, 16, 26, 33–36 xác nhận qua ảnh chụp màn hình). Nút Giải thích của trang bị khóa nên không lấy giải thích. Giữ nguyên các lỗi/chính tả lạ của trang (vd Q20 lựa chọn 4 \"就職規則\", Q24 lựa chọn 4 \"ありきたりの方\", Q15 thân câu không có chủ ngữ). Từ gạch dưới trong đề đánh dấu bằng ［ ］.",
+    "questionCount": 74,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2024-12",
+    "session": "2024-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2024年12月",
+    "exam_date": "2024-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202412/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Một số đáp án chỉ hiện trên ảnh chụp màn hình (câu 1–5, 20, 31, 32, 35–37) và đã đối chiếu trực tiếp từ ảnh.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2024-07",
+    "session": "2024-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2024年7月",
+    "exam_date": "2024-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202407/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (các câu 1–6, 12, 19, 26, 27, 29, 30, 32 xác nhận qua ảnh chụp màn hình). Nút Giải thích của trang bị khóa nên không lấy giải thích. Giữ nguyên các lỗi/chính tả lạ của trang: Q21 lựa chọn 4 \"の計画は市が許可をもたらすまで実行されない見通しだ。\" (thiếu danh từ đầu câu); Q27 đáp án trang công bố là 1) にしては — ghi nguyên văn theo trang. Từ gạch dưới trong đề đánh dấu bằng ［ ］.",
+    "questionCount": 74,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2024-07",
+    "session": "2024-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2024年7月",
+    "exam_date": "2024-07-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202407/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Lưu ý: Q37 lựa chọn 1 trên trang là \"しだけでいいのに\" (giữ nguyên); Q15 giữ nguyên \"その駅は各駅停車の電車は止まりますが\"; Q17 trên trang là \"テレビで()された\" (không có khoảng trắng trong ngoặc).",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2023-12",
+    "session": "2023-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2023年12月",
+    "exam_date": "2023-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202312/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (các câu 1–6, 12, 13, 27, 30, 38 xác nhận qua ảnh chụp màn hình). Nút Giải thích của trang bị khóa nên không lấy giải thích. Từ gạch dưới trong đề đánh dấu bằng ［ ］.",
+    "questionCount": 74,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2023-12",
+    "session": "2023-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2023年12月",
+    "exam_date": "2023-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202312/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2023-07",
+    "session": "2023-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2023年7月",
+    "exam_date": "2023-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202307/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp màn hình, đã đối chiếu). Nút Giải thích của trang bị khóa nên không lấy giải thích. Lưu ý: Q39 và Q40 đề trên trang chỉ hiện đúng đoạn trích ghi ở đây; khoảng trắng thừa do furigana trong bản hiển thị của trang đã được nối lại cho đúng dạng câu tiếng Nhật thông thường, không đổi từ ngữ.",
+    "questionCount": 74,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2023-07",
+    "session": "2023-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2023年7月",
+    "exam_date": "2023-07-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202307/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2022-12",
+    "session": "2022-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2022年12月",
+    "exam_date": "2022-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202212/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (các câu 1, 2, 3, 9, 11, 15, 26, 27, 28, 32 xác nhận qua ảnh chụp màn hình). Nút Giải thích của trang bị khóa nên không lấy giải thích. Giữ nguyên chính tả của trang, kể cả \"旧白本小学校\" ở Q37.",
+    "questionCount": 74,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2022-12",
+    "session": "2022-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2022年12月",
+    "exam_date": "2022-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202212/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2022-07",
+    "session": "2022-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2022年7月",
+    "exam_date": "2022-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202207/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (đối chiếu bằng cả text trích và ảnh chụp màn hình, một số đáp án chỉ hiện bằng chữ xanh trong ảnh). Nút Giải thích của trang bị khóa nên không lấy giải thích. Giữ nguyên các lỗi/chính tả lạ của trang: Q21 lựa chọn 2 \"先日の苻由氏の発言は、国民の対立をそそるものだと批判を浴びた。\" (giữ nguyên, không sửa thành tên khác); Q19 lựa chọn 3/4 là \"張り切る\"/\"嫌がる\" (giữ nguyên như trang hiển thị).",
+    "questionCount": 79,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2022-07",
+    "session": "2022-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2022年7月",
+    "exam_date": "2022-07-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202207/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2021-12",
+    "session": "2021-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2021年12月",
+    "exam_date": "2021-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202112/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (bản text bỏ sót đáp án một số câu nên đã đối chiếu trực tiếp trên ảnh chụp: câu 1–6, 10, 12, 13, 16, 17, 19, 26, 27, 28, 31, 32, 33, 35, 36, 38, 40). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q19「お［手上げ］だ」; Q26 không có 。 cuối câu; Q33 chỗ trống trong câu trích là「猫好き()だろう」.",
+    "questionCount": 79,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2021-12",
+    "session": "2021-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2021年12月",
+    "exam_date": "2021-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202112/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2021-07",
+    "session": "2021-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2021年7月",
+    "exam_date": "2021-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202107/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (các câu 1–6, 12, 13, 26, 32, 33, 34, 36, 37 xác nhận qua ảnh chụp màn hình). Nút Giải thích của trang bị khóa nên không lấy giải thích. Giữ nguyên chính tả lạ của trang: Q30 \"余計なことをついて( )\" (giữ nguyên, không sửa).",
+    "questionCount": 79,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2021-07",
+    "session": "2021-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2021年7月",
+    "exam_date": "2021-07-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202107/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2020-12",
+    "session": "2020-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2020年12月",
+    "exam_date": "2020-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/202012/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện bằng chữ xanh trên ảnh chụp nên đã đối chiếu trực quan: câu 2, 3, 7, 13, 31, 37). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q18 lựa chọn 4 là「大して。」(có dấu 。); Q32 đáp án theo trang là 1) 対戦している; Q37 đáp án theo trang là 2) やらせる.",
+    "questionCount": 79,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2020-12",
+    "session": "2020-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2020年12月",
+    "exam_date": "2020-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/202012/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2019-12",
+    "session": "2019-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2019年12月",
+    "exam_date": "2019-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201912/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (đối chiếu cả bản text lẫn ảnh chụp, đặc biệt câu 3, 12, 16, 18, 26, 27, 29, 34, 35, 38, 39). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q4「［債務］の状況を確かめる」và Q18「高橋さんの話は［脈絡］がない」không có dấu câu kết thúc; Q10 chỉ có đúng một câu, không có biểu đồ/ngữ cảnh thêm; Q30 cả hai chỗ đều là「毎日」như trang hiển thị; Q35 chỗ trống trên trang hiển thị là「（　)」; Q36 ★ đứng ở vị trí đầu tiên.",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2019-12",
+    "session": "2019-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2019年12月",
+    "exam_date": "2019-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201912/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Q23 lựa chọn 3 trên trang là \"戻った。\" (giữ nguyên)。",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2019-07",
+    "session": "2019-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2019年7月",
+    "exam_date": "2019-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201907/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện bằng chữ xanh trên ảnh chụp nên đã đối chiếu trực quan: câu 1, 2, 3, 11, 13, 15, 26, 27, 28, 29, 31, 32, 34, 37, 38). Nút Giải thích của trang bị khóa nên không lấy giải thích. Khoảng trắng do trang tách ký tự để hiển thị furigana đã được ghép lại thành câu liền mạch (vd Q23「一日に6キロ」).",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2019-07",
+    "session": "2019-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2019年7月",
+    "exam_date": "2019-07-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201907/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2018-12",
+    "session": "2018-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2018年12月",
+    "exam_date": "2018-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201812/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (đã đối chiếu ảnh chụp các câu mà bản text không liệt kê: 1–6, 8, 13, 18, 26–28, 33, 37, 40). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q29 lựa chọn 2「見逃さなかった。」và 4「見逃せなかった。」có dấu 。 cuối; Q30 lựa chọn 4「失われてはならない。」có dấu 。; Q35 lựa chọn 1「失わせてしまってはならない。」có dấu 。; Q6 từ 驚嘆 (きょうたん) cũng là từ của đề 12/2018 問題1 Q6 đã hỏi user ngày 2/12.",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2018-12",
+    "session": "2018-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2018年12月",
+    "exam_date": "2018-12-01",
+    "notes": "問題1–問題7 (câu 1–42, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201812/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 42,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2018-07",
+    "session": "2018-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2018年7月",
+    "exam_date": "2018-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201807/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (đã kiểm tra bằng ảnh chụp đối với 問題1 và 問題3). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q8「企業の海外進出は()を伴うが」và Q10「光を()する必要がある」— chỗ trống dạng () sát; Q29 câu A giữ nguyên「あれ?イヤリングが片方ないです。たんでやねえ、一緒に探して。」.",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2018-07",
+    "session": "2018-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2018年7月",
+    "exam_date": "2018-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201807/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp màn hình nên đã đối chiếu trực tiếp từ ảnh). Kỳ này có 44 câu (không phải 42 như các kỳ N2 khác). Q8 giữ nguyên như trang: \"ガラスのは［はへん］を踏まないように気をつけてください。\"",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2017-12",
+    "session": "2017-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2017年12月",
+    "exam_date": "2017-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201712/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Q40 có 3 chỗ trống + ★ (4 mảnh ghép).",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2017-12",
+    "session": "2017-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2017年12月",
+    "exam_date": "2017-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201712/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2017-07",
+    "session": "2017-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2017年7月",
+    "exam_date": "2017-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201707/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp nên đã đối chiếu trực quan: câu 1–3, 8, 9, 11, 13, 14, 16, 27, 28, 30, 31, 33, 36, 37). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q14 lựa chọn 4「あきらめずに。」có dấu 。; Q23 lựa chọn 1「昨年８月に」dùng chữ số full-width ８; Q30 lựa chọn 3「願います。」có dấu 。; Q28 cùng câu với 2021-12 Q27, đáp án khớp (2 なんら).",
+    "questionCount": 80,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2017-07",
+    "session": "2017-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2017年7月",
+    "exam_date": "2017-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201707/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp màn hình nên đã đối chiếu trực tiếp từ ảnh). Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu). Q44 thân câu giữ nguyên \"学校の教育がこれまでと()\" — không có 。 sau chỗ trống.",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2016-12",
+    "session": "2016-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2016年12月",
+    "exam_date": "2016-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201612/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (một số đáp án chỉ hiện trên ảnh chụp nên đã đối chiếu trực quan: câu 1–6, 8, 13, 15, 19, 26, 28, 29, 33, 39, 40). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: Q9「さっき駅前で佐藤さんを(　　)んですが」; Q24 lựa chọn 1「食い違っており、不明な点が多い。」(khoảng trắng sau 、 do trang tách furigana đã bỏ).",
+    "questionCount": 82,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2016-12",
+    "session": "2016-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2016年12月",
+    "exam_date": "2016-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201612/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2016-07",
+    "session": "2016-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2016年7月",
+    "exam_date": "2016-07-03",
+    "notes": "Đề thi thật JLPT N1. Đáp án tham khảo từ Saromalang, đối chiếu jlptdb — xem NOTES.md.",
+    "questionCount": 107,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2016-07",
+    "session": "2016-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2016年7月",
+    "exam_date": "2016-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201607/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2015-12",
+    "session": "2015-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2015年12月",
+    "exam_date": "2015-12-06",
+    "notes": "Đề thi thật JLPT N1. Đáp án tham khảo từ Saromalang, đối chiếu jlptdb — xem NOTES.md.",
+    "questionCount": 107,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2015-12",
+    "session": "2015-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2015年12月",
+    "exam_date": "2015-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201512/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu). Q44 thân câu kết thúc ở chỗ trống ( ), không có dấu câu cuối — giữ nguyên như trang.",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2015-07",
+    "session": "2015-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2015年7月",
+    "exam_date": "2015-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201507/gengo-chishiki-dokkai ; đáp án hiển thị trên trang (Q36 đã đối chiếu ảnh chụp: 3) ひとつに). Nút Giải thích của trang bị khóa nên không lấy giải thích. Ghi nguyên văn trang: 問題1/問題3 phạm vi gạch chân gồm cả okurigana (vd ［慕われる］, ［淡い］, ［仕上がったら］) nhưng không gồm trợ động từ đi sau (［錯覚］chứ không phải 錯覚する); Q20 lựa chọn 1「初めて任された仕事をやり遂げ、充実感に没頭した」không có 。 cuối.",
+    "questionCount": 82,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2015-07",
+    "session": "2015-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2015年7月",
+    "exam_date": "2015-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201507/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2014-12",
+    "session": "2014-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2014年12月",
+    "exam_date": "2014-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201412/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Một số đáp án chỉ hiện trên ảnh chụp màn hình của trang (câu 1–6, 10, 15, 26, 27, 37, 38) nhưng đã được kiểm tra trực tiếp qua ảnh. Phần furigana trên trang không chép lại.",
+    "questionCount": 82,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2014-12",
+    "session": "2014-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2014年12月",
+    "exam_date": "2014-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201412/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2014-07",
+    "session": "2014-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2014年7月",
+    "exam_date": "2014-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201407/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 82,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2014-07",
+    "session": "2014-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2014年7月",
+    "exam_date": "2014-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201407/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2013-12",
+    "session": "2013-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2013年12月",
+    "exam_date": "2013-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201312/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Q25 lựa chọn 2 giữ nguyên văn như trang hiển thị (\"数数の事件\").",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2013-12",
+    "session": "2013-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2013年12月",
+    "exam_date": "2013-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201312/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu)。",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2013-07",
+    "session": "2013-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2013年7月",
+    "exam_date": "2013-07-01",
+    "notes": "問題1–問題6 (クラ1–40, 語彙 + 文法). Trích từ https://onjlpt.com/n1/201307/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích.",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2013-07",
+    "session": "2013-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2013年7月",
+    "exam_date": "2013-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201307/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu). Q33 trên trang hiển thị tiền tố lạ \"33.Y\" trước câu — stem giữ sạch, không kèm tiền tố.",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2012-12",
+    "session": "2012-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2012年12月",
+    "exam_date": "2012-12-01",
+    "notes": "問題1–問題6 (クラ1–40, 語彙 + 文法). Trích từ https://onjlpt.com/n1/201212/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Q5: theo trang, từ gạch dưới là ［由緒］ (thân câu giữ nguyên văn: 千年前［に］建てられた). Q2/Q3 không có 。 cuối câu trên trang; Q8 không có 。; Q24 lựa chọn 1 không có 。 — giữ nguyên văn.",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2012-12",
+    "session": "2012-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2012年12月",
+    "exam_date": "2012-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201212/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2012-07",
+    "session": "2012-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2012年7月",
+    "exam_date": "2012-07-01",
+    "notes": "問題1–問題6 (クラ1–40, 語彙 + 文法). Trích từ https://onjlpt.com/n1/201207/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Q14: lựa chọn 4 trên trang hiển thị trùng số “4) 4) 評価を受けて” — lưu text là “評価を受けて”. Q36: thân câu trên trang chỉ gồm các chỗ trống + “良心は残っているはずだ。” — giữ nguyên văn. Q9 giữ số full-width ９月 như trên trang.",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2012-07",
+    "session": "2012-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2012年7月",
+    "exam_date": "2012-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201207/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2011-12",
+    "session": "2011-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2011年12月",
+    "exam_date": "2011-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201112/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Lỗi chữ của trang giữ nguyên: Q22 lựa chọn 2 và Q33 lựa chọn 2, 4 không có 。 cuối câu; Q30 trên trang hiển thị “1００年” (ghi trong file là “100年”).",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2011-12",
+    "session": "2011-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2011年12月",
+    "exam_date": "2011-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201112/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2011-07",
+    "session": "2011-07",
+    "level": "N1",
+    "title": "JLPT N1 — 2011年7月",
+    "exam_date": "2011-07-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201107/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. 問題6: đáp án trên trang ghi dạng “★ = N” (đã đổi sang 0-based trong file).",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2011-07",
+    "session": "2011-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2011年7月",
+    "exam_date": "2011-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201107/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Kỳ này có 44 câu (問題3 có 5 câu, 問題7 có 12 câu) thay vì 42. Phạm vi gạch chân giữ nguyên như trang (Q1 ［敗れ］て, Q3 ［祝っ］た, Q9 ［さそっ］た).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N1-2010-12",
+    "session": "2010-12",
+    "level": "N1",
+    "title": "JLPT N1 — 2010年12月",
+    "exam_date": "2010-12-01",
+    "notes": "問題1–問題6 (câu 1–40, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n1/201012/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Nút Giải thích của trang bị khóa nên không lấy giải thích. Lỗi chữ của trang giữ nguyên: Q1 lựa chọn 2 chỉ là “も”.",
+    "questionCount": 81,
+    "hasListening": true
+  },
+  {
+    "id": "N2-2010-12",
+    "session": "2010-12",
+    "level": "N2",
+    "title": "JLPT N2 — 2010年12月",
+    "exam_date": "2010-12-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201012/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  },
+  {
+    "id": "N2-2010-07",
+    "session": "2010-07",
+    "level": "N2",
+    "title": "JLPT N2 — 2010年7月",
+    "exam_date": "2010-07-01",
+    "notes": "問題1–問題7 (câu 1–44, từ vựng + ngữ pháp). Trích từ https://onjlpt.com/n2/201007/gengo-chishiki-dokkai ; đáp án hiển thị trên trang. Kỳ này có 44 câu thay vì 42 (問題3 có 5 câu, 問題7 có 12 câu).",
+    "questionCount": 44,
+    "hasListening": false
+  }
+]

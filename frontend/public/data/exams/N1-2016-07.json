@@ -1,0 +1,2600 @@
+{
+  "id": "N1-2016-07",
+  "session": "2016-07",
+  "level": "N1",
+  "title": "JLPT N1 — 2016年7月",
+  "exam_date": "2016-07-03",
+  "notes": "Đề thi thật JLPT N1. Đáp án tham khảo từ Saromalang, đối chiếu jlptdb — xem NOTES.md.",
+  "images": null,
+  "meta": {},
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "timeMinutes": 110,
+      "images": null,
+      "meta": {},
+      "parts": [
+        {
+          "id": "p1",
+          "title": "問題1",
+          "type": "reading-kanji",
+          "instruction": "＿＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn cách đọc đúng nhất của từ gạch dưới.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q1",
+              "number": "1",
+              "stem": "この寺の周辺には［樹木］が茂っている。",
+              "target": "樹木",
+              "options": [
+                "しゅもく",
+                "しゅうもく",
+                "じゅもく",
+                "じゅうもく"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Xung quanh ngôi chùa này cây cối mọc um tùm. 樹木（じゅもく） đọc là じゅもく: 樹 đọc じゅ, 木 đọc もく. Đáp án ③ じゅもく. ① しゅもく sai vì 樹 không đọc しゅ (しゅ là âm của 種・主・酒). ② しゅうもく sai cả âm đầu lẫn trường âm. ④ じゅうもく sai vì thêm trường âm う sau じゅ; 樹 là âm ngắn じゅ, dễ nhầm với 従順（じゅうじゅん） hay 重（じゅう）. Nhớ: 樹木・樹立（じゅりつ） đều đọc じゅ ngắn, còn 樹脂（じゅし: nhựa cây) cũng vậy. Mẹo nhớ: 樹 gồm 木 (cây) và 壴, âm じゅ ngắn; gặp 樹木・樹立・樹脂 đều đọc じゅ, đừng kéo dài thành じゅう như 重（じゅう） hay 従（じゅう）.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q2",
+              "number": "2",
+              "stem": "将来のために様々な知識を［蓄えて］おきたい。",
+              "target": "蓄えて",
+              "options": [
+                "たずさえて",
+                "そなえて",
+                "かかえて",
+                "たくわえて"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Tôi muốn tích lũy nhiều kiến thức cho tương lai. 蓄える đọc たくわえる, nghĩa là tích trữ, để dành dần. Đáp án ④ たくわえて. ① たずさえて là 携える: mang theo bên mình (携えて旅に出る). ② そなえて là 備える: chuẩn bị sẵn, trang bị (災害に備える). ③ かかえて là 抱える: ôm trong tay, gánh vác vấn đề (問題を抱える). Chỉ 蓄える mới đi với 知識・お金・力 để dành dần cho tương lai; đừng nhầm với 蓄積（ちくせき: sự tích lũy) là danh từ Hán Việt. Thêm ví dụ: お金を蓄えておく (để dành tiền) và 知識を蓄える đều dùng 蓄える; còn 貯金（ちょきん） là danh từ tiền tiết kiệm, còn 蓄える là động từ tích lũy chung.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q3",
+              "number": "3",
+              "stem": "この店は今月から商品の［陳列］の仕方を変更した。",
+              "target": "陳列",
+              "options": [
+                "ちんれつ",
+                "しんれつ",
+                "ちんれい",
+                "しんれい"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Từ tháng này cửa hàng đã đổi cách trưng bày hàng hóa. 陳列（ちんれつ）: 陳 đọc ちん, 列 đọc れつ, nghĩa là bày hàng ra cho khách xem. Đáp án ① ちんれつ. ② しんれつ sai âm đầu: 陳 không đọc しん (しん là âm của 真・新・心). ③ ちんれい sai âm cuối: 列 đọc れつ, không phải れい (れい là 例・礼). ④ しんれい sai cả hai âm. Dễ nhầm với 陳述（ちんじゅつ: trình bày ý kiến) và 陳列棚（ちんれつだな: kệ trưng bày). Thêm ví dụ: デパートでは季節ごとに陳列を変える (cửa hàng bách hóa đổi cách trưng bày theo mùa); từ gần nghĩa là 展示（てんじ: triển lãm) nhưng 展示 thiên về triển lãm, còn 陳列 thiên về bày bán.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q4",
+              "number": "4",
+              "stem": "今日の舞台は［華やか］で、観客を大いに楽しませた。",
+              "target": "華やか",
+              "options": [
+                "なごやか",
+                "あざやか",
+                "はなやか",
+                "かろやか"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Sân khấu hôm nay rực rỡ lộng lẫy, khiến khán giả vô cùng thích thú. 華やか（はなやか）: hoa lệ, lộng lẫy, hào nhoáng. Đáp án ③ はなやか. ① なごやか là 和やか: hòa nhã, êm ấm (和やかな雰囲気). ② あざやか là 鮮やか: tươi sáng, rõ nét, ấn tượng (鮮やかな色). ④ かろやか là 軽やか: nhẹ nhàng, thanh thoát (軽やかな足取り). Chỉ はなやか mới tả vẻ hào nhoáng rực rỡ của sân khấu, lễ hội; nhớ phân biệt 華（はな） với 花（はな） cùng cách đọc nhưng khác chữ. Thêm ví dụ: 華やかなパーティー (bữa tiệc lộng lẫy) hay 華やかな衣装 (trang phục rực rỡ); trái nghĩa là 地味（じみ: giản dị, trầm) — nhớ cặp đối lập 華やか >< 地味 hay gặp trong đề.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q5",
+              "number": "5",
+              "stem": "専門家に［鑑定］を依頼した。",
+              "target": "鑑定",
+              "options": [
+                "かんじょう",
+                "かんてい",
+                "けんてい",
+                "けんじょう"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Tôi đã nhờ chuyên gia thẩm định (đồ vật). 鑑定（かんてい）: 鑑 đọc かん, 定 đọc てい, nghĩa là giám định, thẩm định giá trị thật giả. Đáp án ② かんてい. ① かんじょう là 感情: cảm xúc, tình cảm. ③ けんてい là 検定: kiểm định, thi cấp chứng chỉ (漢字検定). ④ けんじょう không hợp ngữ cảnh (謙譲 đọc けんじょう nhưng nghĩa là khiêm nhường). Dễ nhầm 鑑定 với 鑑賞（かんしょう: thưởng thức nghệ thuật) và 検定 vì cùng có chữ 定. Thêm ví dụ: 宝石の鑑定を依頼する (nhờ thẩm định đá quý); người làm nghề này gọi là 鑑定士（かんていし: chuyên viên thẩm định), còn 鑑定書（かんていしょ) là giấy chứng nhận thẩm định.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q6",
+              "number": "6",
+              "stem": "この雑誌にある情報は少し［偏って］いる。",
+              "target": "偏って",
+              "options": [
+                "こだわって",
+                "あやまって",
+                "いつわって",
+                "かたよって"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Thông tin trong tạp chí này hơi thiên lệch. 偏る（かたよる）: lệch, nghiêng về một phía, thiếu cân bằng. Đáp án ④ かたよって. ① こだわって là 拘る: câu nệ, khăng khăng vào chi tiết (細かいことにこだわる). ② あやまって là 誤る: nhầm lẫn, sai sót (道を誤る). ③ いつわって là 偽る: giả dối, lừa gạt (年齢を偽る). Chỉ 偏る mới diễn tả thông tin chỉ nghiêng về một quan điểm, thiếu khách quan; nhớ 偏見（へんけん: thành kiến) cùng gốc 偏. Thêm ví dụ: 報道が偏っている (đưa tin thiên lệch); danh từ 偏り（かたより: sự lệch lạc) và 偏った見方 (cách nhìn phiến diện) đều dùng gốc này, khác với 片寄る cùng nghĩa.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "title": "問題2",
+          "type": "fill-word",
+          "instruction": "（　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn từ/cụm điền vào chỗ trống thích hợp nhất.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q7",
+              "number": "7",
+              "stem": "今回の事故から得た（　　）をもとに、再発を防止するための対策を立てた。",
+              "target": null,
+              "options": [
+                "触発",
+                "啓発",
+                "教養",
+                "教訓"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Dựa trên bài học rút ra từ vụ tai nạn lần này, chúng tôi đã lập biện pháp ngăn tái diễn. Đáp án ④ 教訓（きょうくん）: bài học kinh nghiệm rút ra từ thất bại. ① 触発（しょくはつ）: sự kích thích, gợi cảm hứng sáng tạo, không phải bài học. ② 啓発（けいはつ）: khai sáng, nâng cao nhận thức chung, không rút ra từ một tai nạn cụ thể. ③ 教養（きょうよう）: học vấn, tri thức chung của con người, không dùng làm căn cứ để lập đối sách. Chỉ 教訓 mới là điều học được từ thất bại để tránh lặp lại; cụm 教訓を生かす rất hay gặp trong đề N1.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q8",
+              "number": "8",
+              "stem": "林さんは服の（　　）が抜群で、いつもすてきな服装をしている。",
+              "target": null,
+              "options": [
+                "センス",
+                "タイミング",
+                "ステップ",
+                "ニュアンス"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Anh Hayashi có gu ăn mặc tuyệt vời, lúc nào cũng ăn mặc rất đẹp. Đáp án ① センス: cảm quan, gu thẩm mỹ. ② タイミング: thời điểm thích hợp, không liên quan đến việc chọn đồ. ③ ステップ: bước đi, giai đoạn, không chỉ năng khiếu thẩm mỹ. ④ ニュアンス: sắc thái tinh tế của lời nói hay màu sắc, không phải khả năng chọn trang phục. Câu cần danh từ chỉ khả năng cảm nhận cái đẹp, nên センスがいい・センスが抜群だ là collocation cố định; nhớ phân biệt センス với センシティブ (nhạy cảm). Thêm ví dụ: 彼女はセンスがいい (cô ấy có gu tốt); センス còn dùng cho âm nhạc, hội họa như 音楽のセンス (cảm thụ âm nhạc), không chỉ riêng thời trang.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q9",
+              "number": "9",
+              "stem": "A社は、開発した技術が（　　）するのを防ぐため、管理体制を強化した。",
+              "target": null,
+              "options": [
+                "展開",
+                "発散",
+                "流出",
+                "転向"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Công ty A tăng cường quản lý để ngăn công nghệ đã phát triển bị rò rỉ ra ngoài. Đáp án ③ 流出（りゅうしゅつ）する: rò rỉ, chảy ra ngoài (thông tin, kỹ thuật). ① 展開（てんかい）: triển khai, mở rộng, nghĩa tích cực nên ngược với việc ngăn chặn. ② 発散（はっさん）: tỏa ra, phát tán (nhiệt, mùi, căng thẳng), không dùng cho công nghệ bị lộ. ④ 転向（てんこう）: chuyển hướng tư tưởng hay nghề nghiệp, không phải rò rỉ. Chỉ 流出する mới đi với 技術・情報 bị lộ ra ngoài trái ý muốn; cụm 情報流出 rất thường gặp. Thêm ví dụ: 個人情報の流出 (rò rỉ thông tin cá nhân) là cụm rất hay gặp; động từ 流出する nhấn mạnh thứ bên trong chảy ra ngoài trái ý muốn, khác với nghĩa đen là nước chảy.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q10",
+              "number": "10",
+              "stem": "どんな苦難に直面しても、最善を（　　）よう努めている。",
+              "target": null,
+              "options": [
+                "遂げる",
+                "尽くす",
+                "果たす",
+                "極める"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Dù đối mặt với khó khăn nào, tôi cũng cố gắng làm hết sức mình. Đáp án ② 尽くす（つくす）: dốc hết, tận lực; 最善を尽くす là cụm cố định, nghĩa là làm hết sức. ① 遂げる（とげる）: đạt được, hoàn thành mục đích (目的を遂げる), không đi với 最善を. ③ 果たす（はたす）: hoàn thành trách nhiệm, vai trò (役割を果たす), không kết hợp với 最善. ④ 極める（きわめる）: đạt đến đỉnh cao, tinh thông một lĩnh vực (道を極める), không hợp ngữ cảnh nỗ lực. Nhớ phân biệt 尽くす với 尽きる（つきる: cạn kiệt) cùng gốc. Thêm ví dụ: 全力を尽くす (dốc toàn lực) cũng là cụm cố định tương tự; nhớ 尽くす còn có nghĩa phục vụ hết lòng như 会社に尽くす (cống hiến cho công ty).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q11",
+              "number": "11",
+              "stem": "駅から博物館まではバスが（　　）出ているので、ほとんど待たずに乗ることができる。",
+              "target": null,
+              "options": [
+                "頻繁に",
+                "緊密に",
+                "活発に",
+                "円滑に"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Từ ga đến bảo tàng có xe buýt chạy thường xuyên nên hầu như không phải chờ là lên được xe. Đáp án ① 頻繁に（ひんぱんに）: thường xuyên, lặp lại nhiều lần. ② 緊密に（きんみつに）: chặt chẽ, khăng khít (liên lạc, quan hệ), không tả tần suất xe chạy. ③ 活発に（かっぱつに）: sôi nổi, tích cực (hoạt động), không dùng cho xe buýt. ④ 円滑に（えんかつに）: trôi chảy, suôn sẻ (tiến hành công việc), không chỉ tần suất. Chỉ 頻繁に mới diễn tả xe chạy nhiều chuyến liên tục; nhớ 頻繁 với 頻度（ひんど: tần suất) cùng gốc Hán. Thêm ví dụ: 頻繁に連絡を取る (liên lạc thường xuyên); từ này chỉ tần suất cao của hành động lặp lại, khác với しばしば (thỉnh thoảng) vốn tần suất thấp hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q12",
+              "number": "12",
+              "stem": "一日中歩いて（　　）疲れたので、今夜はゆっくり休みたい。",
+              "target": null,
+              "options": [
+                "すっきり",
+                "からからに",
+                "へとへとに",
+                "ぎっしり"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Đi bộ cả ngày nên tôi mệt rã rời, tối nay muốn nghỉ ngơi thật thoải mái. Đáp án ③ へとへとに: mệt lử, kiệt sức; へとへとに疲れた là cụm cố định. ① すっきり: sảng khoái, nhẹ nhõm, ngược nghĩa với mệt mỏi. ② からからに: khô khốc (のどがからから: cổ họng khô), chỉ khô chứ không chỉ mệt toàn thân. ④ ぎっしり: chật ních, đầy ắp (詰まる), không liên quan đến mệt mỏi. Từ láy tả mệt mỏi còn có くたくた・ぐったり, nhưng へとへと nhấn mạnh kiệt sức sau vận động kéo dài. Thêm ví dụ: へとへとになって帰る (lết về nhà trong tình trạng kiệt sức); từ láy này chỉ dùng cho người mệt sau lao động, không dùng cho vật hay máy móc.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q13",
+              "number": "13",
+              "stem": "母に相談したかったが、忙しそうだったので、なかなか話を（　　）ことができなかった。",
+              "target": null,
+              "options": [
+                "押し込む",
+                "切り出す",
+                "割り当てる",
+                "持ち上げる"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Tôi muốn hỏi ý kiến mẹ nhưng thấy mẹ bận nên mãi không mở lời được. Đáp án ② 切り出す（きりだす）: mở đầu, bắt đầu nói ra chuyện khó nói; 話を切り出す là cụm cố định. ① 押し込む（おしこむ）: nhét vào, đẩy vào, không dùng với 話を. ③ 割り当てる（わりあてる）: phân công, phân bổ (仕事を割り当てる), không hợp ngữ cảnh. ④ 持ち上げる（もちあげる）: nhấc lên, tâng bốc, không đi với 話. Chỉ 話を切り出す mới diễn tả việc gợi chuyện; nhớ 切り出す còn có nghĩa bắt đầu làm việc gì đó. Thêm ví dụ: なかなか話を切り出せない (mãi không mở lời được); mẫu này hay đi với なかなか〜ない để nhấn mạnh sự khó khăn khi bắt đầu câu chuyện nhạy cảm.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "title": "問題3",
+          "type": "paraphrase",
+          "instruction": "＿＿＿＿の言葉に意味が最も近いものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn cách diễn đạt có nghĩa gần nhất với từ gạch dưới.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q14",
+              "number": "14",
+              "stem": "この文は主人公の心情を［端的に］表している。",
+              "target": "端的に",
+              "options": [
+                "明白に",
+                "部分的に",
+                "大げさに",
+                "主に"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Câu văn này thể hiện tâm trạng nhân vật chính một cách ngắn gọn mà rõ ràng. 端的に（たんてきに）: ngắn gọn, súc tích mà trúng trọng tâm. Đáp án ① 明白に（めいはくに）: rõ ràng, dễ hiểu — gần nghĩa nhất vì 端的に vừa ngắn vừa rõ. ② 部分的に（ぶぶんてきに）: một phần, chỉ phạm vi, không liên quan đến cách diễn đạt. ③ 大げさに（おおげさに）: phóng đại, ngược với súc tích. ④ 主に（おもに）: chủ yếu, chỉ phạm vi chính, không phải cách diễn đạt. 端的に khác 簡潔に（かんけつに) ở chỗ nhấn mạnh nói trúng trọng tâm, không dài dòng. Thêm ví dụ: 端的に言えば (nói ngắn gọn thì); cụm này mở đầu khi tóm tắt ý chính, khác với 簡潔に述べる (trình bày ngắn gọn) vốn trang trọng hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q15",
+              "number": "15",
+              "stem": "［わずらわしい］作業がやっと終わった。",
+              "target": "わずらわしい",
+              "options": [
+                "苦手な",
+                "面倒な",
+                "単調な",
+                "膨大な"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Công việc phiền phức cuối cùng cũng xong. わずらわしい: phiền toái, rắc rối, gây khó chịu. Đáp án ② 面倒な（めんどうな）: phiền phức, rắc rối — gần nghĩa nhất. ① 苦手な（にがてな）: kém, không giỏi việc gì, chỉ năng lực chứ không phải tính chất phiền phức. ③ 単調な（たんちょうな）: đơn điệu, nhàm chán, khác với phiền phức. ④ 膨大な（ぼうだいな）: khổng lồ (về số lượng), không liên quan. Nhớ わずらわしい còn dùng cho quan hệ con người phiền hà (わずらわしい付き合い). Thêm ví dụ: わずらわしい手続き (thủ tục phiền phức); tính từ này tả cảm giác khó chịu vì rườm rà, khác với 面倒くさい (phiền chết đi được) vốn là khẩu ngữ suồng sã hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q16",
+              "number": "16",
+              "stem": "私は小学校の同級生の名前を［かろうじて］思い出した。",
+              "target": "かろうじて",
+              "options": [
+                "なぜか",
+                "何とか",
+                "すぐに",
+                "たまたま"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Tôi đã nhớ ra tên bạn học tiểu học một cách khó khăn lắm. かろうじて: suýt soát, khó khăn lắm mới làm được. Đáp án ② 何とか（なんとか）: bằng cách nào đó, khó khăn lắm mới làm được — gần nghĩa nhất. ① なぜか: không hiểu sao, chỉ lý do không rõ, không phải mức độ khó khăn. ③ すぐに: ngay lập tức, ngược với việc phải chật vật mới nhớ ra. ④ たまたま: tình cờ, ngẫu nhiên, không nhấn mạnh sự cố gắng. かろうじて thường đi với động từ khả năng ở giới hạn (かろうじて間に合った); đừng nhầm với やっと (cuối cùng thì).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q17",
+              "number": "17",
+              "stem": "彼は［自尊心］を取り戻した。",
+              "target": "自尊心",
+              "options": [
+                "イメージ",
+                "コントロール",
+                "スタイル",
+                "プライド"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Anh ấy đã lấy lại lòng tự trọng. 自尊心（じそんしん）: lòng tự tôn, tự trọng. Đáp án ④ プライド: lòng tự hào, tự trọng (từ tiếng Anh pride). ① イメージ: hình ảnh, ấn tượng trong mắt người khác, không phải lòng tự trọng. ② コントロール: kiểm soát, điều khiển, không liên quan. ③ スタイル: phong cách, kiểu dáng, không phải phẩm chất tinh thần. 自尊心を取り戻す nghĩa là lấy lại niềm kiêu hãnh; nhớ phân biệt 自尊心 (tự trọng lành mạnh) với 自負心（じふしん: tự phụ) và 虚栄心（きょえいしん: hư vinh). Thêm ví dụ: 自尊心が高い (lòng tự trọng cao) hay 自尊心を傷つける (làm tổn thương lòng tự trọng); nhớ プライドが高い cũng dùng tương tự, nhưng 自尊心 là từ Hán Việt trang trọng hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q18",
+              "number": "18",
+              "stem": "これは私にとって［ささいな］問題だ。",
+              "target": "ささいな",
+              "options": [
+                "重要な",
+                "新たな",
+                "小さな",
+                "深刻な"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Đây là vấn đề nhỏ nhặt đối với tôi. ささいな: nhỏ nhặt, không đáng kể. Đáp án ③ 小さな（ちいさな）: nhỏ — gần nghĩa nhất. ① 重要な（じゅうような）: quan trọng, ngược nghĩa hoàn toàn. ② 新たな（あらたな）: mới, không liên quan đến mức độ lớn nhỏ. ④ 深刻な（しんこくな）: nghiêm trọng, ngược nghĩa với nhỏ nhặt. ささいな thường đi với こと・問題・ミス để nhấn mạnh không đáng bận tâm; đừng nhầm với 細かい（こまかい: chi tiết nhỏ) vốn khác sắc thái. Thêm ví dụ: ささいなことでけんかする (cãi nhau vì chuyện nhỏ nhặt); từ này nhấn mạnh chuyện không đáng để bận tâm, khác với 小さい vốn chỉ kích thước nhỏ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q19",
+              "number": "19",
+              "stem": "佐藤さんは少し［とまどって］いるようだった。",
+              "target": "とまどって",
+              "options": [
+                "困って",
+                "驚いて",
+                "怖がって",
+                "悔やんで"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Anh Sato có vẻ hơi bối rối, lúng túng. とまどう: bối rối, không biết xử trí ra sao. Đáp án ① 困って（こまって）: lúng túng, khó xử — gần nghĩa nhất. ② 驚いて（おどろいて）: ngạc nhiên, là cảm xúc khác, không phải lúng túng. ③ 怖がって（こわがって）: sợ hãi, không hợp ngữ cảnh. ④ 悔やんで（くやんで）: hối hận, ân hận, không liên quan. とまどう là động từ chỉ trạng thái bối rối trước tình huống bất ngờ; nhớ cụm とまどいを隠せない (không giấu nổi vẻ bối rối). Thêm ví dụ: とまどいながら答える (trả lời trong lúc bối rối); động từ này tả trạng thái nhất thời trước tình huống bất ngờ, khác với 困る (gặp khó khăn) vốn rộng hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "title": "問題4",
+          "type": "usage",
+          "instruction": "次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn câu dùng từ đã cho đúng nhất.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q20",
+              "number": "20",
+              "stem": "規制",
+              "target": null,
+              "options": [
+                "光熱費を最小限に規制して、家計の負担を減らしている。",
+                "今年は就職活動で忙しくなるので、アルバイトは規制するつもりだ。",
+                "マラソン大会当日は交通が規制され、一部の道路が通行止めになる。",
+                "この授業は少人数で行われるため、受講できる学生数が規制されている。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 規制（きせい）: quy định hạn chế do cơ quan có thẩm quyền áp đặt. Đáp án ③: Vào ngày marathon, giao thông bị hạn chế, một số đường cấm lưu thông — đúng vì 規制 do chính quyền áp đặt lên giao thông. ① sai: tiền điện nước không thể bị 規制 mà phải 節約する (tiết kiệm) hay 抑える (kìm lại). ② sai: việc làm thêm của bản thân không phải đối tượng bị 規制, phải nói 減らす・やめる. ④ sai: số sinh viên được nhận không bị 規制 mà 制限されている (giới hạn số lượng). Phân biệt 規制 (hạn chế bằng quy định pháp lý) với 制限 (giới hạn chung) và 禁止 (cấm hẳn).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q21",
+              "number": "21",
+              "stem": "入手",
+              "target": null,
+              "options": [
+                "A社は今回の不祥事に関して、世間から多くの批判を入手した。",
+                "社会人になって初めて入手した給料で、両親に贈り物をした。",
+                "高橋氏は幼いころから音楽の才能を発揮し、数々の賞を入手した。",
+                "海外に留学する際には、現地の生活に役立つ情報を入手しておくといい。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 入手（にゅうしゅ）する: có được, thu thập (thông tin, đồ vật) bằng nỗ lực tìm kiếm. Đáp án ④: Khi du học, nên tìm hiểu trước thông tin hữu ích cho cuộc sống ở đó — đúng vì 情報 là tân ngữ điển hình của 入手する. ① sai: 批判 (lời chỉ trích) không thể 入手 mà phải 受ける・浴びる. ② sai: 給料 (lương) không 入手 mà もらう・受け取る. ③ sai: 賞 (giải thưởng) không 入手 mà 受賞する・取る. Nhớ 入手 chỉ dùng cho thứ có được nhờ tìm kiếm, mua bán, thu thập; đừng nhầm với 入手困難 (khó kiếm được). Thêm ví dụ: 資料を入手する (thu thập tài liệu); 入手する thường đi với 情報・資料・チケット (vé) — những thứ phải tìm kiếm mới có được, khác với 手に入れる vốn khẩu ngữ hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q22",
+              "number": "22",
+              "stem": "素早い",
+              "target": null,
+              "options": [
+                "警察の素早い対応によって、逃走した犯人はその日のうちに逮捕された。",
+                "窓を開けていたら強い風が吹いて、机の上の紙が素早く飛んでしまった。",
+                "鈴木教授は話し方が素早いので、講義の内容が聞き取れないことがある。",
+                "森氏の小説は人気があって、新しい作品が発売されると素早く売り切れてしまう。"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 素早い（すばやい）: nhanh nhẹn, thao tác nhanh, chủ yếu nói hành động có chủ ý của con người. Đáp án ①: Nhờ cảnh sát phản ứng nhanh, tội phạm bỏ trốn đã bị bắt ngay trong ngày — đúng. ② sai: giấy bị gió thổi bay là hiện tượng tự nhiên, không dùng 素早く mà dùng さっと・あっという間に. ③ sai: cách nói nhanh phải là 話すのが早い; 素早い không tả tốc độ nói. ④ sai: hàng bán hết nhanh là kết quả, không phải hành động nhanh nhẹn, phải nói すぐに・あっという間に売り切れる. Phân biệt 素早い (nhanh nhẹn khéo léo) với 早い (nhanh chung) và 迅速な (nhanh chóng, trang trọng).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q23",
+              "number": "23",
+              "stem": "経緯",
+              "target": null,
+              "options": [
+                "今年の夏休みは、毎日の経緯を日記に書いて記録に残すことにした。",
+                "社長は今日の会議で、A社との契約問題が解決に至った経緯を説明した。",
+                "この語学学校では、初級と中級の間に初中級という経緯を組み入れている。",
+                "出張でA工場を訪れ、自動車が製造される経緯を視察した。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 経緯（けいい）: diễn biến, quá trình dẫn đến một kết quả hay sự việc. Đáp án ②: Giám đốc giải thích diễn biến dẫn đến việc giải quyết vấn đề hợp đồng với công ty A — đúng. ① sai: việc viết nhật ký mỗi ngày không phải 経緯 mà là 出来事・様子. ③ sai: cấp độ trung cấp không phải 経緯 mà là レベル・段階. ④ sai: quá trình sản xuất ô tô là 過程・工程, còn 経緯 chỉ quá trình dẫn đến một sự kiện hay kết quả cụ thể. Nhớ cụm 経緯を説明する・経緯を知る rất hay gặp trong đề N1. Thêm ví dụ: 事件の経緯を調べる (điều tra diễn biến vụ việc); từ này luôn gắn với một sự việc đã xảy ra và quá trình dẫn đến nó, không dùng cho quy trình sản xuất hay kế hoạch tương lai.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q24",
+              "number": "24",
+              "stem": "退く",
+              "target": null,
+              "options": [
+                "不規則な生活を退いてから、体調がよくなってきたと感じている。",
+                "佐藤氏は社長の地位を退いた後も、会社への影響力を持ちつづけた。",
+                "仕事が忙しい時期を退いたら、休暇を取って家族と旅行しようと思っている。",
+                "A市の財政は一時の危機的状況を退いたが、いまだに厳しい運営が続いている。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 退く ở đây đọc しりぞく: rút lui khỏi vị trí, chức vụ. Đáp án ②: Ông Sato sau khi rời khỏi vị trí giám đốc vẫn giữ ảnh hưởng với công ty — đúng vì 地位を退く là cụm cố định. ① sai: lối sống không điều độ không thể 退く mà phải 改める・やめる. ③ sai: thời kỳ bận rộn không 退く mà 過ぎる・終わる. ④ sai: tình hình khủng hoảng tài chính không 退く mà 脱する・乗り越える. Nhớ 退く còn đọc ひく (lùi lại, 後へ退く) và 退職（たいしょく: nghỉ việc) cùng gốc. Thêm ví dụ: 第一線から退く (rút khỏi tuyến đầu); 退く còn dùng cho việc rút lui khỏi vị trí lãnh đạo hay giã từ sự nghiệp, khác với 辞める (nghỉ việc) vốn chung chung hơn.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q25",
+              "number": "25",
+              "stem": "還元",
+              "target": null,
+              "options": [
+                "林選手は、連日の試合で消耗した体力を還元するため、しばらく休養するそうだ。",
+                "参加の申し込みを取り消した場合、事前に支払った参加費は還元される。",
+                "一時減少した車の生産台数は、今年になって徐々に還元してきた。",
+                "A社は、会社が得た利益を自然保護活動を通じて社会に還元している。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Từ 還元（かんげん）する: trả lại, hoàn trả lợi ích cho xã hội hay cộng đồng. Đáp án ④: Công ty A đem lợi nhuận trả lại cho xã hội qua hoạt động bảo vệ thiên nhiên — đúng vì 社会に還元する là cụm cố định. ① sai: thể lực hao mòn không 還元 mà 回復する (hồi phục). ② sai: phí tham gia được trả lại không phải 還元 mà 返金される. ③ sai: sản lượng xe giảm rồi tăng lại không 還元 mà 回復してきた. Phân biệt 還元 (trả lại cho cộng đồng) với 返還 (trả lại đồ vật) và 還付 (hoàn tiền thuế).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "title": "問題5",
+          "type": "grammar",
+          "instruction": "次の文の（　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Chọn mẫu ngữ pháp điền vào chỗ trống thích hợp nhất.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q26",
+              "number": "26",
+              "stem": "アナウンサー「次の試合は優勝候補同士の対決です。（　　）どちらが勝つのでしょうか。」",
+              "target": null,
+              "options": [
+                "ついに",
+                "まさか",
+                "どうやら",
+                "果たして"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu (phát thanh viên): Trận tới là cuộc đối đầu giữa các ứng viên vô địch. Không biết rốt cuộc bên nào sẽ thắng đây. Đáp án ④ 果たして（はたして）: rốt cuộc, không biết rồi sẽ ra sao — dùng trước câu hỏi về kết quả chưa biết. ① ついに: cuối cùng (sau quá trình dài), không hợp với phỏng đoán mở. ② まさか: lẽ nào, không thể nào — diễn tả phủ định bất ngờ, không dùng để hỏi kết quả. ③ どうやら: có vẻ như, dựa trên quan sát, không hợp với câu hỏi mở về tương lai. 果たして thường đi với câu hỏi だろうか; nhớ phân biệt với 果たして〜か (liệu có... không).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q27",
+              "number": "27",
+              "stem": "相手の意見に対して、どんな反論を（　　）自由だが、自分の考えを一方的に押し付けるのはよくないと思う。",
+              "target": null,
+              "options": [
+                "する以上",
+                "しつつも",
+                "しようと",
+                "している限りは"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Đối với ý kiến của đối phương, dù phản bác thế nào cũng là tự do, nhưng áp đặt một chiều suy nghĩ của mình thì không tốt. Đáp án ③ しようと: どんな〜しようと nghĩa là dù có làm gì đi nữa (nhượng bộ giả định). ① する以上: vì đã làm... thì phải (nghĩa vụ, hệ quả tất yếu), không hợp. ② しつつも: trong khi làm... nhưng (hai việc đồng thời), không diễn tả dù thế nào. ④ している限りは: trong chừng mực còn đang làm..., chỉ điều kiện về thời gian, không hợp. Mẫu どんなに〜ても・ようと là mẫu nhượng bộ N1; nhớ しようと còn dùng trong しようとする (định làm).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q28",
+              "number": "28",
+              "stem": "A公園ではバーベキューや釣りもできるので、親子で一日楽しめる。週末（　　）、いつも朝から家族連れでいっぱいだ。",
+              "target": null,
+              "options": [
+                "につき",
+                "を機に",
+                "をもって",
+                "ともなれば"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Công viên A có thể nướng thịt, câu cá nên cha mẹ con cái vui chơi cả ngày. Cứ đến cuối tuần là từ sáng đã đông nghẹt gia đình. Đáp án ④ ともなれば: cứ đến (thời điểm) là... — mẫu N1 diễn tả khi đến lúc đó thì sự việc lặp lại. ① につき: mỗi, theo từng (一人につき), không hợp. ② を機に: nhân dịp, lấy cớ một sự kiện đặc biệt; cuối tuần không phải dịp đặc biệt. ③ をもって: bằng, với (phương tiện, cách thức), không hợp. 週末ともなれば nhấn mạnh cứ đến cuối tuần thì cảnh tượng lặp lại; phân biệt với 〜となると (khi trở thành) và 〜ともなると.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q29",
+              "number": "29",
+              "stem": "「このプロジェクトが成功（　　）、リーダーの君にかかっている。」と課長に言われ、やる気が高まった。",
+              "target": null,
+              "options": [
+                "するもしないも",
+                "するやらしないやら",
+                "するなりしないなり",
+                "するということかしないということか"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Trưởng phòng nói: Dự án này thành công hay không đều tùy thuộc vào cậu, người lãnh đạo đấy, khiến tôi càng thêm quyết tâm. Đáp án ① するもしないも: thành công hay không — mẫu 〜も〜も diễn tả hai khả năng đối lập đều phụ thuộc vào một yếu tố. ② するやらしないやら: không biết là làm hay không (mơ hồ, lúng túng), không hợp với cấu trúc tùy thuộc vào. ③ するなりしないなり: ngay khi làm hay không làm (ngay sau đó), sai nghĩa hoàn toàn. ④ するということかしないということか: cách diễn đạt dài dòng, không phải mẫu cố định đi với にかかっている. Mẫu 〜も〜も + にかかっている là collocation cần nhớ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q30",
+              "number": "30",
+              "stem": "昨日初めてハンバーグを作ったが、家族にあまりおいしくないと言われてしまった。今度は絶対おいしく（　　）。",
+              "target": null,
+              "options": [
+                "作るものか",
+                "作る始末だ",
+                "作ってみせる",
+                "作りつつある"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Hôm qua lần đầu làm hamburger nhưng bị gia đình chê không ngon. Lần tới nhất định tôi sẽ làm thật ngon cho xem. Đáp án ③ 作ってみせる: nhất định sẽ làm cho xem — diễn tả quyết tâm mạnh mẽ. ① 作るものか: đời nào làm, tuyệt đối không làm — ngược ý quyết tâm. ② 作る始末だ: kết cục lại thành ra làm (kết quả ngoài ý muốn, tiêu cực), không hợp. ④ 作りつつある: đang trong quá trình làm, không diễn tả quyết tâm tương lai. Mẫu 〜てみせる diễn tả ý chí sẽ làm cho mọi người thấy; nhớ phân biệt với 〜てみる (thử làm) và 〜てしまう (lỡ làm).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q31",
+              "number": "31",
+              "stem": "このパソコンは新品だと10万円はするが、中古なら高くても4、5万円（　　）。",
+              "target": null,
+              "options": [
+                "に上る",
+                "といったところだ",
+                "でもあるまい",
+                "どころではない"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Máy tính này mới thì 100.000 yên, nhưng hàng cũ thì cao lắm cũng chỉ 40-50.000 yên là cùng. Đáp án ② といったところだ: chỉ khoảng chừng đó thôi — diễn tả ước lượng giới hạn tối đa. ① に上る: lên tới (con số lớn), dùng cho tổng số hay số lượng lớn, không hợp với ước lượng chỉ tầm đó. ③ でもあるまい: chắc là không... đâu (phủ định suy đoán), không hợp ngữ cảnh. ④ どころではない: còn lâu mới, không phải lúc nói đến chuyện đó, sai ngữ cảnh. Mẫu 高くても〜といったところだ dùng để ước lượng mức tối đa; phân biệt với 〜というところだ (chừng đó) và 〜どころか (huống chi).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q32",
+              "number": "32",
+              "stem": "数々の名曲を生み出し、天才作曲家と呼ばれる山川氏だが、天才（　　）苦悩もあったという。",
+              "target": null,
+              "options": [
+                "とし得る",
+                "であるがごとき",
+                "とせざるを得ない",
+                "であるがゆえの"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Ông Yamakawa sáng tác nhiều danh khúc, được gọi là nhà soạn nhạc thiên tài, nhưng cũng có nỗi khổ đau chính vì là thiên tài. Đáp án ④ であるがゆえの: chính vì là... nên — diễn tả nguyên nhân sâu xa. ① とし得る: có thể coi là, chỉ khả năng đánh giá, không nối được với 苦悩. ② であるがごとき: cứ như thể là... (so sánh), không hợp ngữ cảnh. ③ とせざるを得ない: đành phải làm, diễn tả bắt buộc, không phải nguyên nhân. Mẫu N + であるがゆえの + N diễn tả nỗi khổ chính vì là thiên tài; nhớ がゆえに (vì) cùng gốc, khác với せいで (tại, mang sắc thái tiêu cực).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q33",
+              "number": "33",
+              "stem": "今回の市長選挙で、川西氏は、福祉や教育の充実を訴えて市民の心を（　　）、支持が得られず、落選に終わった。",
+              "target": null,
+              "options": [
+                "つかもうとしたものの",
+                "つかみきれなかったものの",
+                "つかもうとしたからといって",
+                "つかみきれなかったからといって"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Trong cuộc bầu cử thị trưởng lần này, ông Kawanishi kêu gọi cải thiện phúc lợi, giáo dục, đã định chiếm được lòng dân, nhưng không được ủng hộ nên thất cử. Đáp án ① つかもうとしたものの: đã định nắm bắt nhưng... — cố gắng nhưng kết quả trái ngược. ② つかみきれなかったものの sai vì ものの cần sự tương phản: không nắm được lòng dân với không được ủng hộ là cùng chiều, không tương phản. ③ つかもうとしたからといって: chỉ vì đã định... thì không có nghĩa là... (lập luận phản bác), không hợp mạch văn. ④ つかみきれなかったからといって: tương tự, sai logic. Mẫu 〜たものの nghĩa là tuy đã... nhưng (kết quả trái ngược); nhớ phân biệt với 〜ものの (tuy) và 〜とはいえ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q34",
+              "number": "34",
+              "stem": "弟は就職活動がうまくいかず大変そうだが、私が代わることもできないので、自分の力で（　　）。",
+              "target": null,
+              "options": [
+                "頑張れるに決まっている",
+                "頑張ってもらうしかない",
+                "頑張れないこともない",
+                "頑張ってしまうところがある"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Em trai tôi xin việc không suôn sẻ, trông rất vất vả, nhưng tôi cũng không thể thay em được nên đành để em tự cố gắng bằng sức mình. Đáp án ② 頑張ってもらうしかない: chỉ còn cách nhờ em cố gắng — しかない diễn tả không còn cách nào khác. ① 頑張れるに決まっている: chắc chắn làm được — quá khẳng định, không hợp với tình thế khó khăn. ③ 頑張れないこともない: không phải là không làm được — diễn tả khả năng, không phải sự bất đắc dĩ. ④ 頑張ってしまうところがある: có tật hay cố quá — chỉ thói quen, sai ngữ cảnh. Mẫu 〜てもらうしかない diễn tả đành phải nhờ người khác; nhớ しかない khác だけ (chỉ) ở sắc thái bất đắc dĩ.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q35",
+              "number": "35",
+              "stem": "（メールで）風邪の具合はいかがですか。今年の風邪は長引くみたいですから、どうぞお気をつけください。一日も早く回復（　　）。",
+              "target": null,
+              "options": [
+                "されますように",
+                "願ってはどうですか",
+                "いたしたく思います",
+                "していらっしゃるでしょうか"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu (email): Dạo này anh/chị bị cảm thế nào rồi ạ? Nghe nói cảm năm nay kéo dài, mong anh/chị giữ gìn sức khỏe. Mong anh/chị sớm bình phục. Đáp án ① されますように: cầu mong anh/chị sớm bình phục — kính ngữ 回復される + ように tạo thành lời chúc trang trọng. ② 願ってはどうですか: sao anh không cầu mong...? — gợi ý cho người nghe, sai đối tượng. ③ いたしたく思います: tôi muốn làm... (khiêm nhường ngữ về hành động của mình), không dùng để chúc người khác. ④ していらっしゃるでしょうか: anh/chị có đang... không ạ? — là câu hỏi, không phải lời chúc. Mẫu 一日も早く回復されますように là cách chúc sức khỏe trang trọng; nhớ 回復する đọc かいふくする.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "title": "問題6",
+          "type": "ordering",
+          "instruction": "次の文の＿＿★＿＿に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Sắp xếp các mảnh câu để điền vào vị trí ★ cho đúng.",
+          "passage": null,
+          "passages": null,
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q36",
+              "number": "36",
+              "stem": "町の夏祭りに行くときはいつも一人だ。一人で＿＿＿ ＿★＿ ＿＿＿ ＿＿＿約束して一緒に行く必要もないからだ。",
+              "target": null,
+              "options": [
+                "誰かと",
+                "誰かしら",
+                "行っても",
+                "友達に会うので"
+              ],
+              "answer": 1,
+              "answerDisputed": true,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Đi lễ hội mùa hè trong phố lúc nào tôi cũng đi một mình. Đi một mình thì thế nào cũng gặp bạn bè nên không cần hẹn trước để đi cùng. Sắp xếp đúng: 一人で行っても誰かしら友達に会うので約束して一緒に行く必要もないからだ. ★ là 誰かしら (②): ai đó, người nào đó — đi một mình mà vẫn gặp bạn. ① 誰かと: cùng với ai — mâu thuẫn với 一人で. ③ 行っても: dù có đi — đứng đầu mệnh đề nhượng bộ. ④ 友達に会うので: vì gặp bạn bè — đứng cuối mệnh đề lý do. Lưu ý: đáp án này trong file nguồn bị gắn cờ answerDisputed (đáp án tham khảo, không phải key chính thức của JEES), nên cần đối chiếu thêm khi có key chính thức.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q37",
+              "number": "37",
+              "stem": "先月初めて出版した自分の小説の売れ行きが気になっているが、友人の前では、そんなこと＿＿＿ ＿★＿ ＿＿＿ ＿＿＿言ってしまう。",
+              "target": null,
+              "options": [
+                "とか",
+                "どうだって",
+                "かまわない",
+                "本心とは違うことを"
+              ],
+              "answer": 2,
+              "answerDisputed": true,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Tôi đang bận tâm về doanh số cuốn tiểu thuyết đầu tay xuất bản tháng trước, nhưng trước mặt bạn bè lại buột miệng nói những lời trái với lòng mình. Sắp xếp đúng: そんなことどうだってかまわないとか本心とは違うことを言ってしまう. ★ là かまわない (③): không quan tâm, chẳng sao — どうだってかまわない nghĩa là thế nào cũng được, chẳng bận tâm. ① とか: liệt kê ví dụ, nói những điều như là... ② どうだって: thế nào cũng được — đi trước かまわない. ④ 本心とは違うことを: những điều trái với lòng mình — tân ngữ của 言ってしまう. Lưu ý: câu này bị gắn cờ answerDisputed trong file nguồn; đây là đáp án theo key tham khảo Saromalang, chưa phải key chính thức của JEES, chỉ dùng để tham khảo.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q38",
+              "number": "38",
+              "stem": "授業のレポートなどでインターネット上のデータを使用するときは、情報が正しい＿＿＿ ＿＿＿ ＿★＿ ＿＿＿も重要である。",
+              "target": null,
+              "options": [
+                "か否か",
+                "確認すること",
+                "いつのデータかを",
+                "だけでなく"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Khi dùng dữ liệu trên mạng cho báo cáo ở lớp, không chỉ cần kiểm tra thông tin có đúng hay không, mà việc xác nhận đó là dữ liệu từ khi nào cũng quan trọng. Sắp xếp đúng: 情報が正しいか否かだけでなく、いつのデータかを確認することも重要である. ★ là いつのデータかを (③). ① か否か: hay không — nối sau 正しい. ② 確認すること: việc xác nhận — chủ ngữ của も重要である. ④ だけでなく: không chỉ... mà còn — đi sau か否か. Mẫu 〜だけでなく〜も là mẫu song song N1; nhớ か否か (かひか) là cách nói trang trọng của かどうか. Mẹo làm bài: với dạng ★, hãy ráp thử từng mảnh theo trật tự ngữ pháp — chủ ngữ, tân ngữ, động từ — rồi đọc lại cả câu xem có trôi chảy không, thay vì đoán theo cảm giác.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q39",
+              "number": "39",
+              "stem": "部屋が汚いことを＿＿＿ ＿＿＿ ＿★＿ ＿＿＿、まだ汚いと言われた。",
+              "target": null,
+              "options": [
+                "これ以上",
+                "親に注意されて",
+                "きれいにしたつもりだったが",
+                "きれいにしようがないくらい"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Bị bố mẹ nhắc vì phòng bẩn, tôi cứ tưởng mình đã dọn sạch đến mức không thể sạch hơn được nữa, vậy mà vẫn bị nói là còn bẩn. Sắp xếp đúng: 部屋が汚いことを親に注意されてこれ以上きれいにしようがないくらい、きれいにしたつもりだったが、まだ汚いと言われた. ★ là きれいにしようがないくらい (④): đến mức không thể làm sạch hơn được nữa. ① これ以上: hơn thế nữa — đi trước きれいにしようがないくらい. ② 親に注意されて: bị bố mẹ nhắc nhở — mở đầu nguyên nhân. ③ きれいにしたつもりだったが: cứ tưởng đã dọn sạch nhưng — mệnh đề tương phản trước まだ汚いと言われた. Mẫu 〜ようがない nghĩa là không có cách nào làm...; phân biệt với 〜ようもない. Mẹo làm bài: dạng ★ thường có một cụm chỉ mức độ (〜くらい) và một mệnh đề tương phản (〜つもりだったが); xác định hai mốc này trước rồi xếp các mảnh còn lại vào giữa.",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q40",
+              "number": "40",
+              "stem": "政府は景気回復のための政策を進めてはいるが、景気が回復してきている ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿現状である。",
+              "target": null,
+              "options": [
+                "企業もまだ多い",
+                "までに至らない",
+                "と実感できる",
+                "というのが"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": "Dịch câu: Chính phủ đang thúc đẩy chính sách phục hồi kinh tế, nhưng thực trạng là vẫn còn nhiều doanh nghiệp chưa cảm nhận được kinh tế đang hồi phục. Sắp xếp đúng: 景気が回復してきていると実感できるまでに至らない企業もまだ多いというのが現状である. ★ là 企業もまだ多い (①): vẫn còn nhiều doanh nghiệp như vậy. ② までに至らない: chưa đạt tới mức... — đi sau と実感できる. ③ と実感できる: có thể cảm nhận được rằng... — nối sau 回復してきている. ④ というのが: việc... là — danh từ hóa mệnh đề làm chủ ngữ của 現状である. Mẫu 〜までに至らない diễn tả chưa đạt tới giai đoạn; nhớ 至る（いたる: đạt tới) và 実感（じっかん: cảm nhận thực tế).",
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "title": "問題7",
+          "type": "cloze",
+          "instruction": "次の文章を読んで、文章全体の趣旨を踏まえて、（41）から（45）の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn và chọn từ thích hợp nhất để điền vào (41)–(45).",
+          "passage": "近くの商店街を歩いていたら、新しい店ができていた。お好み焼き屋のようだ。さりげなく覗くと、客はまばらで、しらじらとした灯りがテーブルに反射している。一緒にいた友人と「大丈夫なのかな、こういう店」などと言いながら通り過ぎようとしたら、突然ドアが開いてエプロンをした若者が飛び出してきた。「よろしくお願いしますッ！」と店のカードを差し出す。勢いにのまれて受け取ると、ぺこりと一礼して戻っていった。店を覗いていた私たちに気がついて、反射的に店から（41）。\n「やるねえ、あの子」と友人。彼女は企業の管理職である。理屈ばかりで身体が動かない若者が多いとぼやき（注1）「ああいうのが一人、部下に（42）」と言った。「ほんとほんと」と私。\n（43）だって若いころは、考えることと身体が動くことの間に時差がなかった。駆け出しの編集者時代、ロケやスタジオ撮影の現場では、指示されるより先に走りだしたものだ――。友人に向かって自画自賛しながら、頭の隅で思っていた。本当は今だって、そうじゃなきゃマズインじゃないか、と。\nフリーランサー（注2）の私は、一生、管理職になることはない。アルバイトか店主かは知らないが、あの若者と同じ立場なのだ。（44）いつの間にか、ひどく腰が重くなっている（注3）。\nよし、明日からは臨戦態勢（注4）でいくぞ。見習うべきは（45）。思わず苦笑した。しかし気分は悪くない。若者よ、ありがとう。\n（日本エッセイスト・クラブ編『散歩とカツ丼―10年版ベスト・エッセイ集』による）",
+          "passages": null,
+          "images": null,
+          "meta": {
+            "note": "（注1）ぼやく：不満に思っていることを独り言のように言う　（注2）フリーランサー：組織に所属せず個人で仕事をしている人　（注3）腰が重くなっている：行動を起こすのが遅くなっている　（注4）臨戦態勢：ここでは、いつでも動けるように準備ができている状態",
+            "uncertain": [
+              {
+                "note": "「そうじゃなきゃマズインじゃないか」— trên ảnh e2-05 đọc là マズイン; có thể là マズイんじゃないか (ん nhỏ). Ghi nguyên văn như thấy trên giấy.",
+                "question": 43
+              }
+            ]
+          },
+          "questions": [
+            {
+              "id": "2016-07-q41",
+              "number": "41",
+              "stem": "（41）に入るものとして最もよいもの",
+              "target": null,
+              "options": [
+                "飛び出してくることもあった",
+                "飛び出してくるかもしれなかった",
+                "飛び出してきたほどだ",
+                "飛び出してきたのだろう"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q42",
+              "number": "42",
+              "stem": "（42）に入るものとして最もよいもの",
+              "target": null,
+              "options": [
+                "いたとしてもね",
+                "いたらなあ",
+                "いたとはなあ",
+                "いたんだけどね"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q43",
+              "number": "43",
+              "stem": "（43）に入るものとして最もよいもの",
+              "target": null,
+              "options": [
+                "彼女",
+                "部下",
+                "私",
+                "あの子"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q44",
+              "number": "44",
+              "stem": "（44）に入るものとして最もよいもの",
+              "target": null,
+              "options": [
+                "すると",
+                "なのに",
+                "こうして",
+                "それどころか"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q45",
+              "number": "45",
+              "stem": "（45）に入るものとして最もよいもの",
+              "target": null,
+              "options": [
+                "あの若者だ",
+                "あの若者だからか",
+                "あの若者だそうだ",
+                "あの若者だと思っていた"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "title": "問題8",
+          "type": "reading-short",
+          "instruction": "問題8 次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc các bài (1)–(4) rồi chọn đáp án đúng nhất cho câu hỏi sau mỗi bài.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "(1)",
+              "note": "",
+              "text": "（1）以下は、ある会社の海外駐在員が受け取ったメールである。\nムンバイ工場 主任\n高城洋二様\nお世話になっております。本社秘書課の横山です。\n来月の副社長出張のスケジュールに関して、以下変更のご連絡です。\n8月8日（月）にムンバイ工場視察の予定でしたが、本社にて会議が入り、副社長のムンバイ到着は9日（火）22時となる見込みです。お手数をおかけしますが、視察日程の調整を翌日以降でお願いいたします。また視察後に予定していた、ムンバイ日本商工会会長の竹内様との面談の調整もお願いいたします。なお、ムンバイ出発は8月12日（金）で変更ありません。\n以上、よろしくお願いいたします。\n秘書課\n横山陽一"
+            },
+            {
+              "label": "(2)",
+              "note": "",
+              "text": "（2）「自分は間違ってない」と思うことから始まる怒りは、妥当な怒りです。少しも後ろめたくありません。\nむしろ、「間違ってない」と思いながら怒りを抑えてしまったときのほうが後味は悪いのです。「なんで怒らなかったんだろう」という後悔は、惨めな気持ちになって長く続きます。\n怒りを抑えてばかりいると、この惨めな気持ちにも慣れてしまいます。敗北感に慣らされてしまうのです。わたしはこれがいちばん怖いと思っています。\n（和田秀樹「腹が立ったら怒りなさい」による）"
+            },
+            {
+              "label": "(3)",
+              "note": "",
+              "text": "（3）引っ越しというのは、誰にとっても面倒だが、いい面もあるだろう。すなわち、これまでの生活を振り返り、今後望むような生活を思い描きながら、そのために不要なものをどんどん処分する機会である、と。そういう意味では、引っ越しは日常生活を更生させるよいきっかけでもあるはずだ。\n私はいつもそのきっかけを活かしたいと思いながらも、なかなか実行するに至らない。むしろ何十年も、まるで亀のごとく重い物を背負いながら転々としてきたわけである。\n（マイク・モラスキー 日本経済新聞2014年3月25日付夕刊による）"
+            },
+            {
+              "label": "(4)",
+              "note": "",
+              "text": "（4）いま人間の欲望がいろいろと問題になっているのは、それが余りにも膨みすぎて、欲望の充足それ自体が目的と化し、本来の意味、つまり私たちの必要を満たし、私たちに心身の安定とやすらぎ（幸福）をもたらす範囲を遥かに逸脱してしまったことにある。\n私たちの多くはこの過度に肥大した欲望ゆえに、日々を楽しく過せるどころか、絶えざる欲求不満に苛まれるという不幸な状態に陥っている。\n（鈴木孝夫「人にはどれだけの物が必要か―ミニマム生活のすすめ」による）"
+            }
+          ],
+          "images": null,
+          "meta": {
+            "uncertain": []
+          },
+          "questions": [
+            {
+              "id": "2016-07-q46",
+              "number": "46",
+              "stem": "このメールを受け取った人がしなければならないことは何か。",
+              "target": null,
+              "options": [
+                "副社長の工場視察を8月9日に変更し、竹内さんとの面談日程も調整する。",
+                "副社長の工場視察と竹内さんとの面談を8月10日以降で再調整する。",
+                "副社長の工場視察の日程と帰国日が変更になったことを竹内さんに連絡する。",
+                "副社長の工場視察後の面談がキャンセルになったことを竹内さんに連絡する。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q47",
+              "number": "47",
+              "stem": "筆者の考えに合うものはどれか。",
+              "target": null,
+              "options": [
+                "怒りの原因を明らかにしたいなら、怒りをごまかさないほうがいい。",
+                "怒りを抑えていると、ますます怒りが増してしまう。",
+                "自分が間違っていないと思うなら、怒りを抑えなくていい。",
+                "自分が間違っていると気づけば、怒りは長く続かない。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(2)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q48",
+              "number": "48",
+              "stem": "引っ越しについて、筆者はどのように述べているか。",
+              "target": null,
+              "options": [
+                "不要なものを捨てる機会であり、自分もそのための引っ越しを何度もしている。",
+                "望むような生活をするためであり、自分もいい場所があれば引っ越しをしたい。",
+                "生活を一新する機会だが、自分は引っ越しをしてもそれを活かせていない。",
+                "いい面もあるが、自分は面倒であまり引っ越しをしていない。"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(3)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q49",
+              "number": "49",
+              "stem": "欲望について、筆者はどのように述べているか。",
+              "target": null,
+              "options": [
+                "欲望が満たされたため、本当に必要なものがわからなくなっている。",
+                "欲望が簡単に満たされるために、日々の楽しみが失われている。",
+                "欲望が膨みすぎて、欲望を満たすことをあきらめるようになっている。",
+                "欲望が膨みすぎたため、幸福が感じられなくなっている。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(4)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "title": "問題9",
+          "type": "reading",
+          "instruction": "問題9 次の（1）から（3）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc các bài (1)–(3) rồi chọn đáp án đúng nhất cho các câu hỏi sau mỗi bài.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "(1)",
+              "note": "（注1）これに尽きる：これしかない　（注2）ポテンシャル：ここでは、可能性",
+              "text": "（1）いつでも帰ってこられる場所があると思っていられるのは、ずいぶんと心強いことだと思うんです。別に帰ってこなくてもいい。「帰れるところがある」と思っている人と、そんな場所がない人では、人生の選択肢の数が違う。当たり前ですけれど、「退路のある」人の方が発想がずっと自由になれる。ずっと冒険的になれる。\n親子関係も同じじゃないかと思います。10年ほど前に高校を卒業した娘が東京へ行くときに、ぼくが娘に言ったのは二つだけです。「金なら貸すぞ」と「困ったらいつでも帰っておいで」。親が子どもに向かって言ってあげられる言葉はこれに尽きるん（注1）じゃないでしょうか。泊まるところがなかったら、いつだって君のためのご飯とベッドは用意してあるよ。この言葉だけは親はどんなことがあっても意地でも言い続けないといけないと思うんです。「そんなに甘やかすと自立の妨げになる」と苦言を言う人もいますけれど、ぼくはそれは違うと思う。\n「人間は弱い」というのがぼくの人間観の根本なんです。だから、最優先の仕事はどうやってその弱い人間を慰め、癒し、支援する場を安定的に確保するか、です。（中略）家は、メンバーのポテンシャル（注2）を高めたり、競争に勝つために鍛えたりするための場じゃない。そういう機会なら家の外にいくらでもある。家というのは、外に出て、傷つき、力尽き、壊れてしまったメンバーがその傷を癒して、また外へ出て行く元気を回復するための備えの場であるべきだとぼくは思っています。\n（内田樹「ぼくの住まい論」による）"
+            },
+            {
+              "label": "(2)",
+              "note": "（注1）芸当：普通の人にはまねのできない技　（注2）腕を上げる：技術を上達させる",
+              "text": "（2）何であれ、一個の製品を完璧に仕上げるのに要求される技能は、たいへんなものです。そんな芸当（注1）が可能な職人の数は限られていることでしょう。作り出せる製品の数も、自然と限られています。ところが、作業工程を細分化してみますと、個々の工程は意外に単純だったりします。より単純な、一つひとつの工程であれば、きちんとこなせる職人の数は、製品をまるごと作れる職人の数に比べて、ずっと多くなるでしょう。また、未熟練だった職人が腕を上げる（注2）のも、より単純な一工程に限定しての話であれば、ずっと容易です。作業の細分化と役割分担、つまり分業化は、確かに①生産性を向上させるものなのです。\n一個の経済に属するということは、その経済に属する他の人たちと分業関係を取り結ぶことを意味します。あなたの仕事も、同じ日本に住んでいる面識もない誰かの仕事も、②同じ分業の網の目に属しているのです。今では分業関係は世界全体に広がっていますから、あなたがした仕事が、地球の裏側にいる誰かのした仕事と組み合わされているということも、さらにあります。そして、分業の網の目が全世界に広がり、たとえば一個の工業製品を生産するために、構想からデザイン、原型の製作、部品の製造、組み立てといったさまざまな作業が全世界に広がっている現代は、確かに人類史上最も豊かな時代なのです。\n（徳川家広「自分を守る経済学」による）"
+            },
+            {
+              "label": "(3)",
+              "note": "（注）滋養：ここでは、力",
+              "text": "（3）以下は、長年インタビューを仕事にしている人が書いた文章である。\n何かと取材しつくされたような今の時代にも、乗った電車で横に座った、ぐらいの近くにいる普通の人たちの辿った過去、精神的な道のりを取材することには①可能性が残されている。これは幸福な感触だった。普通の人に対して、話題の人物と同じような方法でなるべく丁寧に話をうかがってみたけれど（そのうちの一部分は、これはある職業における普通の人たちへのインタビューとして、昨年発表した拙著「善き書店員」という本にまとめた）。特殊な人物の発言よりむしろそんな普通の人たちの実感こそ、数十年後に振り返れば時代の証言にも聞こえるのではと思うようになっていった。②有意義な取材が開拓されきったような空白の時代に、特別で極端な物語はもういいやという状況で隙間を見つけようとして、そこら辺にごろんと転がっている声の実りにたまたま気づかされたわけだ。\n過去は、文句の言えない形で③「これだ」と見せられるようなものではない。映像などで記録されていてさえ、人物の内面で起きた心の大事件みたいなものは捉えられなかったりもする。解釈は変化するから、同じ出来事への同じ人物の談話も十年前と今でかなり異なることもよくあり、つまり過去は人物の内面で揺れ動き続けていて、形を持たない怪物のようでもある。過去の解釈は、本人が切実に感じているからこそ人生に陰影を与えるため、主観の記憶の何が真実かさえも重要ではない場面がある。有名無名を問わず、さまざまな方に取材で話をうかがううちに、この過去という確固たる形を持たず動き続ける怪物にこそ人間は振り回されたり、あるいは歩き続けていくための滋養（注）をもらったりするようだな、と思うようになっていった。\n（木村俊介「暮しの手帖」2014年6-7月号による）"
+            }
+          ],
+          "images": null,
+          "meta": {
+            "uncertain": [
+              {
+                "note": "Task brief stated 問題9 = Q50-55 and 問題10 = Q56-58, but the scans show Q56-58 belong to 問題9 (3) (printed on e2-08.png under 問題9 passage (3)); 問題10 starts at the bottom of e2-08 with no questions yet. Transcribed per the scans, not the brief's mapping.",
+                "question": "mapping"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "id": "2016-07-q50",
+              "number": "50",
+              "stem": "「帰れるところがある」と思っている人について、筆者はどのように述べているか。",
+              "target": null,
+              "options": [
+                "人生の選択肢に迷わない。",
+                "人生の可能性が広がる。",
+                "自分に自信が持てる。",
+                "将来に不安を感じない。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q51",
+              "number": "51",
+              "stem": "筆者は親が子どものためにどうすればよいと考えているか。",
+              "target": null,
+              "options": [
+                "いつでも助けてあげられることを伝える。",
+                "「人間は弱い」ということを教える。",
+                "自立の妨げになることをしない。",
+                "将来お金に困らないようにする。"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q52",
+              "number": "52",
+              "stem": "筆者は、家はどのような場であるべきだと考えているか。",
+              "target": null,
+              "options": [
+                "競争に勝つためにさらに自信をつける場",
+                "社会で自立するための能力を身につける場",
+                "どんなときでも、穏やかな気持ちになれる場",
+                "つらくなったときでも、活力を取り戻せる場"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q53",
+              "number": "53",
+              "stem": "①生産性を向上させるとあるが、なぜか。",
+              "target": null,
+              "options": [
+                "作業工程が細分化されると、一つひとつの作業が速くなるから",
+                "作業工程が細分化されると、職人でなくてもできるから",
+                "一工程であれば、仕上げられる職人の数が増えるから",
+                "一工程であれば、どんな職人でもできるから"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(2)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q54",
+              "number": "54",
+              "stem": "②同じ分業の網の目に属しているとは、どのようなことを意味しているか。",
+              "target": null,
+              "options": [
+                "一連の作業工程の中の一つの役割を担っているということ",
+                "作業工程が細分化されて分業関係が多様であるということ",
+                "誰もがどの工程でもこなせる状態にあるということ",
+                "同じ工程を分担している人が数多くいるということ"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(2)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q55",
+              "number": "55",
+              "stem": "筆者は現代をどのような時代だと考えているか。",
+              "target": null,
+              "options": [
+                "世界全体に熟練した職人の技術が広められている。",
+                "世界全体の分業関係で経済が成り立っている。",
+                "世界中で工業製品の品質が高くなっている。",
+                "世界のすべての国で分業が重視されている。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(2)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q56",
+              "number": "56",
+              "stem": "①可能性とはどのようなことか。",
+              "target": null,
+              "options": [
+                "普通の人のほうが、丁寧に取材に応じてくれること",
+                "普通の人の実感に、取材すべきものを見いだせること",
+                "普通の人への取材では、共感できる話を聞けること",
+                "普通の人への取材のほうが、幸福な時間に感じられること"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(3)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q57",
+              "number": "57",
+              "stem": "②有意義な取材とはどのようなものだったか。",
+              "target": null,
+              "options": [
+                "普通の人から時代の証言になるような話を聞く。",
+                "普通の人から数多くの普通の話を聞く。",
+                "話題の人物から日常の何げない話を聞く。",
+                "特別な人から特別な話を聞く。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(3)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q58",
+              "number": "58",
+              "stem": "過去は③「これだ」と見せられるようなものではないとあるが、なぜか。",
+              "target": null,
+              "options": [
+                "過去は心の中で形を変えていくものだから",
+                "過去はあまりに多くの出来事を含んでいるから",
+                "過去の記録は過去の一部でしかないから",
+                "過去の記憶は徐々に薄れていくものだから"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(3)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "title": "問題10",
+          "type": "reading",
+          "instruction": "問題10 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc bài văn sau rồi chọn đáp án đúng nhất cho các câu hỏi sau bài.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "(1)",
+              "note": "（注1）相半ばする：同じくらいである　（注2）通例：一般的　（注3）類型的な：型どおりの　（注4）大脳新皮質：脳の一部分　（注5）脆弱になる：もろくて弱くなる　（注6）とらわれる：ここでは、ある考えに縛られる",
+              "text": "視覚や聴覚などの情報処理においては、脳の働きの個人差は比較的少ない。丸いものを提示すれば、脳はそれを丸いものとして認識する。丸いものを提示した時に、それを「丸」と認識する人と「三角」と認識する人が相半ばする（注1）ということはあり得ない。同様に、あるピッチの音を聴いた時に、その情報処理に個人差はあまり見られない。\nその一方で、ある事象に対する感情の反応においては、個人によるばらつきが大きくなるのが通例（注2）である。同じものを前にしても、全ての人がそれを好きだと感じたり、逆に全ての人がそれを嫌いだと思うとは限らない。ある人が好きだと感じるものを、別の人が嫌いだと思うのはごく普通のことである。感情においては、脳の反応に大きな個人差が見られるのである。\nそもそも、感情の働きとは何であろうか？ひと昔前には、感情とはある特定の刺激に対する類型的な（注3）反応であると考えられてきた。大脳新皮質（注4）が担っている理性の働きが環境の変化に応じて柔軟な情報処理を行うのに対して、「爬虫類の脳」とも呼ばれる古い脳の部位が重要な役割を担う感情は、一定の決まり切った反応をするものと思われていたのである。\n\nしかし、近年の脳科学の発達により、感情は、むしろ生きる上で避けることのできない不確実性に対する適応戦略であることが明らかになってきた。理性では割り切れない、結果がどうなるかわからないような生の状況において、それでも判断し、決断することを支えるための情報処理のメカニズムとして、感情は存在していると考えられるに至ったのである。\n（中略）\n感情が不確実性に対する適応であると考えると、その反応において個人差が生じるのは自然なことである。不確実な状況の下では、とるべき選択肢の「正解」は一つとは限らないからである。\nさまざまな人々が異なる戦略をとり、全体としてバラエティが増したほうが、人間という生物種全体としては、むしろ適応的である。生死にかかわるような状況においては、たとえ、ある選択をした人が不幸にして死んでしまったとしても、別の選択をした人が生きのびれば生物種としては存続できるからである。全体が同じ選択肢を選んでしまっては、環境の変化や予想のできない事態に対して脆弱になって（注5）しまう。\n他人が異なる感情の反応を見せることを許容することの倫理的基礎は、まさにこの点にある。他人が自分と異なる感情の中にあることに反発するのは自然な心の動きであるが、とらわれて（注6）はいけない。自他の差異に対して許容的であることが、すぐれて生命哲学上の原理にかなっているのである。\n（茂木健一郎「疾走する精神」による）"
+            }
+          ],
+          "images": null,
+          "meta": {
+            "uncertain": [
+              {
+                "note": "Bài đọc đầy đủ: phần đầu trên e2-08, phần tiếp + chú thích (注1)-(注6) + câu hỏi Q59-62 trên e2-09. Q59-62 đã đối chiếu với ảnh e2-09 và chuyển nguyên văn từ part p10 cũ của e2-reading-2-listening.json.",
+                "question": "passage (1)"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "id": "2016-07-q59",
+              "number": "59",
+              "stem": "知覚の情報処理と感情の反応について、筆者はどのように述べているか。",
+              "target": null,
+              "options": [
+                "いずれも大きな個人差が見られる。",
+                "いずれも個人差はあまり見られない。",
+                "知覚の情報処理のほうが大きな個人差が見られる。",
+                "感情の反応のほうが大きな個人差が見られる。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q60",
+              "number": "60",
+              "stem": "近年、感情の働きはどのようなものだと考えられるようになったか。",
+              "target": null,
+              "options": [
+                "避けられない状況を受け入れるためのもの",
+                "避けられない状況において、理性を保つためのもの",
+                "不確実な状況において、判断して決断するためのもの",
+                "不確実な状況において、正解を求めるためのもの"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q61",
+              "number": "61",
+              "stem": "個人差が生じることがどのようなことにつながるか。",
+              "target": null,
+              "options": [
+                "人間という生物種の存続",
+                "人間と他の生物種との共存",
+                "生死にかかわるような事態の減少",
+                "環境の変化に対応できる生物種の増加"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q62",
+              "number": "62",
+              "stem": "筆者の考えに合うのはどれか。",
+              "target": null,
+              "options": [
+                "人々が生きていくためには、感情の個人差を敏感に察知すべきだ。",
+                "人々が生きていく上では、感情の反応の個人差を受け入れたほうがいい。",
+                "感情の反応に個人差があることこそが、人間であることのあかしである。",
+                "感情の反応に個人差があることは、人間を取り巻く環境の変化によるものである。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "title": "問題11",
+          "type": "reading",
+          "instruction": "次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc hai bài văn A và B sau đây, chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía sau.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "A",
+              "note": "（注1）フラットに：ここでは、対等に　（注2）得てして：ともすれば　（注3）予定調和：ここでは、無難なもの（注3の訳文はページ右端で切れている可能性あり。uncertain参照）",
+              "text": "企業のような組織では、上下関係、年齢、性別などのさまざまな要因により、普段からメンバー全員がフラットに（注1）話し合える雰囲気がない場合も少なくありません。さらに、会議の場になると、誰かに対する遠慮や、ライバル心などが作用して、メンバーからまったく発言が出なかったり、話が平行線のまますり合わない、などといったことが起こってしまいます。\nこうした状況を活性化させて、メンバー全員でアイデアを出していくために重要なのが、チームリーダーからメンバーへ質問をすることです。\nチームリーダーという立場になると、ついつい、自分の考えや答えを、メンバーに提示してしまいがちですが、そうやって出た結論は得てして（注2）予定調和（注3）になりがちです。\nチームで創造的なアイデアを出していくためには、メンバーの内側にあるものを引き出すことが重要であり、そのきっかけを与えるのが「質問」なのです。\n（博報堂ブランドデザイン「チームのアイデア力。アイデアが出るチームになるための5つのステップ」による）"
+            },
+            {
+              "label": "B",
+              "note": null,
+              "text": "組織の力を生かすには、メンバー同士の積極的な意見交換が欠かせない。しかし再三会議は行われるものの、役職や人間関係を気にしすぎて積極的な議論にならず、生産性がないという声も聞かれる。こうした状況を打開するために、リーダーは会議でどうすべきか。\nまずリーダーが自身の明確なビジョンをメンバーに提示し、それについて広く意見を求めることが大切だ。目標がはっきり定まっていて、それに向けて具体的方策を練るという議論ならば、メンバーも発言しやすい。また、さまざまな方向性の意見が出て一つの結論へ収束させられないという非効率な事態も避けられる。リーダーは、目指すべき方向を示し、メンバーと議論を深めていける場を作ることが重要だ。"
+            }
+          ],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q63",
+              "number": "63",
+              "stem": "企業の問題点として、AとBが共通して指摘している点は何か。",
+              "target": null,
+              "options": [
+                "社内の人間関係が悪いこと",
+                "社内で無駄な会議が多すぎること",
+                "社内会議で活発な議論が行われないこと",
+                "社内会議の結論が業績向上に結びつかないこと"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "A/B",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q64",
+              "number": "64",
+              "stem": "会議でのリーダーの姿勢について、AとBはどのように述べているか。",
+              "target": null,
+              "options": [
+                "AもBも、メンバーから出た意見をうまく調整することが重要だと述べている。",
+                "AもBも、自身の意見は控えて、質問でメンバーの意見を引き出すことが重要だと述べている。",
+                "Aはメンバー同士で話し合うことが重要だと述べ、Bは自身の考えを示してメンバーも意見を求めるべきだと述べている。",
+                "Aは質問をしてメンバーの意見を集めるべきだと述べ、Bは目標を明確に示して議論を進めることが重要だと述べている。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "A/B",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "title": "問題12",
+          "type": "reading",
+          "instruction": "次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc bài văn sau, chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía sau.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "(1)",
+              "note": "（注）とっつきやすくする：ここでは、受け入れられやすくする",
+              "text": "わたしは、暮らしや家族の中にある科学をテーマにして、雑誌に記事を書くことがあります。料理の科学、生活の中にある器具のしくみなどを取りあげて、科学を専門としない人たちにも関心を持ってもらえるよう記事づくりを工夫します。そんなとき①編集者の注文はこうです。\n「一般の主婦の方々にとっつきやすくする（注1）ために、内容は科学のことであっても「科学」ということばは使わないでください。「科学」と聞いただけで引いてしまう（そのページを読むことをやめてしまう）人がけっこういますから」\nこれは、わたしにとってはむずかしい注文であることが多いのですが、編集者の言うことは、一般の人に対する情報発信の心構えとして、現時点では適切と言うほかありません。「科学」ということばを使うか否かが大きな問題なのではありません。読者である「一般の人たち」も、発信する側である「編集者」も、科学に対して距離を感じているということであり、それは、現在の「科学技術」と②「それを使う人たち」の関係を象徴しています。作る側、発信する側は、当然その内容を熟知し将来の方向性を提案しますが、それを使う側の人は与えられたものを十分に理解せず「買う」という行動だけで受け入れていると言いかえられます。\n（中略）\n技術、そして科学技術は、その時代に生きている人々によって求められ発展してきたものであるはずですから、わたしたちはそれらの科学技術を使う主人公です。しかし、はたしてわたしたちの科学技術に対する理解は、科学の発展とともに進んでいるでしょうか…？\nたとえば、あなたの周りで、「科学はむずかしいから」と決めつけて、苦手だと思っている人はいませんか。あなた自身はどうでしょう。科学的理論と実用化のレベルが複雑で高度なために、一握りの人たちにしかわからないむずかしいものになってしまっているのは事実です。\n専門家や技術者が作り出したものを、マニュアルの通りに使うことさえできれば、③そのしくみなどを知る必要はない、という人もいるかもしれません。しかし、そのような使い方では、供給する側から示された技術の「良い部分」しか見えません。科学技術を提供する側からは「良い部分」しか聞かれないのだとしたら…。それらを使う主人公であるわたしたちは、与えられる情報だけではなく、科学的背景やしくみを少しでも知った上で、生活の中に取り入れるか、取り入れないのかを判断することが必要です。\n良いこと（ベネフィット）も悪いこと（リスク）も考えながら科学技術とつきあっていく、その第一歩は、「知ること」です。\n（佐倉純／古田ゆかり／リビング・サイエンス・ラボ「おはようからおやすみまでの科学」による）"
+            }
+          ],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q65",
+              "number": "65",
+              "stem": "①編集者の注文とあるが、編集者はなぜ注文したのか。",
+              "target": null,
+              "options": [
+                "読者が科学に苦手意識を持っていると考えているから",
+                "読者が科学の専門的なことばを理解できないと考えているから",
+                "読者が考える科学と暮らしの中の科学は違うと考えているから",
+                "読者が持っている科学のイメージがはっきりしないと考えているから"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q66",
+              "number": "66",
+              "stem": "②「それを使う人たち」について、筆者はどのように述べているか。",
+              "target": null,
+              "options": [
+                "科学技術は使っているうちに理解できると思っている。",
+                "科学技術を使ってはいるが、理解しているとは言えない。",
+                "科学技術を理解してはいるが、使いこなせていない。",
+                "科学技術を理解しているつもりで使っている。"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q67",
+              "number": "67",
+              "stem": "③そのしくみなどを知る必要はないと考えることの問題点は何か。",
+              "target": null,
+              "options": [
+                "マニュアルがないと製品が使えないこと",
+                "マニュアル以外の使い方ができなくなること",
+                "供給する側の伝えたい情報が理解できないこと",
+                "供給する側に都合のいい情報しか得られないこと"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q68",
+              "number": "68",
+              "stem": "筆者が言いたいことは何か。",
+              "target": null,
+              "options": [
+                "科学技術の知識を豊富に身につけることが大切だ。",
+                "科学技術をマニュアルに頼らず使いこなすことが大切だ。",
+                "科学技術を取り入れ、そのしくみを知ろうとすることが大切だ。",
+                "科学技術を知り、生活に取り入れるかどうかを判断することが大切だ。"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "title": "問題13",
+          "type": "reading",
+          "instruction": "下のページは、ある市役所のホームページにある「学生レポーター」の募集案内である。下の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Trang dưới đây là thông báo tuyển \"phóng viên sinh viên\" trên trang web của một tòa thị chính. Chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía dưới.",
+          "passage": null,
+          "passages": [
+            {
+              "label": "(1)",
+              "note": "原文は市役所ホームページの募集案内（枠囲み）＋その下の4人の表。表はテキスト化して収録。",
+              "text": "川村市 > レポート募集 > 学生レポート募集\n学生レポート募集について\n川村市では、市の魅力を伝えるため、市のホームページに掲載するレポートを執筆する「学生レポーター」を募集します。\n[活動内容]\n川村市の自然、農産、文化などについて取材し、年度中に4本程度の写真つき記事を出していただきます。\n[任期]\n2017年4月〜2018年3月（1年間）\n[謝礼]\n謝礼（年額10,000）と記念品を差し上げます。\n[応募資格]\n任期中を通じて、以下のa)〜c)の条件をすべて満たす方\na) 大学院、大学、短期大学または専門学校に通う学生である。\n・外国人学生の方も、歓迎します。\nb) 川村市内に在住、または、川村市にある学校に在学します。\nc) 2017年3月18日（土）に川村市役所で行われる事前説明会に出席できる。\n[応募方法]\n市役所広報課にメール(1)、(2)をご提出ください。（2017年2月24日（金）締切り）。折り返し、面接日についてご連絡します。面接では写真を使ったプレゼンテーション（5分程度）もしていただきます。必ず(3)をご持参ください。採否は、志望理由書及び面接により決定します。\n(1) 申込書\n…本ホームページからダウンロードし、必要事項を記入してください。\n(2) 志望理由書\n…書式自由。川村市学生レポーターに応募した理由について200字程度で書いてください。\n(3) 写真（テーマ「私は伝えたい川村市」。人物、風景、物など、何でも結構です。）\n* 面接時、学生証と現在所がわかるものを確認しますので、ご持参ください。\n[その他]\nレポーターをお願いする方には、市で指定するボランティア保険に加入していただきます。（保険の費用は、市で負担致します。）\nお問合せ：川村市役所 広報課 081-6543-2100/kouhou@kawamura.jp\n[表：応募しようと思っている4人]\n名前 | 通っている大学 | 住む所 | その他\nキムさん | 岩里市にある大学 | 岩里市 | （空欄）\nカーンさん | 川村市の専門学校 | 岩里市 | 2017年3月9日から20日までの間、しばらく帰国する予定。\nホンさん | 岩里市にある大学 | 川村市 | 2017年1月から川村市に住む\nクルスさん | 川村市にある大学院 | 川村市 | 2017年9月修士課程終了後、10月に帰国する予定。"
+            }
+          ],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-q69",
+              "number": "69",
+              "stem": "次の4人は、全員「学生レポーター」に応募しようと思っている。この中で、「学生レポーター」に応募できるのは誰か。",
+              "target": null,
+              "options": [
+                "キムさん",
+                "カーンさん",
+                "ホンさん",
+                "クルスさん"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-q70",
+              "number": "70",
+              "stem": "「学生レポーター」に応募する人が、2017年2月24日（金）までに必ずしなければならないことは何か。",
+              "target": null,
+              "options": [
+                "申込書、志望理由書をメールで提出する。",
+                "申込書、志望理由書を持参して提出する。",
+                "申込書、志望理由書、写真をメールで提出する。",
+                "申込書、志望理由書、写真を持参して提出する。"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": "(1)",
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "name": "聴解",
+      "nameVi": "Nghe hiểu",
+      "timeMinutes": 60,
+      "images": null,
+      "meta": {},
+      "parts": [
+        {
+          "id": "l1",
+          "title": "問題1",
+          "type": "listening",
+          "instruction": "では、まず質問を聞いてください。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+          "instructionVi": "Trước tiên, hãy nghe câu hỏi. Sau đó nghe đoạn hội thoại và chọn đáp án đúng nhất trong (1)–(4) trên giấy thi.",
+          "passage": null,
+          "passages": [],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-l1-01",
+              "number": "1",
+              "stem": null,
+              "target": null,
+              "options": [
+                "生徒に夏の教室の予定表を渡す",
+                "生徒に来週も休みだと伝える",
+                "森先生の代わりの先生を探す",
+                "予定通り教えるよう森先生に頼む"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l1-02",
+              "number": "2",
+              "stem": null,
+              "target": null,
+              "options": [
+                "ホームページに案内をのせる",
+                "去年の経験者に連絡する",
+                "写真や手紙をパネルにする",
+                "学生にビデオメッセージを頼む"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l1-03",
+              "number": "3",
+              "stem": null,
+              "target": null,
+              "options": [
+                "質問の内容を見直す",
+                "回答形式を変更する",
+                "しょうだくしょを作成する",
+                "調査協力者を探す"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l1-04",
+              "number": "4",
+              "stem": null,
+              "target": null,
+              "options": [
+                "個別指導の導入を検討する",
+                "高齢者対象のクラスを作る",
+                "幼児対象のクラスを作る",
+                "使っていない教室を貸し出す"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l1-05",
+              "number": "5",
+              "stem": null,
+              "target": null,
+              "options": [
+                "取引先への製品の納期を早める",
+                "税関に行って事情を説明する",
+                "製品の送り先を変更する",
+                "書類に不備がないか確かめる"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l1-06",
+              "number": "6",
+              "stem": null,
+              "target": null,
+              "options": [
+                "新入社員にインタビューする",
+                "社員にお勧めの飲食店を聞く",
+                "地方出身の社員に協力を頼む",
+                "営業担当者に話を聞く"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "title": "問題2",
+          "type": "listening",
+          "instruction": "では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+          "instructionVi": "Trước tiên, hãy nghe câu hỏi. Sau đó đọc các lựa chọn trên giấy thi (có thời gian để đọc). Rồi nghe đoạn hội thoại và chọn đáp án đúng nhất trong (1)–(4).",
+          "passage": null,
+          "passages": [],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-l2-01",
+              "number": "1",
+              "stem": null,
+              "target": null,
+              "options": [
+                "感動的な場面をもりこむこと",
+                "ストーリーの展開を工夫すること",
+                "登場人物をていねいにえがくこと",
+                "設定を非現実的なものにすること"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-02",
+              "number": "2",
+              "stem": null,
+              "target": null,
+              "options": [
+                "気分がすっきりするから",
+                "ルールが分かりやすいから",
+                "伝統的な日本文化に触れたいから",
+                "好きな力士が見たいから"
+              ],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-03",
+              "number": "3",
+              "stem": null,
+              "target": null,
+              "options": [
+                "社員の昇進を決める際の参考にするため",
+                "社員に自社商品について学んでもらうため",
+                "新しいプロジェクトに適した人材を選ぶため",
+                "社員に料理や食材に関心を持ってもらうため"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-04",
+              "number": "4",
+              "stem": null,
+              "target": null,
+              "options": [
+                "夏限定のメニューに関すること",
+                "ランチタイムの割引に関すること",
+                "店のインテリアに関すること",
+                "店で働く人に関すること"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-05",
+              "number": "5",
+              "stem": null,
+              "target": null,
+              "options": [
+                "少子化で学生数そのものが減っているから",
+                "学生がしゅうしょくへのえいきょうを心配するから",
+                "学生が生活環境の変化に不安を感じるから",
+                "学生が経済的な負担を心配しているから"
+              ],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-06",
+              "number": "6",
+              "stem": null,
+              "target": null,
+              "options": [
+                "地元の木材を家具に活用してきたこと",
+                "独特なデザインの家具を生み出したこと",
+                "地元で家具職人を育ててきたこと",
+                "海外に家具作りの技術を伝えたこと"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l2-07",
+              "number": "7",
+              "stem": null,
+              "target": null,
+              "options": [
+                "大きい部屋でも素早く冷やせるようになった",
+                "時間あたりの消費電力が低くなった",
+                "外出先から電源が入れられるようになった",
+                "空気中のにおいがとれるようになった"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "l3",
+          "title": "問題3",
+          "type": "listening",
+          "instruction": "では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容かを聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。",
+          "instructionVi": "Trên giấy thi không in gì cả. Đây là dạng hỏi nội dung tổng thể của đoạn nói. Không có câu hỏi trước đoạn nói. Trước tiên hãy nghe đoạn nói, sau đó nghe câu hỏi và các lựa chọn, chọn đáp án đúng nhất trong (1)–(4).",
+          "passage": null,
+          "passages": [],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-l3-01",
+              "number": "1",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l3-02",
+              "number": "2",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l3-03",
+              "number": "3",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l3-04",
+              "number": "4",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l3-05",
+              "number": "5",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l3-06",
+              "number": "6",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "l4",
+          "title": "問題4",
+          "type": "listening",
+          "instruction": "では、問題用紙に何も印刷されていません。まず文を聞いてください。それから、それに対する返事を聞いて、（1）から（3）の中から、最もよいものを一つ選んでください。",
+          "instructionVi": "Trên giấy thi không in gì cả. Trước tiên hãy nghe câu, sau đó nghe câu trả lời cho câu đó, chọn đáp án đúng nhất trong (1)–(3).",
+          "passage": null,
+          "passages": [],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-l4-01",
+              "number": "1",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-02",
+              "number": "2",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-03",
+              "number": "3",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-04",
+              "number": "4",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-05",
+              "number": "5",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-06",
+              "number": "6",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-07",
+              "number": "7",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-08",
+              "number": "8",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-09",
+              "number": "9",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-10",
+              "number": "10",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-11",
+              "number": "11",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-12",
+              "number": "12",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-13",
+              "number": "13",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l4-14",
+              "number": "14",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": 3,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        },
+        {
+          "id": "l5",
+          "title": "問題5",
+          "type": "listening",
+          "instruction": "では長めの話を聞きます。この問題には練習はありません。メモをとってもかまいません。1番、2番：問題用紙に何も印刷されていません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。3番：まず話を聞いてください。それから、二つの質問を聞いて、それぞれ問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+          "instructionVi": "Hãy nghe đoạn nói dài. Phần này không có phần luyện tập. Có thể ghi chú. Câu 1, 2: trên giấy thi không in gì cả — nghe đoạn nói trước, sau đó nghe câu hỏi và các lựa chọn, chọn đáp án đúng nhất trong (1)–(4). Câu 3: nghe đoạn nói trước, sau đó nghe hai câu hỏi, mỗi câu chọn đáp án đúng nhất trong (1)–(4).",
+          "passage": null,
+          "passages": [],
+          "images": null,
+          "meta": {},
+          "questions": [
+            {
+              "id": "2016-07-l5-01",
+              "number": "1",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l5-02",
+              "number": "2",
+              "stem": null,
+              "target": null,
+              "options": [],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l5-03-1",
+              "number": "3-1",
+              "stem": "質問1",
+              "target": null,
+              "options": [
+                "1冊目",
+                "2冊目",
+                "3冊目",
+                "4冊目"
+              ],
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            },
+            {
+              "id": "2016-07-l5-03-2",
+              "number": "3-2",
+              "stem": "質問2",
+              "target": null,
+              "options": [
+                "1冊目",
+                "2冊目",
+                "3冊目",
+                "4冊目"
+              ],
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "Saromalang (đáp án tham khảo cộng đồng, đối chiếu jlptdb — xem NOTES.md)",
+              "explanation": null,
+              "audio": null,
+              "script": null,
+              "passageRef": null,
+              "optionCount": null,
+              "images": null,
+              "meta": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
