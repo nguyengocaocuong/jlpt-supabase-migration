@@ -1,0 +1,111 @@
+{
+  "date": "2012-12-01",
+  "id": "2012-12-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201212/gengo-chishiki-dokkai; đáp án hiển thị trên trang (câu 42–43 xác nhận qua ảnh chụp màn hình). Lưu ý: dòng hướng dẫn trên trang ghi \"問題７... __41__から__45__... １、２、３、４\" (số full-width, gạch dưới) — giữ nguyên; chỗ trống trong đoạn văn ghi dạng (41), (42)... — giữ nguyên.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "問題７ 次の文章を読んで、__41__から__45__の中に入る最もよいものを、１、２、３、４から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "大人時間\n\n今年は一回しか踊れなかったのだけれど、毎年、盆踊り(注1)を楽しみにしているのだった。盆踊りが上手な友人がいるので、いつも彼女の後ろに張り付いて踊っている。踊りに行く場所はいろいろ。でも、たいてい東京の下町ばかりを選んでいる。踊っている人たちの感じが好きなのである。地元の方が多いのは当たり前なのだけれど、下町の会社にお勤めの人々が、仕事帰りにふらっと踊っていたりするのが面白いのだった。肩からバッグをぶら下げながら踊るOL(注2)さんたちの、かわいらしさと言ったら！盆踊りは、一見、老若男女が楽しめるイベントのようだけれど、実はそうじゃない、とわたしは思っている。(41)のものなのである。\n盆踊りって、まあ、どこも6時半くらいから始まるのだが、8時過ぎくらいになると、子供にお菓子を配る時間がくる。それが合図なのだ。子供の時間は終わったのだ、という合図。あからさまに「子供は大人の邪魔するな」なんてことは言わないのだけれど、(42)雰囲気が盆踊り会場にただよってくる。今まで、「さぁ、踊って踊って」と、恥ずかしがる子供たちを踊りの輪に入れていた大人たちが、子供に声をかけなくなる。子供にお菓子が配付された後、やがて、大人たちが本気で踊りはじめるのだった。踊りの難しい曲が多くなる。『炭坑節』など、渋い踊りも多くなる。そうなるにしたがって、まわりで立って見ていただけの大人たちが、ひとり、またひとりと踊りの輪に加わりはじめ、盛上がってくるのだった。(43)、わたしは自分の子供時代を静かに思い出す。大人時間になった盆踊りが、とってもかっこよかったこと。難しい踊りになって、仕方なく踊りの輪から外れ、母親や、近所のおばさんたちが、もくもくと踊っている姿を見ていた。子供の出番はないのだと(44)。子供はでしゃばる(注3)んじゃないよ！っていう、大人たちの態度。大人(特におばさんたち)がうらやましかったあのときの気持ち。記憶から消えないまま、いい思い出になってわたしの心に残っている。大人が主役になる時間って、悪くないなと思う。子供に歩み寄ってばかりじゃ、大人になった甲斐がないと(45)。\n\n(益田ミリ『前進する日もしない日も』による)\n\n(注1)盆踊り：夏のお盆に行われる行事。参加者が輪になり、音楽に合わせて踊る\n(注2)OL：女性の会社員\n(注3)でしゃばる：目立つ必要がないのに、目立とうとする",
+          "questions": [
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-12-q41",
+              "number": 41,
+              "options": [
+                "下町",
+                "盆踊り",
+                "大人",
+                "彼女"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-12-q42",
+              "number": 42,
+              "options": [
+                "その年の",
+                "そういう",
+                "あの町の",
+                "あれのような"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-12-q43",
+              "number": 43,
+              "options": [
+                "そして",
+                "なにしろ",
+                "あるいは",
+                "おそらく"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-12-q44",
+              "number": 44,
+              "options": [
+                "思わせたかった",
+                "思わないだろう",
+                "思われてもいい",
+                "思わされた"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-12-q45",
+              "number": 45,
+              "options": [
+                "するわけだ",
+                "いうものである",
+                "するかどうか",
+                "いおうとしない"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2012年12月 — 問題7"
+}

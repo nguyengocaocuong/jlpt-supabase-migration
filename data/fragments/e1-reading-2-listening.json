@@ -1,0 +1,796 @@
+{
+  "exam": "2015-12",
+  "parts": [
+    {
+      "id": "p12",
+      "instruction": "次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "instructionVi": "Đọc đoạn văn sau, chọn một đáp án đúng nhất trong 1・2・3・4 cho mỗi câu hỏi sau.",
+      "passages": [
+        {
+          "label": null,
+          "note": "（注1）あまたの：数多くの　（注2）峻厳さ：厳しさ　（注3）刻印する：ここでは、刻む　（注4）地殻：地球の表層部　（注5）実相：本当の姿",
+          "text": "山の風景画は、世の中にいくらでもある。日本画にしろ洋画にしろ、古今東西あまたの（注1）画家たちが、その題材に「山」を選んでいる。モチーフとしての山の意味するものはさまざまだろうが、個人的にはそれらに興味を惹かれることはなかった。\nなぜか。\n一般的な登山者が山を眺めたときの感慨は、おおむね似かよっている。それは、雄大さ、峻厳さ（注2）、あるいは優しさといったステレオタイプな観点から山を賛美し、その風景を自分の心の展示箱に納めて「いい思い出」にしてしまう。そして、山岳画や山岳写真の作家たちの多くもまた、似たようなイメージを印画紙やカンバスなどに再現して、狭い市場のなかで再生産している例が少なくない。\nだが、山に登る者の心に刻印（注3）される山の風景は本来限定的なものではなく、確定しえない動的な現象として記憶されてもよいのではないだろうか。見る者の心のなかで定着される山のイメージは、そしてその表現は、もっと多様であるべきだろう。\nつねに転変をくり返す「海」に対して、動かざるものの象徴として、「山」が引き合いに出されることもある。はたしてほんとうに山は動かないのか。（中略）\n一登山者としてこう思う。山は動いている、と。それは、地殻（注4）変動や火山の噴火など大規模なものだけではない。遠目には同じように見えても、風に吹かれて砂塵は舞い、山腹を覆う植物たちは陽光を浴びて茂し、渓流はその谷の深さを日々深く削り、刻一刻と変化しつづけている。そういった微細な物理的変貌、小さな生命たちの死滅と再生が瞬時も止まることのない現場が、「山」なのである。\n都市の風景は近代以降多様な都市論の対象となってきたが、本来、多様性に富んでいるはずの山という場所を表現するイメージが、なぜこれほどまでに単一的なのか。\nそれは、山というつねに転変する自然から、都市部の生活者の生活が乖離してしまったことに、原因を求めることができるかもしれない。山の変化に気づくほど山を観測していないから、その変化にも気づかない。\n何十年も山で暮らしてきたような画家でさえも、その表現は先述した域を出ることは稀だ。思うに、そういった者は都市生活者とは反対に、表現への憧れが先に立ち、山の実相（注5）を表現しえていないのかもしれない。\n（志水哲也編『山と私の対話』による）"
+        }
+      ],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q65",
+          "number": 65,
+          "options": [
+            "型にはまった見方で描かれた山の絵が多いから",
+            "一般的な登山者の視点で描かれた山の絵ではないから",
+            "思い出として残すために描かれた山の絵しかないから",
+            "自分の心の中にある風景と似たような山の絵ばかりだから"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "個人的にはそれらに興味を惹かれることはなかったとあるが、なぜか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q66",
+          "number": 66,
+          "options": [
+            "山の変化は小さくても、心に残る感動は大きい。",
+            "山は同じように見えても、それぞれの個性がある。",
+            "山は一見変わらないようでも、変化しつづけている。",
+            "同じ山に登っても、山から受ける印象は毎回異なる。"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "筆者は山をどのようにとらえているか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q67",
+          "number": 67,
+          "options": [
+            "いずれも山への憧れが強い。",
+            "いずれも山への興味が失われている。",
+            "いずれも山の見方が変化してきている。",
+            "いずれも山のイメージが固定化している。"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "都市生活者と、何十年も山で暮らしてきたような画家について、筆者はどのように述べているか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q68",
+          "number": 68,
+          "options": [
+            "山の姿を描くためには、その山の特徴を強調すべきだ。",
+            "山を多様に描くためには、画家は個性を発揮すべきだ。",
+            "山への思いは皆違うのだから、その表現も自由であるべきだ。",
+            "山の姿は単一ではないのだから、その表現も多様であるべきだ。"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "山の風景画について、筆者はどのように考えているか。"
+        }
+      ],
+      "title": "問題12",
+      "type": "reading"
+    },
+    {
+      "id": "p13",
+      "instruction": "右のページは、ある博物館のホームページにある“友の会”入会案内である。下の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "instructionVi": "Trang bên phải là hướng dẫn gia nhập “Hội bạn bè” trên trang chủ của một bảo tàng. Chọn một đáp án đúng nhất trong 1・2・3・4 cho mỗi câu hỏi dưới đây.",
+      "passages": [
+        {
+          "label": null,
+          "note": null,
+          "text": "東あさひ市立博物館\n東あさひ市立博物館“友の会”入会案内\n“友の会”会員になると\n・東あさひ市立博物館の常設展や、附属の東あさひ市立植物園に何度でも無料で入場（園）できます。\n・東あさひ市立博物館では、特別展を年数回開催します。会員の方は、各特別展につき1回、無料で入場できます。また、同一の特別展を2回以上ご覧になる際は、2回目以降は割引料金で入場できます。\n・館内レストランでご飲食の際に5％の割引が受けられます。\n・館内のショップで10％の割引が受けられます。ただし、書籍は除きます。\n・東あさひ市立博物館が年6回、毎偶数月に発行する情報誌を無料でお届けします。\n入会方法\n新規入会：初めて入会する場合（以前入会したことがある方も、会員証の有効期間が終了した場合は、再度、新規入会手続きを行ってください。）\n継続入会：会員証の有効期間内に手続きをする場合\n新規入会、継続入会ともに、下記のいずれかの方法でお申し込みください。\n＜窓口＞\n窓口備え付けの入会申込書にご記入いただき、年会費お支払い後、その場で会員証を発行いたします。\n＜郵送＞\n新規入会申込書、または継続入会申込書を本ホームページからダウンロードし、必要事項をご記入の上、下記住所にご郵送ください。\n年会費は、郵便局で「払込取扱票」の必要箇所にご記入の上、下記の口座、加入者宛にご送金ください。\nお申込書内容とご入金が確認でき次第、会員証を発行し、送付いたします。会員証の到着までには、ご入金後2週間程度かかります。\n年会費（1年間有効）　新規入会：10,000円　継続入会：8,500円\nお問い合わせ先：電話 091-568-1153　Eメール：hakubutsukan@higashi-asahi.jp\n郵送先：〒009-0364　東あさひ市中川5-6-1東あさひ市立博物館友の会担当\n振込先：口座番号0501-111111　加入者名：東あさひ市立博物館友の会"
+        }
+      ],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q69",
+          "number": 69,
+          "options": [
+            "常設展をいつでも割引料金で見学できる。",
+            "開催されるすべての特別展にそれぞれ一度だけ無料で入れる。",
+            "ショップで売られている本や雑誌を10％安く買える。",
+            "半年間、毎月無料で博物館発行の情報誌を送ってもらえる。"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "東あさひ市立博物館“友の会”の会員になると受けることのできるサービスはどれか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-q70",
+          "number": 70,
+          "options": [
+            "20日までに窓口に行って、継続入会の申し込みをする。",
+            "20日までに郵送で、継続入会の申し込みをする。",
+            "21日に窓口に行って、継続入会の申し込みをする。",
+            "21日に窓口に行って、新規入会の申し込みをする。"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "ノンさんは、家の近所にある東あさひ市立博物館の“友の会”会員である。明後日21日に始まる特別展を見に行く予定だが、明日20日で会員期間が終了することに気がついた。21日に会員サービスが利用でき、年会費がより安く済む方法はどれか。"
+        }
+      ],
+      "title": "問題13",
+      "type": "reading"
+    },
+    {
+      "id": "l1",
+      "instruction": "では、まず質問を聞いてください。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trước hết hãy nghe câu hỏi. Sau đó nghe đoạn hội thoại và chọn một đáp án đúng nhất trong (1) đến (4) trên giấy thi.",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-01",
+          "number": 1,
+          "options": [
+            "郵便局に不在届を出す",
+            "管理会社に連絡する",
+            "友達にかぎを預ける",
+            "冷蔵庫の中身を処分する"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-02",
+          "number": 2,
+          "options": [
+            "会合の延期の手続きをする",
+            "資料をコピーする",
+            "資料の内容をはあくする",
+            "部長と打ち合わせをする"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-03",
+          "number": 3,
+          "options": [
+            "社長に写真の変更について聞く",
+            "表紙の背景の色を変更する",
+            "営業部の文章を書き直す",
+            "営業部に修正すると伝える"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-04",
+          "number": 4,
+          "options": [
+            "種をまく",
+            "土に水をまく",
+            "種を水につける",
+            "土にひりょうを入れる"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-05",
+          "number": 5,
+          "options": [
+            "工場に商品を取りに行く",
+            "取引先に電話して謝る",
+            "商品をデパートに届ける",
+            "工場に連絡する"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l1-06",
+          "number": 6,
+          "options": [
+            "参考ぶんけんを追加する",
+            "比較する対象物を限定する",
+            "対象とする期間を短くする",
+            "写真や図を入れる"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題1",
+      "type": "listening"
+    },
+    {
+      "id": "l2",
+      "instruction": "では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trước hết hãy nghe câu hỏi. Sau đó đọc các lựa chọn trên giấy thi (có thời gian để đọc). Rồi nghe đoạn hội thoại và chọn một đáp án đúng nhất trong (1) đến (4).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-01",
+          "number": 1,
+          "options": [
+            "家族をテーマにした作品に出たい",
+            "かんとくとして映画を作りたい",
+            "映画のきゃくほんを書きたい",
+            "一人で複数の役を演じたい"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-02",
+          "number": 2,
+          "options": [
+            "取引先と信頼関係を築く方法",
+            "売り場での商品の並べ方",
+            "新商品の説明のしかた",
+            "商談をスムーズに進める方法"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-03",
+          "number": 3,
+          "options": [
+            "伝統的な織物が見直されたこと",
+            "映画の舞台になったこと",
+            "新しい市長が誕生したこと",
+            "こふんが発見されたこと"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-04",
+          "number": 4,
+          "options": [
+            "現代社会における食の重要性",
+            "さまざまな食材の起源",
+            "食材が各地に広まったけいい",
+            "風土と食文化の関係"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-05",
+          "number": 5,
+          "options": [
+            "リーダーシップが足りないところ",
+            "物事をあきらめてしまいがちなところ",
+            "自分の価値観を押しつけがちなところ",
+            "注意力が足りないところ"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-06",
+          "number": 6,
+          "options": [
+            "おまけのついていない映画の券",
+            "おまけのついている映画の券",
+            "映画の券とおもちゃ",
+            "映画のキャラクターのおもちゃ"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l2-07",
+          "number": 7,
+          "options": [
+            "新しい商品を開発する",
+            "インターネットで販売する",
+            "イベント会場で試食販売をする",
+            "工場見学を企画する"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題2",
+      "type": "listening"
+    },
+    {
+      "id": "l3",
+      "instruction": "では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容かを聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trên giấy thi không in gì cả. Đây là dạng hỏi nội dung tổng thể của đoạn nói. Trước đoạn nói không có câu hỏi. Trước hết hãy nghe đoạn nói, sau đó nghe câu hỏi và các lựa chọn rồi chọn một đáp án đúng nhất trong (1) đến (4).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-01",
+          "number": 1,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-02",
+          "number": 2,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-03",
+          "number": 3,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-04",
+          "number": 4,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-05",
+          "number": 5,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l3-06",
+          "number": 6,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題3",
+      "type": "listening"
+    },
+    {
+      "id": "l4",
+      "instruction": "では、問題用紙に何も印刷されていません。まず文を聞いてください。それから、それに対する返事を聞いて、（1）から（3）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trên giấy thi không in gì cả. Trước hết hãy nghe câu nói, sau đó nghe câu trả lời cho câu đó và chọn một đáp án đúng nhất trong (1) đến (3).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-01",
+          "number": 1,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-02",
+          "number": 2,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-03",
+          "number": 3,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-04",
+          "number": 4,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-05",
+          "number": 5,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-06",
+          "number": 6,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-07",
+          "number": 7,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-08",
+          "number": 8,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-09",
+          "number": 9,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-10",
+          "number": 10,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-11",
+          "number": 11,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-12",
+          "number": 12,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-13",
+          "number": 13,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l4-14",
+          "number": 14,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題4",
+      "type": "listening"
+    },
+    {
+      "id": "l5",
+      "instruction": "では、長めの話を聞きます。この問題には練習はありません。問題用紙にメモをとってもかまいません。1番、2番：問題用紙に何も印刷されていません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。3番：まず話を聞いてください。それから、二つの質問を聞いて、それぞれ問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Hãy nghe đoạn nói dài. Phần này không có phần luyện tập. Có thể ghi chú trên giấy thi. Câu 1, 2: trên giấy thi không in gì cả — nghe đoạn nói trước, sau đó nghe câu hỏi và các lựa chọn rồi chọn một đáp án đúng nhất trong (1) đến (4). Câu 3: nghe đoạn nói trước, sau đó nghe hai câu hỏi và chọn một đáp án đúng nhất trong (1) đến (4) cho mỗi câu.",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l5-01",
+          "number": 1,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l5-02",
+          "number": 2,
+          "options": null,
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l5-03-1",
+          "number": "3-1",
+          "options": [
+            "中村氏",
+            "鈴木氏",
+            "山本氏",
+            "本田氏"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "質問1"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2015-12-l5-03-2",
+          "number": "3-2",
+          "options": [
+            "中村氏",
+            "鈴木氏",
+            "山本氏",
+            "本田氏"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "質問2"
+        }
+      ],
+      "title": "問題5",
+      "type": "listening"
+    }
+  ],
+  "sourcePages": [
+    "e1-09.png",
+    "e1-10.png",
+    "e1-11.png",
+    "e1-12.png",
+    "e1-13.png"
+  ],
+  "uncertain": [
+    {
+      "note": "Chú thích (注1) あまたの： chữ sau 数多く đọc mờ, ghi tạm là「数多くの」; cần đối chiếu bản gốc rõ hơn.",
+      "question": "2015-12-q65 / p12 note 1"
+    },
+    {
+      "note": "Lựa chọn 3 in bằng hiragana「資料の内容をはあくする」— ghi nguyên văn như trên giấy (có thể là cách viết kana của 把握する); không tự đổi sang kanji.",
+      "question": "2015-12-l1-02"
+    },
+    {
+      "note": "Lựa chọn 3 in bằng hiragana「食材が各地に広まったけいい」— ghi nguyên văn như trên giấy (có thể là cách viết kana của 経緯); không tự đổi sang kanji.",
+      "question": "2015-12-l2-04"
+    },
+    {
+      "note": "問題3: trên giấy không in lựa chọn nào (chỉ có hướng dẫn và chữ メモ); options để null, cần điền từ file nghe sau.",
+      "question": "2015-12-l3-01 to 2015-12-l3-06"
+    },
+    {
+      "note": "問題4: trên giấy không in lựa chọn nào (chỉ có hướng dẫn và chữ メモ); options để null, cần điền từ file nghe sau. Lưu ý hướng dẫn ghi chọn trong (1)から(3) — tức 3 lựa chọn, không phải 4.",
+      "question": "2015-12-l4-01 to 2015-12-l4-14"
+    },
+    {
+      "note": "問題5 1番・2番: trên giấy không in lựa chọn nào; options để null, cần điền từ file nghe sau. Chỉ 3番 (質問1・質問2) có in 4 lựa chọn tên người.",
+      "question": "2015-12-l5-01, 2015-12-l5-02"
+    },
+    {
+      "note": "Trang 9-10 chứa Q59-62 (đuôi 問題10) và toàn bộ 問題11 Q63-64 kèm đoạn A/B — đã chuyển sang e1-reading-1.json (p10, p11); file này chỉ giữ 問題12-13 + 聴解1-5.",
+      "question": "scope / e1-09, e1-10"
+    },
+    {
+      "note": "Tên nhân vật trong Q70 ghi nguyên văn「ノンさん」như trên giấy.",
+      "question": "2015-12-q70 / p13"
+    },
+    {
+      "note": "l5-01/l5-02: không in lựa chọn trên giấy (問題5 1番・2番: 問題用紙に何も印刷されていません — chỉ có ―メモ―; chỉ 3番 mới in lựa chọn tên người). Đã xác minh lại trên e1-13.png; options giữ null.",
+      "question": "2015-12-l5-01, 2015-12-l5-02"
+    }
+  ]
+}

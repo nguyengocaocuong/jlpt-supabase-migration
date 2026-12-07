@@ -1,0 +1,111 @@
+{
+  "date": "2014-12-01",
+  "id": "2014-12-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201412/gengo-chishiki-dokkai; đáp án hiển thị trên trang. Lưu ý: trên trang các chỗ trống ghi dạng \"( 41)\" có khoảng trắng — giữ nguyên.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "次の文章を読んで文章全体の趣旨を踏まえて(41)から(45)の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "以下は丑年の2009年1月7日に新聞に掲載された文章である。\n\n牛の気持ち\n\n子供の頃十二支の民話(注1・2)を聞いたとき私が気になったのはとにかく牛のことだった。牛は「自分は歩くのが遅いから早めに出発しよう」とずいぶん早いうちから出発した。そして一着でゴールする寸前であったにもかかわらず自分の背中に乗っていた鼠に先を越されてしまう。牛がどんな気分だったかと考えると切なくて仕方がない。自分の地道な努力が利用されることはさぞかし悔しかったはずだと( 41)。がそのことを話すと母は「牛はあまり気にしなかったんだよ。十二支には入れたし。「モーいいか」と思ったくらい」と答えた。少しほっとした。確かに十二支の一番目が二番目に比べて特典があるとも思えない。怒るほどのことでも( 42)。さて先日子供が指を怪我した。軽い打撲だとは思ったものの小心者の私はすぐに整形外科へ向かった。車を走らせ医院に辿り着くと駐車場がいっぱいでこれは混んでいるなと焦った。エレベーターに乗ると向こうから走ってくる男性がいる。閉まりかけの扉を開くが相手は礼も言わずに乗り込んできて目的階に到着すると当然のように先に降りさっさと受付へと向かってしまった。「こちらのほうが先に来ていたではないか!」と言葉が出かかった。( 43)頭を過ぎったのが牛のことだ。「ゴール寸前で追い抜かれた牛はこの程度のことは気にかけなかったはずだ。ここは『モーいいか』の精神だ」と思えたのだ。なるほど牛のおかげで( 44)と私は気を良くし(注3)その後「十二支の民話」の本を探した。読んでみると追い抜かれた牛の場面には「とても悔しがり『モーモー』と怒りました」と書いてある。何と牛( 45)怒ったのだ。そのことにショックは受けた。が怒るべき時は怒るこれも大事なことだなと私は調子よく考える。今年の私の目標は「モーいいか」と「もう怒りました」をバランス良く使い分けることだ。\n\n(伊坂幸太郎『3652――伊坂幸太郎エッセイ集』による)\n\n(注1)十二支：十二年で一回りする暦。一年ずつを異なる動物で表す\n(注2)十二支の民話：十二支の動物を競争で決めたという話。一番目が鼠で二番目が牛になった\n(注3)気を良くする：いい気分になる",
+          "questions": [
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2014-12-q41",
+              "number": 41,
+              "options": [
+                "子供から感じられた",
+                "子供のことで感じていた",
+                "子供ながらに感じた",
+                "子供だったら感じただろう"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2014-12-q42",
+              "number": 42,
+              "options": [
+                "ないのかもしれない",
+                "ないからだという",
+                "ないと思わせたい",
+                "ないとしなかったか"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2014-12-q43",
+              "number": 43,
+              "options": [
+                "一度",
+                "そこで",
+                "さっき",
+                "必ず"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2014-12-q44",
+              "number": 44,
+              "options": [
+                "助かってきた",
+                "助かっていったわけだ",
+                "助かっていたかなんだ",
+                "助かった"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2014-12-q45",
+              "number": 45,
+              "options": [
+                "も",
+                "に",
+                "より",
+                "ぐらい"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2014年12月 — 問題7"
+}

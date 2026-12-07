@@ -1,0 +1,558 @@
+{
+  "batch": "2021-12-n1-listening",
+  "exams": [
+    {
+      "id": "2021-12-n1",
+      "date": "2021-12",
+      "title": "JLPT N1 — 2021年12月",
+      "notes": "聴解 (câu 71–105, 35 câu). Trích từ https://onjlpt.com/n1/202112/chokai (đường dẫn đúng là /chokai; /choukai trả 404); đáp án hiển thị trên trang. Kỳ này có 35 câu nghe (6+7+6+13+3), khác với 30 câu ở các kỳ mới hơn (từ 2022-12) và 37 câu ở hai đề full — số câu nghe thay đổi theo kỳ. Chưa có audio/script.",
+      "sections": [
+        {
+          "id": "listening",
+          "name": "聴解",
+          "nameVi": "Nghe hiểu",
+          "timeMinutes": 60,
+          "parts": [
+            {
+              "id": "p1",
+              "title": "問題1",
+              "instruction": "では、まず質問を聞いてください。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+              "instructionVi": "Trước hết hãy nghe câu hỏi. Sau đó nghe đoạn hội thoại và chọn một đáp án đúng nhất trong (1) đến (4) trên giấy thi.",
+              "questions": [
+                {
+                  "id": "2021-12-n1-q71",
+                  "number": 71,
+                  "stem": "問題1 1番",
+                  "options": [
+                    "相手の会社への連絡",
+                    "課長への連絡",
+                    "資料のコピー",
+                    "会議室の延長手続き"
+                  ],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q72",
+                  "number": 72,
+                  "stem": "問題1 2番",
+                  "options": [
+                    "研究の背景 目的",
+                    "先行研究",
+                    "研究の方法",
+                    "予測される成果"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q73",
+                  "number": 73,
+                  "stem": "問題1 3番",
+                  "options": [
+                    "香りを弱める",
+                    "水に溶けやすくする",
+                    "汚れを落とす成分を増やす",
+                    "柔らかく仕上がる成分を増やす"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q74",
+                  "number": 74,
+                  "stem": "問題1 4番",
+                  "options": [
+                    "けいやくしょに署名して送り返す",
+                    "新しい銀行口座を開設する",
+                    "交通費の申請用紙をていしゅつする",
+                    "住所届けをていしゅつする"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q75",
+                  "number": 75,
+                  "stem": "問題1 5番",
+                  "options": [
+                    "お皿を包む",
+                    "洋服を箱に入れる",
+                    "パソコンを箱に入れる",
+                    "パソコンのデータのバックアップを取る"
+                  ],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q76",
+                  "number": 76,
+                  "stem": "問題1 6番",
+                  "options": [
+                    "性能の説明を削る",
+                    "他社の製品との違いを示す",
+                    "サポート体制について補足する",
+                    "費用の内訳を細かく書く"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                }
+              ]
+            },
+            {
+              "id": "p2",
+              "title": "問題2",
+              "instruction": "では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+              "instructionVi": "Trước hết hãy nghe câu hỏi. Sau đó đọc các lựa chọn trên giấy thi (có thời gian để đọc). Rồi nghe đoạn hội thoại và chọn một đáp án đúng nhất trong (1) đến (4).",
+              "questions": [
+                {
+                  "id": "2021-12-n1-q77",
+                  "number": 77,
+                  "stem": "問題2 1番",
+                  "options": [
+                    "商店街の人が夜間に見回りをする",
+                    "商店街の防犯カメラを増やす",
+                    "夜シャッターの前に柵を置く",
+                    "シャッターに芸術的な絵を書いてもらう"
+                  ],
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q78",
+                  "number": 78,
+                  "stem": "問題2 2番",
+                  "options": [
+                    "外国へ行って暮らすこと",
+                    "外国人の友達を作ること",
+                    "こつこつ努力すること",
+                    "友達といっしょに勉強すること"
+                  ],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q79",
+                  "number": 79,
+                  "stem": "問題2 3番",
+                  "options": [
+                    "出席者の意見をまんべんなく聞けなかったこと",
+                    "一人の発言者の話を途中で止めたこと",
+                    "論点を絞らずに意見を求めたこと",
+                    "会議の終わりに結論を出さなかったこと"
+                  ],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q80",
+                  "number": 80,
+                  "stem": "問題2 4番",
+                  "options": [
+                    "子供たちの親から理解が得られないこと",
+                    "運営費用の確保が困難なこと",
+                    "開催する場所がせまいこと",
+                    "ボランティアの人数が足りないこと"
+                  ],
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q81",
+                  "number": 81,
+                  "stem": "問題2 5番",
+                  "options": [
+                    "ごみを燃やす施設が良くなったから",
+                    "ごみをうめる場所がなくなってきたから",
+                    "リサイクルに関する法律ができたから",
+                    "住んでいる人の意識が変わったから"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q82",
+                  "number": 82,
+                  "stem": "問題2 6番",
+                  "options": [
+                    "自分の家族を持つこと",
+                    "社会的な地位や経済力があること",
+                    "夢中になれることがあること",
+                    "時間に追われない生活をすること"
+                  ],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q83",
+                  "number": 83,
+                  "stem": "問題2 7番",
+                  "options": [
+                    "地元の木材を家具に活用してきたこと",
+                    "独特なデザインの家具を生み出したこと",
+                    "地元で家具職人を育ててきたこと",
+                    "海外に家具作りの技術を伝えたこと"
+                  ],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                }
+              ]
+            },
+            {
+              "id": "p3",
+              "title": "問題3",
+              "instruction": "では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容かを聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。",
+              "instructionVi": "Trên giấy thi không in gì cả. Đây là dạng hỏi nội dung tổng thể của đoạn nói. Trước đoạn nói không có câu hỏi. Trước hết hãy nghe đoạn nói, sau đó nghe câu hỏi và các lựa chọn rồi chọn một đáp án đúng nhất trong (1) đến (4).",
+              "questions": [
+                {
+                  "id": "2021-12-n1-q84",
+                  "number": 84,
+                  "stem": "（音声のみ — 問題3 1番）",
+                  "options": [],
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q85",
+                  "number": 85,
+                  "stem": "（音声のみ — 問題3 2番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q86",
+                  "number": 86,
+                  "stem": "（音声のみ — 問題3 3番）",
+                  "options": [],
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q87",
+                  "number": 87,
+                  "stem": "（音声のみ — 問題3 4番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q88",
+                  "number": 88,
+                  "stem": "（音声のみ — 問題3 5番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q89",
+                  "number": 89,
+                  "stem": "（音声のみ — 問題3 6番）",
+                  "options": [],
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                }
+              ]
+            },
+            {
+              "id": "p4",
+              "title": "問題4",
+              "instruction": "では、問題用紙に何も印刷されていません。まず文を聞いてください。それから、それに対する返事を聞いて、（1）から（3）の中から、最もよいものを一つ選んでください。",
+              "instructionVi": "Trên giấy thi không in gì cả. Trước hết hãy nghe câu nói, sau đó nghe câu trả lời cho câu đó và chọn một đáp án đúng nhất trong (1) đến (3).",
+              "questions": [
+                {
+                  "id": "2021-12-n1-q90",
+                  "number": 90,
+                  "stem": "（音声のみ — 問題4 1番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q91",
+                  "number": 91,
+                  "stem": "（音声のみ — 問題4 2番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q92",
+                  "number": 92,
+                  "stem": "（音声のみ — 問題4 3番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q93",
+                  "number": 93,
+                  "stem": "（音声のみ — 問題4 4番）",
+                  "options": [],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q94",
+                  "number": 94,
+                  "stem": "（音声のみ — 問題4 5番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q95",
+                  "number": 95,
+                  "stem": "（音声のみ — 問題4 6番）",
+                  "options": [],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q96",
+                  "number": 96,
+                  "stem": "（音声のみ — 問題4 7番）",
+                  "options": [],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q97",
+                  "number": 97,
+                  "stem": "（音声のみ — 問題4 8番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q98",
+                  "number": 98,
+                  "stem": "（音声のみ — 問題4 9番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q99",
+                  "number": 99,
+                  "stem": "（音声のみ — 問題4 10番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q100",
+                  "number": 100,
+                  "stem": "（音声のみ — 問題4 11番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q101",
+                  "number": 101,
+                  "stem": "（音声のみ — 問題4 12番）",
+                  "options": [],
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q102",
+                  "number": 102,
+                  "stem": "（音声のみ — 問題4 13番）",
+                  "options": [],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                }
+              ]
+            },
+            {
+              "id": "p5",
+              "title": "問題5",
+              "instruction": "では、長めの話を聞きます。この問題には練習はありません。問題用紙にメモをとってもかまいません。1番、2番：問題用紙に何も印刷されていません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。3番：まず話を聞いてください。それから、二つの質問を聞いて、それぞれ問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+              "instructionVi": "Hãy nghe đoạn nói dài. Phần này không có phần luyện tập. Có thể ghi chú trên giấy thi. Câu 1, 2: trên giấy thi không in gì cả — nghe đoạn nói trước, sau đó nghe câu hỏi và các lựa chọn rồi chọn một đáp án đúng nhất trong (1) đến (4). Câu 3: nghe đoạn nói trước, sau đó nghe hai câu hỏi và chọn một đáp án đúng nhất trong (1) đến (4) cho mỗi câu.",
+              "questions": [
+                {
+                  "id": "2021-12-n1-q103",
+                  "number": 103,
+                  "stem": "（音声のみ — 問題5 1番）",
+                  "options": [],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q104",
+                  "number": 104,
+                  "stem": "問題5 3番 質問1",
+                  "options": [
+                    "計画案 1",
+                    "計画案 2",
+                    "計画案 3",
+                    "計画案 4"
+                  ],
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                },
+                {
+                  "id": "2021-12-n1-q105",
+                  "number": 105,
+                  "stem": "問題5 3番 質問2",
+                  "options": [
+                    "計画案 1",
+                    "計画案 2",
+                    "計画案 3",
+                    "計画案 4"
+                  ],
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+                  "audio": null,
+                  "script": null,
+                  "explanation": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "onjlpt.com — 聴解 trích nguyên văn từ trang (đáp án đã bấm nút Đáp án trên trang)",
+  "sourceNote": "Cloud browser. answer là 0-based. 問題3, 問題4 và 問題5 1番 không in lựa chọn trên giấy nên options để trống []. Audio/script chưa trích."
+}

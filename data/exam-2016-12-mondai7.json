@@ -1,0 +1,111 @@
+{
+  "date": "2016-12-01",
+  "id": "2016-12-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201612/gengo-chishiki-dokkai; đáp án hiển thị trên trang. Lưu ý: trên trang các chỗ trống ghi dạng số trần (41, 42...) không có ngoặc, và sau chỗ trống 45 cuối bài không có dấu 。— giữ nguyên.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "次の文章を読んで文章全体の趣旨を踏まえて(41)から(45)の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "十人十色\n\nマニュアルというものが、この世には存在する。機械を買った場合には、これを読む。書かれてある通りに動かないと困る。ビデオの再生ボタンを押したのに、録画が始まってはたまらない。ところが、生き物はそうはいかない。あちらに通用したことが、41。\n\nうちで、ねこを飼い始めた当座は、何も分からなかった。吐いたりすると、それだけでびっくりしてしまった。あわてて、ねこを飼っている人に電話した。一番にかけたところが留守だと、ますます、動揺する。結局、関西の知り合いにまでかけて、「心配ありませんよ。ねこは吐くものですよ」という言葉をいただき、やっと安心。こんな具合だった。\n\nさて、42時に、当然のことながら「ねこの飼い方」の本も読んだ。マニュアルである。なるほどーと思えることが書いてある。中でも納得したのが、43。「動物にとって、用足ししている（注1）時は、最も無防備な状態（注2）です。襲われたら大ピンチ。その最中、人に近づかれることを、ねこはとても嫌います。飼い主は、離れるようにし、のびのびとした気分でさせてやりましょう」\n\nこれは頷ける。そこで、ゆずが――うちのねこの名前はゆずという――そうする時は遠慮していた。44。朝、ねこトイレ（注3）の砂をかきまわし、汚れ物を取り始めると、「ご苦労」というように、ゆずがやって来る。そして、まだトイレに手を入れているのに、「どけどけ」というように中に入ってくる。そして、足を踏ん張り、一行うのだ。これ見よがしに（注4）。\n\nあの説得力のあるマニュアルは、一体全体、何だったのか。なるほど、生きている物には個性があると、あらためて45\n\n（北村薫『書かずにはいられない――北村薫のエッセイ』による）\n\n（注1）用足ししている：大便や小便をしている\n（注2）無防備な状態：危険に備えていない様子\n（注3）ねこトイレ：箱の底に砂などを敷いた、ねこ用のトイレ\n（注4）これ見よがしに：自慢げに見せつけるように",
+          "questions": [
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2016-12-q41",
+              "number": 41,
+              "options": [
+                "こちらにはいえないこともない",
+                "こちらにいえるとは限らない",
+                "こちらにもいえるとは思わなかった",
+                "こちらにはいえないと思うのか"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2016-12-q42",
+              "number": 42,
+              "options": [
+                "そういう",
+                "する",
+                "あの",
+                "飼おうという"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2016-12-q43",
+              "number": 43,
+              "options": [
+                "トイレのことだ",
+                "トイレのことであるに違いない",
+                "トイレだからである",
+                "トイレだと聞いている"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2016-12-q44",
+              "number": 44,
+              "options": [
+                "もっともである",
+                "当然である",
+                "ところがである",
+                "例えばである"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2016-12-q45",
+              "number": 45,
+              "options": [
+                "認識させられたことがある",
+                "認識させられたおかげだ",
+                "認識させられる話があった",
+                "認識させられる出来事だった"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2016年12月 — 問題7"
+}

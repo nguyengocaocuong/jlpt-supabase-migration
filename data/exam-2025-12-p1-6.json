@@ -1,0 +1,745 @@
+{
+  "batch": "2025-12-p1-6",
+  "exams": [
+    {
+      "date": "2025-12-07",
+      "id": "2025-12",
+      "notes": "問題1–問題6 (сâu 1–40, từ vựng + ngữ pháp). Kỳ thi ngày 2025-12-07. Đề gốc trích từ PDF JLPT N1-2025-12; đáp án theo MOJi辞書 老师回忆版 (giáo viên 宵寒老师 hồi tưởng lại) — không phải đáp án chính thức của JEES (JLPT không công bố đáp án chính thức); từng đáp án đã đối chiếu với đề gốc và đều là lựa chọn duy nhất hợp ngữ pháp/ngữ nghĩa. Chưa đối chiếu được với nguồn đáp án độc lập thứ hai: 沪江 có đăng đáp án N1 từ vựng/ngữ pháp dạng ảnh nhưng không lấy được URL trực tiếp; PassJapanese khóa VIP; onjlpt.com kỳ 2025-12 chưa có dữ liệu (đã kiểm tra 2026-12-05). Giữ nguyên các lỗi/chính tả lạ của PDF gốc: Q9 thân câu ghi 'とちらが' (đúng ra 'どちらが'); Q11 lựa chọn 4 '果敵な' (có thể là lỗi OCR của '果敢な'); Q13 thân câu ' していたたが' (thừa một 'た'); Q20 lựa chọn 4 '監替' (đúng ra '監督'); Q22 lựa chọn 1 '連絡がかすれいた友人' (câu gốc bị lỗi OCR, nghĩa không rõ); Q23 lựa chọn 3 '階段で' (đúng ra '階段で'); Q38 lựa chọn 2 '長年会社務めをしてきた' (thiếu 'に': '長年会社に務めてきた'). Từ gạch dưới trong đề đánh dấu bằng ［ ］.",
+      "sections": [
+        {
+          "id": "language-reading",
+          "name": "言語知識・読解",
+          "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+          "parts": [
+            {
+              "id": "p1",
+              "instruction": "問題1 ___ の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+              "instructionVi": "Chọn cách đọc đúng nhất của từ được gạch dưới.",
+              "questions": [
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q1",
+                  "number": 1,
+                  "options": [
+                    "がんじょう",
+                    "かんじょう",
+                    "がんじょ",
+                    "かんじょ"
+                  ],
+                  "script": null,
+                  "stem": "この棚は［頑丈］に作られている。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q2",
+                  "number": 2,
+                  "options": [
+                    "およんで",
+                    "からんで",
+                    "しずんで",
+                    "ひそんで"
+                  ],
+                  "script": null,
+                  "stem": "思わぬところに深刻な問題が［潜んで］いた。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q3",
+                  "number": 3,
+                  "options": [
+                    "こうぜい",
+                    "こうせい",
+                    "ぎょうぜい",
+                    "ぎょうせい"
+                  ],
+                  "script": null,
+                  "stem": "私は［行政］の仕事に携わっている。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q4",
+                  "number": 4,
+                  "options": [
+                    "ちょうえつ",
+                    "たくえつ",
+                    "たくいつ",
+                    "ちょういつ"
+                  ],
+                  "script": null,
+                  "stem": "中村氏は大学時代にその［卓越した］才能を開花させた。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q5",
+                  "number": 5,
+                  "options": [
+                    "ふさわしくない",
+                    "よろしくない",
+                    "かんばしくない",
+                    "いちじるしくない"
+                  ],
+                  "script": null,
+                  "stem": "最近は会社の営業成績が［芳しく］ない。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q6",
+                  "number": 6,
+                  "options": [
+                    "かんがつ",
+                    "かんかつ",
+                    "かんかい",
+                    "かんがい"
+                  ],
+                  "script": null,
+                  "stem": "その件は市民生活課の［管轄］です。"
+                }
+              ]
+            },
+            {
+              "id": "p2",
+              "instruction": "問題2 ( )に入れるのに最もよいものを 1・2・3・4から一つ選びなさい。",
+              "instructionVi": "Chọn từ điền vào chỗ trống thích hợp nhất.",
+              "questions": [
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q7",
+                  "number": 7,
+                  "options": [
+                    "一因",
+                    "一環",
+                    "部門",
+                    "部下"
+                  ],
+                  "script": null,
+                  "stem": "この学校では教育活動の（　　）として、生徒に学校周辺のゴミ拾いをさせている。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q8",
+                  "number": 8,
+                  "options": [
+                    "プラス",
+                    "アップ",
+                    "リード",
+                    "キャッチ"
+                  ],
+                  "script": null,
+                  "stem": "試合の前半はAチームは1点（　　）していたが、後半2点取られて逆転された。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q9",
+                  "number": 9,
+                  "options": [
+                    "均一",
+                    "互角",
+                    "間近",
+                    "並列"
+                  ],
+                  "script": null,
+                  "stem": "二人の若手ピアニストの実力は（　　）でコンクールでとちらが優勝するか予想がつかない。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q10",
+                  "number": 10,
+                  "options": [
+                    "差し出す",
+                    "振りまく",
+                    "割り当てる",
+                    "引き渡す"
+                  ],
+                  "script": null,
+                  "stem": "毎朝店長がアルバイトの店員にその日の仕事を（　）。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q11",
+                  "number": 11,
+                  "options": [
+                    "周到な",
+                    "強固な",
+                    "濃厚な",
+                    "果敵な"
+                  ],
+                  "script": null,
+                  "stem": "（　　）準備して大会本番に臨んだ。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q12",
+                  "number": 12,
+                  "options": [
+                    "さきごろ",
+                    "いつしか",
+                    "いまに",
+                    "ひとまず"
+                  ],
+                  "script": null,
+                  "stem": "登山の途中で雨が降ってきたので、（　）近くの山小屋で休憩し、雨が止むのを待つことにした。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q13",
+                  "number": 13,
+                  "options": [
+                    "はらはら",
+                    "ひやひや",
+                    "おどおど",
+                    "むしゃくしゃ"
+                  ],
+                  "script": null,
+                  "stem": "嫌なことがあって、気分が（　）していたたが、カラオケで大声で歌ったらすっきりした。"
+                }
+              ]
+            },
+            {
+              "id": "p3",
+              "instruction": "問題3___ の言葉に意味が最も近いものを 1・2・3・4 から一つ選びなさい。",
+              "instructionVi": "Chọn từ có nghĩa gần nhất với từ được gạch dưới.",
+              "questions": [
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q14",
+                  "number": 14,
+                  "options": [
+                    "おおげさに",
+                    "勝手に",
+                    "自慢して",
+                    "いらいらして"
+                  ],
+                  "script": null,
+                  "stem": "あまり［誇張して］話すのは良くない。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q15",
+                  "number": 15,
+                  "options": [
+                    "ずっと",
+                    "しっかり",
+                    "こっそり",
+                    "すでに"
+                  ],
+                  "script": null,
+                  "stem": "私たちは［ひそかに］計画を進めていた。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q16",
+                  "number": 16,
+                  "options": [
+                    "苦難",
+                    "競争",
+                    "支援",
+                    "反省"
+                  ],
+                  "script": null,
+                  "stem": "この大会に出場するまでに多くの［試練］があった。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q17",
+                  "number": 17,
+                  "options": [
+                    "落ち込む",
+                    "慌てる",
+                    "威張る",
+                    "悔しがる"
+                  ],
+                  "script": null,
+                  "stem": "山口さんが［うろたえる］姿を初めて見た。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q18",
+                  "number": 18,
+                  "options": [
+                    "絶対",
+                    "しばらく",
+                    "あまり",
+                    "多分"
+                  ],
+                  "script": null,
+                  "stem": "今後、同様のことが起きることは［当面］ないだろう。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q19",
+                  "number": 19,
+                  "options": [
+                    "自分で買う",
+                    "自分で決める",
+                    "自分でデザインする",
+                    "自分でチェックする"
+                  ],
+                  "script": null,
+                  "stem": "衣装はいつも［自前］である。"
+                }
+              ]
+            },
+            {
+              "id": "p4",
+              "instruction": "問題4 次の言葉の使い方として、最もよいものを 1・2・3・4 から一つ選びなさい。",
+              "instructionVi": "Chọn câu dùng từ đã cho đúng nhất.",
+              "questions": [
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q20",
+                  "number": 20,
+                  "options": [
+                    "最近は外来語が増え、カタカナが多く運用されるようになった。",
+                    "本日は点検のため、エレベーターは運用できません。",
+                    "会社の資金をどう運用するかで、社長と会長の意見が分かれている。",
+                    "監替は次の試合で新人選手を運用することを決めた。"
+                  ],
+                  "script": null,
+                  "stem": "運用"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q21",
+                  "number": 21,
+                  "options": [
+                    "さっきまで晴れていたのに、抜き打ちで雨が降り出した。",
+                    "前を走っている車が抜き打ちでブレーキをかけた。",
+                    "工場への立ち入り検査は、抜き打ちで実施された。",
+                    "家族で旅行に行ったら、学校の友達と抜き打ちで会った。"
+                  ],
+                  "script": null,
+                  "stem": "抜き打ち"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q22",
+                  "number": 22,
+                  "options": [
+                    "卒業後連絡がかすれいた友人と、最近また会うようになった。",
+                    "健康のため調味料の量を減らしたら、味がかすれておいしくなかった。",
+                    "うちの子は今ではゲームへの関心がかすれ、ほとんどしなくなった。",
+                    "小林さんは風邪をひいているのか声がかすれていて、話が聞き取りにくい。"
+                  ],
+                  "script": null,
+                  "stem": "かすれる"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q23",
+                  "number": 23,
+                  "options": [
+                    "福田さんは記憶力がよく、知人の住所や電話番号をすべて緻密に覚えているそうだ。",
+                    "旅行先での宿の主人の緻密なもてなしに感濃した。",
+                    "階段で転ばないように一歩ずつ緻密に上がっていた。",
+                    "緻密な観察が新しい微生物の発見につながった。"
+                  ],
+                  "script": null,
+                  "stem": "緻密"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q24",
+                  "number": 24,
+                  "options": [
+                    "新しい掃除機は、ごみを吸う迫力が以前の約3倍となっている。",
+                    "初めて動物園で見たライオンは、体が大きくて迫力があった。",
+                    "天気予報によると、午後から雨の迫力が増していくらしい。",
+                    "福田さんは一日中作業しても元気なので、迫力があると思う。"
+                  ],
+                  "script": null,
+                  "stem": "迫力"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q25",
+                  "number": 25,
+                  "options": [
+                    "この滝は、高い崖の上から大量の水が目まぐるしく流れ、実に見事だ。",
+                    "現代は情報化が進み、新しいものが次々と目まぐるしく入れ替わっていく。",
+                    "夏の太陽が目まぐるしいので、サングラスをかけて歩くことにした。",
+                    "昨夜、徹夜でレポートを書いたせいで、今日はとても目まぐるしい。"
+                  ],
+                  "script": null,
+                  "stem": "目まぐるしい"
+                }
+              ]
+            },
+            {
+              "id": "p5",
+              "instruction": "問題5 次の文の (　　) に入れるのに最もよいものを、 1・2・3・4から一つ選びなさい。",
+              "instructionVi": "Chọn đáp án điền vào chỗ trống thích hợp nhất (ngữ pháp).",
+              "questions": [
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q26",
+                  "number": 26,
+                  "options": [
+                    "仮に",
+                    "今にも",
+                    "とても",
+                    "まもなく"
+                  ],
+                  "script": null,
+                  "stem": "草取りを始めたが、思っていたよりも大変で、一日では（　　）終わりそうにない。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q27",
+                  "number": 27,
+                  "options": [
+                    "をはじめて",
+                    "なくしては",
+                    "とあって",
+                    "のみならず"
+                  ],
+                  "script": null,
+                  "stem": "今回のプロジェクトは、地域住民の協力（　　）実現しなかった。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q28",
+                  "number": 28,
+                  "options": [
+                    "うえで",
+                    "わりに",
+                    "どころか",
+                    "くらいなら"
+                  ],
+                  "script": null,
+                  "stem": "私は飛行機が苦手だ。飛行機に乗る（　）、何時間かかっても電車や車で行くほうがいい。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q29",
+                  "number": 29,
+                  "options": [
+                    "とするには",
+                    "となるには",
+                    "とすると",
+                    "となるとは"
+                  ],
+                  "script": null,
+                  "stem": "この仮説を正しい（　）まだデータ数が十分ではないため、さらなる調査が必要だ。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q30",
+                  "number": 30,
+                  "options": [
+                    "悩ませながらも",
+                    "悩ませたあげく",
+                    "悩まされながらも",
+                    "悩まされたあげく"
+                  ],
+                  "script": null,
+                  "stem": "田中選手は、度重なるけがに（　　）、それを克服してオリンピック出場を果たした。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q31",
+                  "number": 31,
+                  "options": [
+                    "勢いだ",
+                    "ことは否めない",
+                    "見込みだ",
+                    "に越したことはない"
+                  ],
+                  "script": null,
+                  "stem": "引っ越しの予定は半年後だからまだまだ先だが、早く準備を始める（　　)と思い、少しずつ片付けを進めている。"
+                },
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q32",
+                  "number": 32,
+                  "options": [
+                    "遊んだ",
+                    "遊びたかった",
+                    "遊んでいた",
+                    "遊んでいたかった"
+                  ],
+                  "script": null,
+                  "stem": "A「ああ、こんな道が渋滞していなければ、今頃とっくに着いて（　）のに」 B「そうだね。」"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q33",
+                  "number": 33,
+                  "options": [
+                    "してくれたものだ",
+                    "しかねないものだ",
+                    "してくれたはずだ",
+                    "しかねないはずだ"
+                  ],
+                  "script": null,
+                  "stem": "けんか中の父と母を仲直りさせられそうだったのに、姉が話を蒸し返したせいで、うまくいかなくなってしまった。まったく、余計なことを（　　）。"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q34",
+                  "number": 34,
+                  "options": [
+                    "らしいことである",
+                    "らしいところがある",
+                    "みたいなことである",
+                    "みたいなところがある"
+                  ],
+                  "script": null,
+                  "stem": "（弁護士へのインタビューで） A「弁護士として毎日お忙しいと思いますが、休日はどのようにお過ごしですか。」 B「家にいることが多いですね。弁護士は人と話すのが仕事（　）ので、休日は一人でゆっくりしたいんです。」"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q35",
+                  "number": 35,
+                  "options": [
+                    "喜んだだけにすぎない",
+                    "喜んでばかりもいられない",
+                    "喜んでしまうところだった",
+                    "喜んでいないのではないか"
+                  ],
+                  "script": null,
+                  "stem": "もう一か月近く雨が降っていない。晴れの日が続くのはうれしいが、水不足などの問題を考えると、（　）。"
+                }
+              ]
+            },
+            {
+              "id": "p6",
+              "instruction": "問題6 次の文の ★ に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+              "instructionVi": "Chọn mảnh ghép vào vị trí ★ để thành câu đúng nhất.",
+              "questions": [
+                {
+                  "answer": 2,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q36",
+                  "number": 36,
+                  "options": [
+                    "なら",
+                    "も",
+                    "西山さん",
+                    "課長"
+                  ],
+                  "script": null,
+                  "stem": "（会社で） 高橋「さっき、また課長と西山さんがもめてたね」 上田「自分の主張を譲らない西山さん ___ _★_ ___ ___ も課長だね。すぐ感情的になるんだから」"
+                },
+                {
+                  "answer": 3,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q37",
+                  "number": 37,
+                  "options": [
+                    "起きないように",
+                    "起きるときには",
+                    "起きてしまうのが",
+                    "どんなに気をつけていても"
+                  ],
+                  "script": null,
+                  "stem": "トラブルが ___ _★_ ___ ___ トラブルだ。"
+                },
+                {
+                  "answer": 1,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q38",
+                  "number": 38,
+                  "options": [
+                    "自然な演技は",
+                    "長年会社務めをしてきた",
+                    "彼ならでは",
+                    "見せた"
+                  ],
+                  "script": null,
+                  "stem": "俳優の村川たかしが今回の作品で ___ ___ _★_ ___ と言えるだろう。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q39",
+                  "number": 39,
+                  "options": [
+                    "のか",
+                    "ことが",
+                    "家に帰ってくるなり",
+                    "よほどうれしかった"
+                  ],
+                  "script": null,
+                  "stem": "普段は無口な息子だが、昨日は校内のマラソン大会で入賞した ___ ___ _★_ ___ 、楽しそうに話してくれた。"
+                },
+                {
+                  "answer": 0,
+                  "answerDisputed": false,
+                  "answerSource": "MOJi辞書 老师回忆版 (宵寒老师) — https://www.mojidict.com/article/oneFMiIVJu",
+                  "audio": null,
+                  "explanation": null,
+                  "id": "2025-12-q40",
+                  "number": 40,
+                  "options": [
+                    "応援したいが",
+                    "決断ならば",
+                    "よく考えたうえでの",
+                    "そうは"
+                  ],
+                  "script": null,
+                  "stem": "友人が突然大学をやめると言い出した。将来のことを ___ ___ _★_ ___ 思えないので、考え直すように説得している。"
+                }
+              ]
+            }
+          ],
+          "timeMinutes": null
+        }
+      ],
+      "title": "JLPT N1 — 2025年12月 — 問題1–6"
+    }
+  ],
+  "source": "Đề gốc trích từ PDF JLPT N1-2025-12 (https://www.tiengnhatdongian.com/wp-content/uploads/2026/06/JLPT-N1-2025-12.pdf); đáp án theo MOJi辞書 老师回忆版 (https://www.mojidict.com/article/oneFMiIVJu)",
+  "sourceNote": "JLPT không công bố đáp án chính thức; đáp án ở đây là bản hồi tưởng của giáo viên MOJi (宵寒老师), đã đối chiếu từng câu với đề gốc — mỗi đáp án đều là lựa chọn duy nhất hợp lý. answer là 0-based. Chỉ có 問題1–6 (chưa có 問題7 trong file này)."
+}

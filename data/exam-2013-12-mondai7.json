@@ -1,0 +1,111 @@
+{
+  "date": "2013-12-01",
+  "id": "2013-12-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201312/gengo-chishiki-dokkai; đáp án hiển thị trên trang (một số đáp án xác nhận qua ảnh chụp màn hình). Lưu ý: dòng hướng dẫn trên trang ghi \"41から45\" không ngoặc, không có dấu 。 cuối dòng — giữ nguyên. Dấu chỗ trống ghi dạng ASCII [41]–[45] (tránh lỗi mất dấu khi ghi file).",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、41から45の中に入る最もよいものを、1・2・3・4から一つ選びなさい",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "以下は、『人生相談万事OK』という本に書かれている質問と、それに対する回答である。\n\nQ70 犬が嫌いです\n夫の実家は、大の犬好きで家の中で放し飼いにしています。しかし私は大の犬嫌い。昔、母が「近づくとかまれる」と言っていたこともあります。犬は見抜いているのでしょう。ほかの人にはキュイーンと甘えるのに私だけには吠えまくります。私はこの実家のものとして失格でしょうか。たかが犬、されど犬。かなりのストレスです。(いまいち、28歳)\n\nA70 犬クッキーで手なずける。\nパブロフの犬という有名な実験がありました。ベルを鳴らして餌を繰り返したら、しまいに犬が、ベルの音を聞いただけで、餌を与えなくてもよだれ(注)を出すようになったというのです。あれを応用します。\nペットショップへ走り、おいしそうな犬用のクッキーを、[41]。それを夫の生家に行くときは必ず持参し、ポケットに入れておきます。\n[42]あなたが取るべき態度は、吠えられても、動じないってことです。手をひっこめたり、叫び声を上げたり、逃げ腰になったりしちゃいけません。犬に足元を見られます。といって、犬の目をまっすぐ見てはいけません。犬は威嚇されてると思う込むものなんです。この辺、人間の常識は通じませんから、目は合わせない、それが[43]礼儀作法です。\nさて、吠えられても動じず。目をそらしつつ、手のひらに犬クッキーをのせて差し出します。犬の歯が当たらないので、指で、つまんでやるよりこわくない。あなたは今後、その犬にあったら必ず犬クッキーをやることにします。それを繰り返すうちに、犬は、あなた、イコール、クッキーってのを学習し、やがて、[44]でしょう。\n以上は、よく吠えるうちの犬に対して、犬嫌いの友人が試みたことです。いまだに友人の顔をみると吠えますが、それはクッキーほしさの吠え声で、もらえばたちまちおとなしくなります。友人もそれがわかってるので、怯えなくなりました。クッキーをやったら、後は無視します。無理はしません。犬好きがいるように犬嫌いが、[45]。\n\n(注) よだれ:つば、口から流れ出る液体",
+          "questions": [
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-12-q41",
+              "number": 41,
+              "options": [
+                "買いましょう",
+                "買ってきましょう",
+                "買いに行かせましょう",
+                "買いに行かれましょう"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-12-q42",
+              "number": 42,
+              "options": [
+                "まず",
+                "これも",
+                "その上で",
+                "なぜなら"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-12-q43",
+              "number": 43,
+              "options": [
+                "犬の",
+                "犬に対する",
+                "犬と会う時の",
+                "犬と接する人の"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-12-q44",
+              "number": 44,
+              "options": [
+                "おとなしくなってくれる",
+                "よだれを流して迎えてくれる",
+                "吠えなくなって甘えてくれる",
+                "あなたの顔を見て逃げていく"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-12-q45",
+              "number": 45,
+              "options": [
+                "いてはいけないんです",
+                "いてはならないんです",
+                "いたらだめなんです",
+                "いたっていいんです"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2013年12月 — 問題7"
+}

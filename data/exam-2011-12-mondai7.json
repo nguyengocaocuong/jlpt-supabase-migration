@@ -1,0 +1,111 @@
+{
+  "date": "2011-12-01",
+  "id": "2011-12-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201112/gengo-chishiki-dokkai; đáp án hiển thị trên trang. Lưu ý: dòng hướng dẫn trên trang ghi \"問題７... ４1から４５\" (số full-width) — giữ nguyên; chỗ trống trên trang ghi — ghi lại dạng ASCII [41]–[45].",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "問題７ 次の文章を読んで、文章全体の趣旨を踏まえて、４1から４５の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "以下は、作家有栖川氏が友人の野間氏に宛てて書いた手紙である。\n(前略) ご無沙汰していますが、お変わりありませんか。こちらは元気でやっています。先にハガキでお知らせしたとおり、三月に引っ越しをしました。大阪にくることがあればぜひ立ち寄ってください。積もる話もあるので、泊まりがけで来てもらえるなら、なお歓迎します。\nさて、お送り下さったアモン・デュールⅡの『ウルフ・シティ』は、大学時代に[41]借りたもののはずです。長い間、どうもありがとう。二十年以上も借りてしまって、申し訳ない。[なくしたと思ってＣＤで買い直した]ということがありませんように。\n引っ越し後に整理をしていたら、（注1）人様から借りたままの本やレコードがぼろと出てきて（注2）猛省し、順に持ち主へ返還していっているのです。\n[42][ある筈なのに見当たらない本]が少なからずあって、それを誰に貸したか思い出すのに一苦労しています。君のように、借りた本をきちんと返す人は珍しいわけです。\n君に[43]、たった一つ。五年ほど前、神戸で会った時、[ホテルに財布を忘れてきた]と言うから貸した一万円だけか。[44]会っていないんですね。年をとると、時間がたつのが早く驚きます。ともあれ、遠からぬ（注3）来訪を待っています。神戸で盛り上がった話の続きでも[45]。では、また連絡ください。奥さんによろしく。\n草々\n二〇〇四年五月十六日\n野間亜門様\n有栖川有栖\n\n（注1）人様：ほかの人\n（注2）猛省する：強く反省する\n（注3）来訪：訪ねてくること",
+          "questions": [
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2011-12-q41",
+              "number": 41,
+              "options": [
+                "君から",
+                "他の人から",
+                "友人に",
+                "誰かに"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2011-12-q42",
+              "number": 42,
+              "options": [
+                "即ち",
+                "一方",
+                "あるいは",
+                "といっても"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2011-12-q43",
+              "number": 43,
+              "options": [
+                "借りているのは",
+                "貸したままなのは",
+                "借りなくてはいけないのは",
+                "貸すことができるのは"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2011-12-q44",
+              "number": 44,
+              "options": [
+                "その際",
+                "それ以前",
+                "あの時",
+                "あれ以来"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2011-12-q45",
+              "number": 45,
+              "options": [
+                "してみます",
+                "するようです",
+                "しましょうか",
+                "するのですか"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2011年12月 — 問題7"
+}

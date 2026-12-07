@@ -1,0 +1,843 @@
+{
+  "exam": "2016-07",
+  "parts": [
+    {
+      "id": "p11",
+      "instruction": "次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "instructionVi": "Đọc hai bài văn A và B sau đây, chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía sau.",
+      "passages": [
+        {
+          "label": "A",
+          "note": "（注1）フラットに：ここでは、対等に　（注2）得てして：ともすれば　（注3）予定調和：ここでは、無難なもの（注3の訳文はページ右端で切れている可能性あり。uncertain参照）",
+          "text": "企業のような組織では、上下関係、年齢、性別などのさまざまな要因により、普段からメンバー全員がフラットに（注1）話し合える雰囲気がない場合も少なくありません。さらに、会議の場になると、誰かに対する遠慮や、ライバル心などが作用して、メンバーからまったく発言が出なかったり、話が平行線のまますり合わない、などといったことが起こってしまいます。\nこうした状況を活性化させて、メンバー全員でアイデアを出していくために重要なのが、チームリーダーからメンバーへ質問をすることです。\nチームリーダーという立場になると、ついつい、自分の考えや答えを、メンバーに提示してしまいがちですが、そうやって出た結論は得てして（注2）予定調和（注3）になりがちです。\nチームで創造的なアイデアを出していくためには、メンバーの内側にあるものを引き出すことが重要であり、そのきっかけを与えるのが「質問」なのです。\n（博報堂ブランドデザイン「チームのアイデア力。アイデアが出るチームになるための5つのステップ」による）"
+        },
+        {
+          "label": "B",
+          "note": null,
+          "text": "組織の力を生かすには、メンバー同士の積極的な意見交換が欠かせない。しかし再三会議は行われるものの、役職や人間関係を気にしすぎて積極的な議論にならず、生産性がないという声も聞かれる。こうした状況を打開するために、リーダーは会議でどうすべきか。\nまずリーダーが自身の明確なビジョンをメンバーに提示し、それについて広く意見を求めることが大切だ。目標がはっきり定まっていて、それに向けて具体的方策を練るという議論ならば、メンバーも発言しやすい。また、さまざまな方向性の意見が出て一つの結論へ収束させられないという非効率な事態も避けられる。リーダーは、目指すべき方向を示し、メンバーと議論を深めていける場を作ることが重要だ。"
+        }
+      ],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q63",
+          "number": 63,
+          "options": [
+            "社内の人間関係が悪いこと",
+            "社内で無駄な会議が多すぎること",
+            "社内会議で活発な議論が行われないこと",
+            "社内会議の結論が業績向上に結びつかないこと"
+          ],
+          "passageRef": "A/B",
+          "script": null,
+          "stem": "企業の問題点として、AとBが共通して指摘している点は何か。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q64",
+          "number": 64,
+          "options": [
+            "AもBも、メンバーから出た意見をうまく調整することが重要だと述べている。",
+            "AもBも、自身の意見は控えて、質問でメンバーの意見を引き出すことが重要だと述べている。",
+            "Aはメンバー同士で話し合うことが重要だと述べ、Bは自身の考えを示してメンバーも意見を求めるべきだと述べている。",
+            "Aは質問をしてメンバーの意見を集めるべきだと述べ、Bは目標を明確に示して議論を進めることが重要だと述べている。"
+          ],
+          "passageRef": "A/B",
+          "script": null,
+          "stem": "会議でのリーダーの姿勢について、AとBはどのように述べているか。"
+        }
+      ],
+      "title": "問題11",
+      "type": "reading"
+    },
+    {
+      "id": "p12",
+      "instruction": "次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "instructionVi": "Đọc bài văn sau, chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía sau.",
+      "passages": [
+        {
+          "label": "(1)",
+          "note": "（注）とっつきやすくする：ここでは、受け入れられやすくする",
+          "text": "わたしは、暮らしや家族の中にある科学をテーマにして、雑誌に記事を書くことがあります。料理の科学、生活の中にある器具のしくみなどを取りあげて、科学を専門としない人たちにも関心を持ってもらえるよう記事づくりを工夫します。そんなとき①編集者の注文はこうです。\n「一般の主婦の方々にとっつきやすくする（注1）ために、内容は科学のことであっても「科学」ということばは使わないでください。「科学」と聞いただけで引いてしまう（そのページを読むことをやめてしまう）人がけっこういますから」\nこれは、わたしにとってはむずかしい注文であることが多いのですが、編集者の言うことは、一般の人に対する情報発信の心構えとして、現時点では適切と言うほかありません。「科学」ということばを使うか否かが大きな問題なのではありません。読者である「一般の人たち」も、発信する側である「編集者」も、科学に対して距離を感じているということであり、それは、現在の「科学技術」と②「それを使う人たち」の関係を象徴しています。作る側、発信する側は、当然その内容を熟知し将来の方向性を提案しますが、それを使う側の人は与えられたものを十分に理解せず「買う」という行動だけで受け入れていると言いかえられます。\n（中略）\n技術、そして科学技術は、その時代に生きている人々によって求められ発展してきたものであるはずですから、わたしたちはそれらの科学技術を使う主人公です。しかし、はたしてわたしたちの科学技術に対する理解は、科学の発展とともに進んでいるでしょうか…？\nたとえば、あなたの周りで、「科学はむずかしいから」と決めつけて、苦手だと思っている人はいませんか。あなた自身はどうでしょう。科学的理論と実用化のレベルが複雑で高度なために、一握りの人たちにしかわからないむずかしいものになってしまっているのは事実です。\n専門家や技術者が作り出したものを、マニュアルの通りに使うことさえできれば、③そのしくみなどを知る必要はない、という人もいるかもしれません。しかし、そのような使い方では、供給する側から示された技術の「良い部分」しか見えません。科学技術を提供する側からは「良い部分」しか聞かれないのだとしたら…。それらを使う主人公であるわたしたちは、与えられる情報だけではなく、科学的背景やしくみを少しでも知った上で、生活の中に取り入れるか、取り入れないのかを判断することが必要です。\n良いこと（ベネフィット）も悪いこと（リスク）も考えながら科学技術とつきあっていく、その第一歩は、「知ること」です。\n（佐倉純／古田ゆかり／リビング・サイエンス・ラボ「おはようからおやすみまでの科学」による）"
+        }
+      ],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q65",
+          "number": 65,
+          "options": [
+            "読者が科学に苦手意識を持っていると考えているから",
+            "読者が科学の専門的なことばを理解できないと考えているから",
+            "読者が考える科学と暮らしの中の科学は違うと考えているから",
+            "読者が持っている科学のイメージがはっきりしないと考えているから"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "①編集者の注文とあるが、編集者はなぜ注文したのか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q66",
+          "number": 66,
+          "options": [
+            "科学技術は使っているうちに理解できると思っている。",
+            "科学技術を使ってはいるが、理解しているとは言えない。",
+            "科学技術を理解してはいるが、使いこなせていない。",
+            "科学技術を理解しているつもりで使っている。"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "②「それを使う人たち」について、筆者はどのように述べているか。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q67",
+          "number": 67,
+          "options": [
+            "マニュアルがないと製品が使えないこと",
+            "マニュアル以外の使い方ができなくなること",
+            "供給する側の伝えたい情報が理解できないこと",
+            "供給する側に都合のいい情報しか得られないこと"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "③そのしくみなどを知る必要はないと考えることの問題点は何か。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q68",
+          "number": 68,
+          "options": [
+            "科学技術の知識を豊富に身につけることが大切だ。",
+            "科学技術をマニュアルに頼らず使いこなすことが大切だ。",
+            "科学技術を取り入れ、そのしくみを知ろうとすることが大切だ。",
+            "科学技術を知り、生活に取り入れるかどうかを判断することが大切だ。"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "筆者が言いたいことは何か。"
+        }
+      ],
+      "title": "問題12",
+      "type": "reading"
+    },
+    {
+      "id": "p13",
+      "instruction": "下のページは、ある市役所のホームページにある「学生レポーター」の募集案内である。下の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+      "instructionVi": "Trang dưới đây là thông báo tuyển \"phóng viên sinh viên\" trên trang web của một tòa thị chính. Chọn đáp án đúng nhất trong 4 lựa chọn 1・2・3・4 cho mỗi câu hỏi phía dưới.",
+      "passages": [
+        {
+          "label": "(1)",
+          "note": "原文は市役所ホームページの募集案内（枠囲み）＋その下の4人の表。表はテキスト化して収録。",
+          "text": "川村市 > レポート募集 > 学生レポート募集\n学生レポート募集について\n川村市では、市の魅力を伝えるため、市のホームページに掲載するレポートを執筆する「学生レポーター」を募集します。\n[活動内容]\n川村市の自然、農産、文化などについて取材し、年度中に4本程度の写真つき記事を出していただきます。\n[任期]\n2017年4月〜2018年3月（1年間）\n[謝礼]\n謝礼（年額10,000）と記念品を差し上げます。\n[応募資格]\n任期中を通じて、以下のa)〜c)の条件をすべて満たす方\na) 大学院、大学、短期大学または専門学校に通う学生である。\n・外国人学生の方も、歓迎します。\nb) 川村市内に在住、または、川村市にある学校に在学します。\nc) 2017年3月18日（土）に川村市役所で行われる事前説明会に出席できる。\n[応募方法]\n市役所広報課にメール(1)、(2)をご提出ください。（2017年2月24日（金）締切り）。折り返し、面接日についてご連絡します。面接では写真を使ったプレゼンテーション（5分程度）もしていただきます。必ず(3)をご持参ください。採否は、志望理由書及び面接により決定します。\n(1) 申込書\n…本ホームページからダウンロードし、必要事項を記入してください。\n(2) 志望理由書\n…書式自由。川村市学生レポーターに応募した理由について200字程度で書いてください。\n(3) 写真（テーマ「私は伝えたい川村市」。人物、風景、物など、何でも結構です。）\n* 面接時、学生証と現在所がわかるものを確認しますので、ご持参ください。\n[その他]\nレポーターをお願いする方には、市で指定するボランティア保険に加入していただきます。（保険の費用は、市で負担致します。）\nお問合せ：川村市役所 広報課 081-6543-2100/kouhou@kawamura.jp\n[表：応募しようと思っている4人]\n名前 | 通っている大学 | 住む所 | その他\nキムさん | 岩里市にある大学 | 岩里市 | （空欄）\nカーンさん | 川村市の専門学校 | 岩里市 | 2017年3月9日から20日までの間、しばらく帰国する予定。\nホンさん | 岩里市にある大学 | 川村市 | 2017年1月から川村市に住む\nクルスさん | 川村市にある大学院 | 川村市 | 2017年9月修士課程終了後、10月に帰国する予定。"
+        }
+      ],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q69",
+          "number": 69,
+          "options": [
+            "キムさん",
+            "カーンさん",
+            "ホンさん",
+            "クルスさん"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "次の4人は、全員「学生レポーター」に応募しようと思っている。この中で、「学生レポーター」に応募できるのは誰か。"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-q70",
+          "number": 70,
+          "options": [
+            "申込書、志望理由書をメールで提出する。",
+            "申込書、志望理由書を持参して提出する。",
+            "申込書、志望理由書、写真をメールで提出する。",
+            "申込書、志望理由書、写真を持参して提出する。"
+          ],
+          "passageRef": "(1)",
+          "script": null,
+          "stem": "「学生レポーター」に応募する人が、2017年2月24日（金）までに必ずしなければならないことは何か。"
+        }
+      ],
+      "title": "問題13",
+      "type": "reading"
+    },
+    {
+      "id": "l1",
+      "instruction": "では、まず質問を聞いてください。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trước tiên, hãy nghe câu hỏi. Sau đó nghe đoạn hội thoại và chọn đáp án đúng nhất trong (1)–(4) trên giấy thi.",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-01",
+          "number": 1,
+          "options": [
+            "生徒に夏の教室の予定表を渡す",
+            "生徒に来週も休みだと伝える",
+            "森先生の代わりの先生を探す",
+            "予定通り教えるよう森先生に頼む"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-02",
+          "number": 2,
+          "options": [
+            "ホームページに案内をのせる",
+            "去年の経験者に連絡する",
+            "写真や手紙をパネルにする",
+            "学生にビデオメッセージを頼む"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-03",
+          "number": 3,
+          "options": [
+            "質問の内容を見直す",
+            "回答形式を変更する",
+            "しょうだくしょを作成する",
+            "調査協力者を探す"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-04",
+          "number": 4,
+          "options": [
+            "個別指導の導入を検討する",
+            "高齢者対象のクラスを作る",
+            "幼児対象のクラスを作る",
+            "使っていない教室を貸し出す"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-05",
+          "number": 5,
+          "options": [
+            "取引先への製品の納期を早める",
+            "税関に行って事情を説明する",
+            "製品の送り先を変更する",
+            "書類に不備がないか確かめる"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l1-06",
+          "number": 6,
+          "options": [
+            "新入社員にインタビューする",
+            "社員にお勧めの飲食店を聞く",
+            "地方出身の社員に協力を頼む",
+            "営業担当者に話を聞く"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題1",
+      "type": "listening"
+    },
+    {
+      "id": "l2",
+      "instruction": "では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trước tiên, hãy nghe câu hỏi. Sau đó đọc các lựa chọn trên giấy thi (có thời gian để đọc). Rồi nghe đoạn hội thoại và chọn đáp án đúng nhất trong (1)–(4).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-01",
+          "number": 1,
+          "options": [
+            "感動的な場面をもりこむこと",
+            "ストーリーの展開を工夫すること",
+            "登場人物をていねいにえがくこと",
+            "設定を非現実的なものにすること"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-02",
+          "number": 2,
+          "options": [
+            "気分がすっきりするから",
+            "ルールが分かりやすいから",
+            "伝統的な日本文化に触れたいから",
+            "好きな力士が見たいから"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-03",
+          "number": 3,
+          "options": [
+            "社員の昇進を決める際の参考にするため",
+            "社員に自社商品について学んでもらうため",
+            "新しいプロジェクトに適した人材を選ぶため",
+            "社員に料理や食材に関心を持ってもらうため"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-04",
+          "number": 4,
+          "options": [
+            "夏限定のメニューに関すること",
+            "ランチタイムの割引に関すること",
+            "店のインテリアに関すること",
+            "店で働く人に関すること"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-05",
+          "number": 5,
+          "options": [
+            "少子化で学生数そのものが減っているから",
+            "学生がしゅうしょくへのえいきょうを心配するから",
+            "学生が生活環境の変化に不安を感じるから",
+            "学生が経済的な負担を心配しているから"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-06",
+          "number": 6,
+          "options": [
+            "地元の木材を家具に活用してきたこと",
+            "独特なデザインの家具を生み出したこと",
+            "地元で家具職人を育ててきたこと",
+            "海外に家具作りの技術を伝えたこと"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l2-07",
+          "number": 7,
+          "options": [
+            "大きい部屋でも素早く冷やせるようになった",
+            "時間あたりの消費電力が低くなった",
+            "外出先から電源が入れられるようになった",
+            "空気中のにおいがとれるようになった"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題2",
+      "type": "listening"
+    },
+    {
+      "id": "l3",
+      "instruction": "では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容かを聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trên giấy thi không in gì cả. Đây là dạng hỏi nội dung tổng thể của đoạn nói. Không có câu hỏi trước đoạn nói. Trước tiên hãy nghe đoạn nói, sau đó nghe câu hỏi và các lựa chọn, chọn đáp án đúng nhất trong (1)–(4).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-01",
+          "number": 1,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-02",
+          "number": 2,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-03",
+          "number": 3,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-04",
+          "number": 4,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-05",
+          "number": 5,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l3-06",
+          "number": 6,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題3",
+      "type": "listening"
+    },
+    {
+      "id": "l4",
+      "instruction": "では、問題用紙に何も印刷されていません。まず文を聞いてください。それから、それに対する返事を聞いて、（1）から（3）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Trên giấy thi không in gì cả. Trước tiên hãy nghe câu, sau đó nghe câu trả lời cho câu đó, chọn đáp án đúng nhất trong (1)–(3).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-01",
+          "number": 1,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-02",
+          "number": 2,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-03",
+          "number": 3,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-04",
+          "number": 4,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-05",
+          "number": 5,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-06",
+          "number": 6,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-07",
+          "number": 7,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-08",
+          "number": 8,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-09",
+          "number": 9,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-10",
+          "number": 10,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-11",
+          "number": 11,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-12",
+          "number": 12,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-13",
+          "number": 13,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l4-14",
+          "number": 14,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        }
+      ],
+      "title": "問題4",
+      "type": "listening"
+    },
+    {
+      "id": "l5",
+      "instruction": "では長めの話を聞きます。この問題には練習はありません。メモをとってもかまいません。1番、2番：問題用紙に何も印刷されていません。まず話を聞いてください。それから、質問とせんたくしを聞いて、（1）から（4）の中から、最もよいものを一つ選んでください。3番：まず話を聞いてください。それから、二つの質問を聞いて、それぞれ問題用紙の（1）から（4）の中から、最もよいものを一つ選んでください。",
+      "instructionVi": "Hãy nghe đoạn nói dài. Phần này không có phần luyện tập. Có thể ghi chú. Câu 1, 2: trên giấy thi không in gì cả — nghe đoạn nói trước, sau đó nghe câu hỏi và các lựa chọn, chọn đáp án đúng nhất trong (1)–(4). Câu 3: nghe đoạn nói trước, sau đó nghe hai câu hỏi, mỗi câu chọn đáp án đúng nhất trong (1)–(4).",
+      "passages": [],
+      "questions": [
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l5-01",
+          "number": 1,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l5-02",
+          "number": 2,
+          "options": [],
+          "passageRef": null,
+          "script": null,
+          "stem": null
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l5-03-1",
+          "number": "3-1",
+          "options": [
+            "1冊目",
+            "2冊目",
+            "3冊目",
+            "4冊目"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "質問1"
+        },
+        {
+          "answer": null,
+          "answerDisputed": false,
+          "answerSource": null,
+          "audio": null,
+          "explanation": null,
+          "id": "2016-07-l5-03-2",
+          "number": "3-2",
+          "options": [
+            "1冊目",
+            "2冊目",
+            "3冊目",
+            "4冊目"
+          ],
+          "passageRef": null,
+          "script": null,
+          "stem": "質問2"
+        }
+      ],
+      "title": "問題5",
+      "type": "listening"
+    }
+  ],
+  "source": "JLPT N1 2016年7月, pages e2-09 to e2-14",
+  "uncertain": [
+    {
+      "note": "Part p10 (Q59-62, 問題10) đã chuyển sang e2-reading-1.json; bài đọc ghép từ e2-08 (phần đầu) + e2-09 (phần tiếp, chú thích, câu hỏi). File này chỉ giữ p11, p12, p13, l1-l5.",
+      "question": "2016-07-q59/60/61/62 (p10)"
+    },
+    {
+      "note": "Chú thích 予定調和：ここでは、無難なもの — dòng chữ chạm mép phải trang e2-10, có thể bị cắt mất phần cuối (ví dụ '無難なものになること'). Cần đối chiếu bản gốc.",
+      "question": "p11 注3"
+    },
+    {
+      "note": "Lựa chọn 3 in là 'しょうだくしょを作成する' (hiragana như ảnh chụp); chưa rõ có phải kanji 承諾書 hay không — đã ghi nguyên dạng hiragana thấy trên giấy.",
+      "question": "2016-07-l1-03 option 3"
+    },
+    {
+      "note": "Ghi nguyên văn hiragana như trên giấy: '学生がしゅうしょくへのえいきょうを心配するから'.",
+      "question": "2016-07-l2-05 option 2"
+    },
+    {
+      "note": "Địa chỉ liên hệ đọc là kouhou@kawamura.jp; chữ nhỏ, cần đối chiếu nếu cần dùng làm dữ liệu liên hệ.",
+      "question": "p13 email"
+    },
+    {
+      "note": "Giấy thi không in câu hỏi hay lựa chọn (chỉ có '―メモ―'); options để [] và stem/script null — cần điền từ file nghe/script sau.",
+      "question": "2016-07-l3-01..06, l4-01..14, l5-01, l5-02"
+    },
+    {
+      "note": "Stem ghi là '質問1'/'質問2' theo đúng tiêu đề in trên giấy; nội dung câu hỏi thực tế chỉ có trong audio.",
+      "question": "2016-07-l5-03-1, 2016-07-l5-03-2"
+    },
+    {
+      "note": "l5-01/l5-02: không in lựa chọn trên giấy (問題5 1番・2番: 問題用紙に何も印刷されていません — chỉ có ―メモ―; chỉ 3番 mới in lựa chọn). Đã xác minh trên e2-14.png.",
+      "question": "2016-07-l5-01, 2016-07-l5-02"
+    }
+  ]
+}

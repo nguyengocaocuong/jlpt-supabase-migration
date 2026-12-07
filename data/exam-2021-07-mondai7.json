@@ -1,0 +1,94 @@
+{
+ "date": "2021-07-01",
+ "id": "2021-07-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202107/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、41から44の中に入る最も良いものを、1・2・3・4から1つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+     "passage": "長細い箱が届いた。\n\nそう云えば、ものすごく若くて、ものすごく浅はかだった三十年ばかり前のわたしは、細長い箱に入ったバラの花(棘ははずしてある)の贈りもの、というのに憧れていたなあ。どんなひとから贈られることを想像していたのか。ともかく、箱入りバラを受けとるにふさわしい女性になりたいと[41]\n\n結局、箱入りのバラを贈られることはなかった。そうだ。それを受けとるのにふさわしい女性にはなれなかった。だが、それはそれでよしとしよう。\n\n長細い箱が届いた。\n\nさて、この目の前の長細い箱のなかみ[42]、開ける前からわかっている。\n\n長ねぎである。\n\n夫の実家(埼玉県熊谷市)の畑からやってきた長ねぎ。\n\n実家のあるあたりは、深谷ねぎや下仁田ねぎで有名な地もほど近いのを見ても、ねぎとは相性のいい土壌なのだろうか。どの季節のねぎも、おいしい。\n\n[43]、私の大雑把な「おいしい」は丹精してねぎを育てる義父(ねぎはおもにちち担当)を喜ばせないだろう。なぜと云って、ちちにすれば、育てたねぎにはその都度、「上出来」、「普通出来」、「甘みもうちょっと」、「おいしいが細い」など、その評価に細かいランク付けがあり、ときには「いまひとつだったんよぉ」と云いながら、またあるときには「これは、よくできた」と顔をほころばせながら、手渡してくれる。だから、どのねぎに向けても、等しく「おいしい」と云うのなんかは......。\n\nこのあいだもらってきたばかりなのに、また[44]送ってくれたところを見ると、よほどの自信作なのだろう。\n\n箱入りの長ねぎの花束である。",
+     "questions": [
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2021-07-q41",
+       "number": 41,
+       "options": [
+        "思うようだ",
+        "思うからだ",
+        "思ったそうだ",
+        "思ったのである"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2021-07-q42",
+       "number": 42,
+       "options": [
+        "も",
+        "なら",
+        "さえ",
+        "だけ"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2021-07-q43",
+       "number": 43,
+       "options": [
+        "確かに",
+        "むしろ",
+        "とはいえ",
+        "とすると"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2021-07-q44",
+       "number": 44,
+       "options": [
+        "こうして",
+        "そんなに",
+        "あのように",
+        "どれも"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2021年7月 — 問題7"
+}

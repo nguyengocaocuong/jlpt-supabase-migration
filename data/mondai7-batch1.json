@@ -1,0 +1,484 @@
+{
+ "batch": 1,
+ "exams": [
+  {
+   "date": "2024-12-01",
+   "id": "2024-12-mondai7",
+   "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202412/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+   "sections": [
+    {
+     "id": "language-reading",
+     "name": "言語知識・読解",
+     "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+     "parts": [
+      {
+       "id": "p7",
+       "instruction": "問題 7 次の文章を読んで、 文章全体の内容を考えて、 41から44 の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+       "instructionVi": "Đọc đoạn văn sau, dựa vào nội dung toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+       "passage": "寂しい片耳 (澤田瞳子)\n久しぶりに少し、落ち込んでいる。お気に入りのピアスを片方、落としてしまったからだ。これが一人で行動している昼間なら、諦めがつくまで探しに戻るが、生憎、紛失に気付いたのは夜。それも編集者の方々に丸一日取材にご同行いただいた末、お疲れさまと入ったであった。\n\nようやく一息ついてらっしゃる編集者さんたちに、[41]。動揺を押し殺してさりげなく周りを見回し、やっぱりない、と片耳に触れるのが精いっぱい。朝からほうぼう歩き回った後のため、探しに行くのはどう考えても不可能で、そのまますごすごと家に引き上げた。\n\n親しいお店で作っていただいたピアスなので、片方だけ発注する(注1)のは難しくない。[42]自分でも珍しいほど落ち込んだのは、それが三、四年ぶりの落とし物だったからだ。ピアスホールを開けて間がない二十代の頃は、着用に慣れていなかったため、二、三か月に一度は必ずピアスを落とした。三十代からは徐々にそれが間遠になり、この数年はとんと失敗をしていない。最初から自分の迂闊さを[43]、何を落とそうともがっかりはしない。もはやそんなことはあるまいと高を括っていた(注2)だけに、傲慢な自分がなおさら情けなくなる。\n\n顧みれば逆上がりも九九も苦手だった子供の頃は、「できないこと」をたくさん抱えているのが当然で、どんなミスをしても平気だった。大人になればなるほど、失敗が怖く、人の眼が気になってきたのは、知らず知らずのうちに自分が「できる」人間と考えるに至ったからかもしれない。だがそもそも、年を重ねたから失敗をしないというのは、幻想だ。ピアス[44]、最近たまたま落とさない日々が続いていただけで、明日からは毎日紛失を重ねるかもしれない。いや、自分のうっかり工合(注3)を考えれば、むしろその方が自然だと自分に言い聞かせながら、私はまだピアスの消えた片耳を撫で続けている。\n\n(注1) 発注する: 注文する\n(注2) 高を括っていた: 油断していた\n(注3) 工合：具合",
+       "questions": [
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-12-q41",
+         "number": 41,
+         "options": [
+          "気を使えはしない",
+          "気を使ってなどいない",
+          "気を使わせられはしない",
+          "気を使わせてなどいない"
+         ],
+         "script": null,
+         "stem": "（41）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-12-q42",
+         "number": 42,
+         "options": [
+          "それによって",
+          "そればかりでなく",
+          "それどころか",
+          "それにもかかわらず"
+         ],
+         "script": null,
+         "stem": "（42）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-12-q43",
+         "number": 43,
+         "options": [
+          "承知していれば",
+          "承知していて",
+          "承知していたのか",
+          "承知していたかのように"
+         ],
+         "script": null,
+         "stem": "（43）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-12-q44",
+         "number": 44,
+         "options": [
+          "なら",
+          "だって",
+          "でさえ",
+          "といっても"
+         ],
+         "script": null,
+         "stem": "（44）に入るものとして最もよいもの"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": null
+    }
+   ],
+   "title": "JLPT N1 — 2024年12月 — 問題7"
+  },
+  {
+   "date": "2024-07-07",
+   "id": "2024-07-mondai7",
+   "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202407/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+   "sections": [
+    {
+     "id": "language-reading",
+     "name": "言語知識・読解",
+     "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+     "parts": [
+      {
+       "id": "p7",
+       "instruction": "問題 7 次の文章を読んで、 文章全体の内容を考えて、 41から44 の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+       "instructionVi": "Đọc đoạn văn sau, dựa vào nội dung toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+       "passage": "人には会いに行こう\n以下は、医師が脳と心の健康について書いた文章である。\n人に会いに行こうというと、当たり前だと思うでしょう。わざわざ人には会いに行こうとしたのは、電話や手紙(もしくはメール)ですませるのではなく、会うことに意味があるからです。\n会うのは、コミュニケーションとしてきわめて重要です。つまり、コミュニケーションは自分の持っている情報を伝えるだけでなく、相手との共感がありますが、自分自身の規制、相手の規制にもつながる場合もあります。会って[41]、相手も変わり、自分も変わる可能性があるということです。\nコミュニケーションではお互いにわかりあう、つまり共感がたいへん重要です。相手の身になって何かを感じる、それは相手の感情かもしれないし、痛みかもしれません。こうした共感こそ、人間のコミュニケーションです。\n会わなくても電話や手紙(メール)でも、こうした共感は生まれますが、相手の身になることができるかというとむずかしいでしょう。やはり実際に[42]本当の共感は生まれると思います。\n脳にとっても、刺激の度合いが違います。初恋の人とデートをしたときのことを[43]。胸がどきどきして、たいへん緊張したでしょう。初恋の人でなくても、好きな人に会えば脳は活性化し、ときめき状態を維持しますし、反対に嫌いな人に会うとそれなりの負の感情が生まれてきます。感情の流れが生まれ、共感も発生します。当然、脳も喜びにあふれるでしょうし、反対に嫌悪の情が流れることもあるでしょう。それだけ活性化される[44]。やはり人には会いに行きましょう。ときめきを求めて。",
+       "questions": [
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-07-q41",
+         "number": 41,
+         "options": [
+          "話したとしても",
+          "話そうものなら",
+          "話すことで",
+          "話さないかぎり"
+         ],
+         "script": null,
+         "stem": "（41）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-07-q42",
+         "number": 42,
+         "options": [
+          "会うよりも",
+          "会ってこそ",
+          "会うまでに",
+          "会っただけでも"
+         ],
+         "script": null,
+         "stem": "（42）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-07-q43",
+         "number": 43,
+         "options": [
+          "思い出したくてたまらないのです",
+          "思い出すのではないでしょうか",
+          "思い出すしかありません",
+          "思い出してください"
+         ],
+         "script": null,
+         "stem": "（43）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2024-07-q44",
+         "number": 44,
+         "options": [
+          "というわけです",
+          "という点です",
+          "とします",
+          "としています"
+         ],
+         "script": null,
+         "stem": "（44）に入るものとして最もよいもの"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": null
+    }
+   ],
+   "title": "JLPT N1 — 2024年7月 — 問題7"
+  },
+  {
+   "date": "2023-12-03",
+   "id": "2023-12-mondai7",
+   "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202312/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+   "sections": [
+    {
+     "id": "language-reading",
+     "name": "言語知識・読解",
+     "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+     "parts": [
+      {
+       "id": "p7",
+       "instruction": "問題7次の文章を読んで、文章全体の趣旨を踏まえて、[41]から[44]の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+       "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+       "passage": "以下は、作家が書いたエッセイである。\nエッセイのネタのほとんどを、私は日常の中から探している。もちろん「エッセイに書いて面白いネタ」と「書いてもあまり面白くないネタ」とがある。面白いものを[41]。\nつまり君は、自分が書くエッセイは全部面白いと言いたいのかね?という声が聞こえるので、さらに説明すると、面白いかどうかは、まずは「自分にとって」である。自分にとって面白いとはどういうことか。それは私の場合、「自分がそれまで知らなかったこと」を書く、[42]。知識というよりは感覚や感情であることが多い。今まで見えなかったものが見えたとき。同じ場所なのに違う場所のように感じられたとき。ずっと眠っていた記憶。思いがけない嬉しさや悲しさや淋しさ。不意に自分の中に生まれた、世界というものへのあらたな認識。春になったら暖かくなるとか、困っている人には親切にしたほうがいいとか、不倫はしないほうがいいとか、梅に鶯とか月に雁とか、すでに知っていることは、いくら上手に書いてもつまらない。このエッセイの、665文字という短さの中ですら、書いている途中で退屈になってきてしまう。\nエッセイにかぎらず、[43]でもそうだ。理想を言えば、知らないことを「知った」という報告ではなくて、この世の謎、自分自身の謎に近づいていく過程を書いていきたいと思っているし、そのような書きかたをしているときが、結局、私は一番面白いのだ。あるいはこれは書くことにかぎらず、人生全般に対して採用したいと思っている[44]。",
+       "questions": [
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-12-q41",
+         "number": 41,
+         "options": [
+          "選べそうだ",
+          "選び得るか",
+          "選べるとよかった",
+          "選ばなければならない"
+         ],
+         "script": null,
+         "stem": "（41）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-12-q42",
+         "number": 42,
+         "options": [
+          "というほどだ",
+          "というわけだ",
+          "ということだ",
+          "というときだ"
+         ],
+         "script": null,
+         "stem": "（42）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-12-q43",
+         "number": 43,
+         "options": [
+          "小説",
+          "ある小説",
+          "その小説",
+          "そういった小説"
+         ],
+         "script": null,
+         "stem": "（43）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-12-q44",
+         "number": 44,
+         "options": [
+          "アプローチだとか",
+          "アプローチかもしれない",
+          "アプローチにある",
+          "アプローチとされているのだ"
+         ],
+         "script": null,
+         "stem": "（44）に入るものとして最もよいもの"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": null
+    }
+   ],
+   "title": "JLPT N1 — 2023年12月 — 問題7"
+  },
+  {
+   "date": "2023-07-02",
+   "id": "2023-07-mondai7",
+   "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202307/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+   "sections": [
+    {
+     "id": "language-reading",
+     "name": "言語知識・読解",
+     "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+     "parts": [
+      {
+       "id": "p7",
+       "instruction": "問題 7 次の文章を読んで、 文章全体の内容を考えて、 [41]から[44]の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+       "instructionVi": "Đọc đoạn văn sau, dựa vào nội dung toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+       "passage": "一生の仕事\n自分の作品を読み返さぬ日はないと言っていい。書斎の手近な場所に全著作を収めた棚があり、読書や執筆に倦んだ(注1)ときには適当に一冊を抜き出して読み始める。退屈して寝てしまうときもあれば、仕事をそっちのけで読了してしまうこともある。まさかナルシストではない。復読に耐えるほどたいそうな[41]。わが子はよその子よりもかわいいと思う親の情である。読みながら勝手に感心したり、あきれ果てたり、[42]。気に入らない点があるのなら書き直せば良さそうなものだが、どうしてもできない。単行本を文庫本にするときですら、校閲上の明らかな誤りの他にはまず筆を入れるということがない。横着なわけではなく、読めば読むほどその文章を書いていたころの自分を[43]のである。いくらか齢(注2)を食ったからといって、齢なりに懸命であったおのれの文章を滅ぼすことは忍びないし、その間に得たものも多いが喪った(注3)ものもまた多かろうと思えば勇気も要る。出来栄えのいかんに関わらず、自分なりに全きをめざしていたのである。そうした過去の自分には敬意を払い続けねばならないし、また同時に現在の自分は、未来の自分に恥じぬ小説を書かねばなるまい。一生の仕事[44]そうしたものであろうと思う。かにかくに、この短い文章もいつか読み返して愕然とするのであろうが。\n\n(注1) 倦んだ：疲れた\n(注2) 齢：年齢\n(注3) 喪った：失った",
+       "questions": [
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-07-q41",
+         "number": 41,
+         "options": [
+          "小説であってもだ",
+          "小説でもあるまい",
+          "小説なのであろうか",
+          "小説なのではないか"
+         ],
+         "script": null,
+         "stem": "（41）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-07-q42",
+         "number": 42,
+         "options": [
+          "褒めたり叱ったりする",
+          "褒めたり叱ったりしたほうがいい",
+          "褒めたり叱ったりするようだ",
+          "褒めたり叱ったりしても仕方ない"
+         ],
+         "script": null,
+         "stem": "（42）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-07-q43",
+         "number": 43,
+         "options": [
+          "否定せずにいられなくなる",
+          "否定しがちになる",
+          "否定できなくなる",
+          "否定するようになる"
+         ],
+         "script": null,
+         "stem": "（43）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2023-07-q44",
+         "number": 44,
+         "options": [
+          "も含めて",
+          "でない限り",
+          "にしても",
+          "とは"
+         ],
+         "script": null,
+         "stem": "（44）に入るものとして最もよいもの"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": null
+    }
+   ],
+   "title": "JLPT N1 — 2023年7月 — 問題7"
+  },
+  {
+   "date": "2018-12-02",
+   "id": "2018-12-mondai7",
+   "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201812/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+   "sections": [
+    {
+     "id": "language-reading",
+     "name": "言語知識・読解",
+     "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+     "parts": [
+      {
+       "id": "p7",
+       "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、41から45の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+       "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+       "passage": "装飾という架け橋\n「自然には直線がありません」子どもの頃テレビから聞こえた言葉に、幼いながらはっとしたことを覚えている。その情報が正しいのかを確かめるために、それ以来自然をよく観察するようになった。地を這う蟻や、道ばたの植物、切り立った崖の岩に、たしかに完全な直線と呼べるものは[41]。そして自分の身体にも直線が存在しないことに気づいた。爪の一枚から歯の一本、耳の内部にいたるまで、全ての輪郭はゆるやかな弧を描いている。[42]、身の回りには直線が溢れてもいた。机や鉛筆、黒板、箸やマグカップ、お菓子の箱に直線は存在していた。自然の造形と人工の造形に明確な差異があることを理解したのは[43]。大人になるにつれて、そんな人工物の表面を覆う「装飾」に関心を持つようになった。植物や動物、空や星をかたどった色とりどりの模様に目を奪われたのだ。装飾の歴史は古く、紀元前に作られた土器の模様は、装飾が人類にとっていかに根源的な行為であるかを示している。[44]最古の装飾は魔除け(注1)のために用いられたのだという。そうと知って最初のうちは、人の手跡(注2)を残すことが魔除けのために重要なのだと考えていた。しかし、たとえば縄文土器がその模様から火焔土器と呼ばれるように、他の渦や縞の模様も、雲の流れや水の波紋など自然の織り成すかたちに着想を得たものである。つまり人間は、土器という人工の造形に自然のかたちを刻むことで魔除けとしたのだ。自分たちの手で作った自然とは異質な造形を自然に溶け込ませることが、邪悪なものを遠ざける道であったのである。歴史上、装飾は余分なものとして排除されたこともあった。しかし実のところ、装飾は私たちの造形と自然の造形とをつなぐ架け橋という至要な(注3)役割を[45]。\n\n(注1) 魔除け: 悪い物を近づけないようにすること\n(注2) 人の手跡: 人の手を加えた跡\n(注3) 至要な: とても重要な",
+       "questions": [
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2018-12-q41",
+         "number": 41,
+         "options": [
+          "見つけられなかった",
+          "見つけられなくなった",
+          "見つけないようにした",
+          "見つけようとしなかった"
+         ],
+         "script": null,
+         "stem": "（41）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2018-12-q42",
+         "number": 42,
+         "options": [
+          "むしろ",
+          "一方で",
+          "しかも",
+          "それどころか"
+         ],
+         "script": null,
+         "stem": "（42）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2018-12-q43",
+         "number": 43,
+         "options": [
+          "その時ぐらいである。",
+          "その時だからである",
+          "その時のためである",
+          "その時のことである。"
+         ],
+         "script": null,
+         "stem": "（43）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2018-12-q44",
+         "number": 44,
+         "options": [
+          "その他の",
+          "例の",
+          "こうした",
+          "以下のような"
+         ],
+         "script": null,
+         "stem": "（44）に入るものとして最もよいもの"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2018-12-q45",
+         "number": 45,
+         "options": [
+          "持っているのだ",
+          "持っているべきだ",
+          "持っていてほしい",
+          "持っていてもかまわない"
+         ],
+         "script": null,
+         "stem": "（45）に入るものとして最もよいもの"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": null
+    }
+   ],
+   "title": "JLPT N1 — 2018年12月 — 問題7"
+  }
+ ],
+ "source": "onjlpt.com — 問題7 trích nguyên văn từ trang (đáp án đã bấm nút Đáp án trên trang)",
+ "sourceNote": "Batch 1: 5 kỳ mới nhất. Các kỳ gần đây phần 言語知識・読解 có 66 câu, 問題7 gồm câu 41–44; đề 12/2018 có 70 câu, 問題7 gồm câu 41–45. answer là 0-based."
+}

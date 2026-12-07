@@ -1,0 +1,601 @@
+{
+ "batch": "2014-07-n1-listening",
+ "exams": [
+  {
+   "date": "2014-07",
+   "id": "2014-07-n1",
+   "notes": "JLPT N1 07/2014 — phần 聴解 (問題1–5, câu 71–107). Lưu ý: (1) Kỳ này có đủ 37 câu nghe (6+7+6+14+4), giống 2 đề full (2015-12, 2016-07) — khác các kỳ 35 câu (2017-07–2022-07) và 30 câu (từ 2022-12). (2) 問題3/問題4 và 問題5 1番・2番 là audio-only (options [], stem gắn nhãn \"（音声のみ — …）\"); câu hỏi và lựa chọn chỉ có trong audio. (3) Chưa trích audio/script — chỉ có văn bản in trên đề và đáp án.",
+   "sections": [
+    {
+     "id": "listening",
+     "name": "聴解",
+     "nameVi": "Nghe hiểu",
+     "parts": [
+      {
+       "id": "p1",
+       "instruction": "問題1では、まず質問を聞いてください。それから話を聞いて、問題用紙の1から4の中から、最もよいものを一つ選んでください。",
+       "instructionVi": "Nghe câu hỏi trước, rồi nghe đoạn hội thoại, chọn đáp án đúng nhất trong 4 lựa chọn.",
+       "title": "問題1",
+       "type": "listening",
+       "questions": [
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q71",
+         "number": 71,
+         "options": [
+          "せすじを伸ばすこと",
+          "手を大きくふること",
+          "足を高く上げること",
+          "歩く速度を上げること"
+         ],
+         "script": null,
+         "stem": "1番"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q72",
+         "number": 72,
+         "options": [
+          "自分で写真を撮る",
+          "写真に手を加える",
+          "写真を削除する",
+          "撮影者に連絡を取る"
+         ],
+         "script": null,
+         "stem": "2番"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q73",
+         "number": 73,
+         "options": [
+          "参加者にメールを送る",
+          "参加者に電話をする",
+          "参加者のグループ分けをする",
+          "参加者の名簿を印刷する"
+         ],
+         "script": null,
+         "stem": "3番"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q74",
+         "number": 74,
+         "options": [
+          "お皿を包む",
+          "洋服を箱に入れる",
+          "パソコンを箱に入れる",
+          "パソコンのデータのバックアップを取る"
+         ],
+         "script": null,
+         "stem": "4番"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q75",
+         "number": 75,
+         "options": [
+          "客に商品の使用期間を聞く",
+          "参加者の日程調整をする",
+          "案内状に謝礼の金額を書く",
+          "案内状にコメントらんを作る"
+         ],
+         "script": null,
+         "stem": "5番"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q76",
+         "number": 76,
+         "options": [
+          "休会の手続き",
+          "退会の手続き",
+          "月謝の支払い",
+          "入会金の支払い"
+         ],
+         "script": null,
+         "stem": "6番"
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "instruction": "問題2では、まず質問を聞いてください。そのあと、問題用紙のせんたくしを読んでください。読む時間があります。それから話を聞いて、問題用紙の1から4の中から、最もよいものを一つ選んでください。",
+       "instructionVi": "Nghe câu hỏi, đọc các lựa chọn, rồi nghe đoạn hội thoại và chọn đáp án đúng nhất.",
+       "title": "問題2",
+       "type": "listening",
+       "questions": [
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q77",
+         "number": 77,
+         "options": [
+          "洋菓子店と共同で商品を作ったこと",
+          "テレビ番組に取り上げられたこと",
+          "店の全国展開を開始したこと",
+          "昔ながらの製法を再現したこと"
+         ],
+         "script": null,
+         "stem": "1番"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q78",
+         "number": 78,
+         "options": [
+          "実験の協力者を大勢集めること",
+          "実験の結果を分析すること",
+          "論文のテーマを決めること",
+          "資料を読んで理解すること"
+         ],
+         "script": null,
+         "stem": "2番"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q79",
+         "number": 79,
+         "options": [
+          "指示通りに仕事はするが、積極性に欠ける",
+          "仕事はまだまだだが、よく意見を言う",
+          "協調性が高く、優秀だ",
+          "自主的に仕事を見つけ、専門外の仕事もする"
+         ],
+         "script": null,
+         "stem": "3番"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q80",
+         "number": 80,
+         "options": [
+          "共同経営者が見つからなかったから",
+          "今の会社をすぐにやめられなかったから",
+          "十分な資金が調達できなかったから",
+          "父親が強く反対したから"
+         ],
+         "script": null,
+         "stem": "4番"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q81",
+         "number": 81,
+         "options": [
+          "木製にもかかわらず保存状態がよい点",
+          "ごうかなそうしょくが施されている点",
+          "今まで発見された中で最も古い点",
+          "めずらしい材質を使っている点"
+         ],
+         "script": null,
+         "stem": "5番"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q82",
+         "number": 82,
+         "options": [
+          "人件費を削減するため",
+          "光熱費を削減するため",
+          "事務の効率化を図るため",
+          "社員のやる気を高めるため"
+         ],
+         "script": null,
+         "stem": "6番"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q83",
+         "number": 83,
+         "options": [
+          "運動の前は取らず、運動の後に疲れたら取る",
+          "運動の前に取り、運動中も一定の時間ごとに取る",
+          "運動中に空腹を感じたら取る",
+          "運動中は取らず、運動の前後に取る"
+         ],
+         "script": null,
+         "stem": "7番"
+        }
+       ]
+      },
+      {
+       "id": "p3",
+       "instruction": "問題3では、問題用紙に何も印刷されていません。この問題は、全体としてどんな内容かを聞く問題です。話の前に質問はありません。まず話を聞いてください。それから、質問とせんたくしを聞いて、1から4の中から、最もよいものを一つ選んでください。",
+       "instructionVi": "Không có gì in trên đề. Nghe đoạn hội thoại rồi nghe câu hỏi và các lựa chọn, chọn đáp án đúng nhất.",
+       "title": "問題3",
+       "type": "listening",
+       "questions": [
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q84",
+         "number": 84,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 1番）"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q85",
+         "number": 85,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 2番）"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q86",
+         "number": 86,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 3番）"
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q87",
+         "number": 87,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 4番）"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q88",
+         "number": 88,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 5番）"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q89",
+         "number": 89,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題3 6番）"
+        }
+       ]
+      },
+      {
+       "id": "p4",
+       "instruction": "問題4では、問題用紙に何もいんさつされていません。まず文を聞いてください。それから、それに対する返事を聞いて、1から3の中から、最もよいものを一つ選んでください。",
+       "instructionVi": "Không có gì in trên đề. Nghe câu nói rồi nghe câu trả lời, chọn đáp án đúng nhất trong 3 lựa chọn.",
+       "title": "問題4",
+       "type": "listening",
+       "questions": [
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q90",
+         "number": 90,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 1番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q91",
+         "number": 91,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 2番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q92",
+         "number": 92,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 3番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q93",
+         "number": 93,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 4番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q94",
+         "number": 94,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 5番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q95",
+         "number": 95,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 6番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q96",
+         "number": 96,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 7番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q97",
+         "number": 97,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 8番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q98",
+         "number": 98,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 9番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q99",
+         "number": 99,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 10番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q100",
+         "number": 100,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 11番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q101",
+         "number": 101,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 12番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 1,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q102",
+         "number": 102,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 13番）",
+         "optionCount": 3
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q103",
+         "number": 103,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題4 14番）",
+         "optionCount": 3
+        }
+       ]
+      },
+      {
+       "id": "p5",
+       "instruction": "問題5では、長めの話を聞きます。この問題には練習はありません。メモをとってもかまいません。1番、2番 問題用紙に何もいんさつされていません。まず話を聞いてください。それから、質問とせんたくしを聞いて、1から4の中から、最もよいものを一つ選んでください。",
+       "instructionVi": "Nghe đoạn hội thoại dài (được ghi chú). Nghe câu hỏi và các lựa chọn rồi chọn đáp án đúng nhất.",
+       "title": "問題5",
+       "type": "listening",
+       "questions": [
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q104",
+         "number": 104,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題5 1番）"
+        },
+        {
+         "answer": 2,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q105",
+         "number": 105,
+         "options": [],
+         "script": null,
+         "stem": "（音声のみ — 問題5 2番）"
+        },
+        {
+         "answer": 3,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q106",
+         "number": 106,
+         "options": [
+          "コース1",
+          "コース2",
+          "コース3",
+          "コース4"
+         ],
+         "script": null,
+         "stem": "質問1"
+        },
+        {
+         "answer": 0,
+         "answerDisputed": false,
+         "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+         "audio": null,
+         "explanation": null,
+         "id": "2014-07-n1-q107",
+         "number": 107,
+         "options": [
+          "コース1",
+          "コース2",
+          "コース3",
+          "コース4"
+         ],
+         "script": null,
+         "stem": "質問2"
+        }
+       ]
+      }
+     ],
+     "timeMinutes": 60
+    }
+   ],
+   "title": "JLPT N1 — 2014年7月"
+  }
+ ],
+ "source": "onjlpt.com — https://onjlpt.com/n1/201407/chokai",
+ "sourceNote": "Trích từ trang 聴解 của onjlpt (đường dẫn đúng là /chokai; /choukai trả 404). Chỉ có văn bản in trên đề + đáp án hiển thị; chưa có audio/script/giải thích."
+}

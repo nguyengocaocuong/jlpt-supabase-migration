@@ -1,0 +1,111 @@
+{
+  "date": "2017-07-01",
+  "id": "2017-07-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201707/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "次の文章を読んで、文章全体の趣旨を踏まえて、(41)から(45)の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "以下は、飼っている犬について、ある声優（注）が語ったことをまとめたコラムである。\n\n職場の同僚の飼っている犬が子犬をたくさん産んだというのを父が聞きつけて、「こいつが一番かわいかった」と勝手に連れてきました。\n\n大学に通いつつ仕事を[41]ある作品で演じた役名から「直司」と名付けました。\n\n日本人の名前で祖父も覚えられると[42]。\n\n僕は末っ子です。\n\n直司はわが家では年齢や立場が一番下になるので、自分[43]もう1人いるような感じです。\n\n実家にいたときは僕が散歩に連れて行きました。\n\n前にも犬を飼っていたのですが、小さかった頃は犬が怖くて、好きになれませんでした。でも直司は自然となついてくれました。\n\n家が好きで、居間によくいます。\n\n雪が降った時、好奇心で外で走り回るかと思ったら、気持ちよさそうに舌を出してこたつで寝ていたこともありました。こたつから顔だけ出して寝ている祖父と同じような格好をして。\n\n家を出てからは実家にまめに電話して「直司、元気?」と父や母に[44]。\n\n帰省した時は、たわいないことを話しかけますが、愚痴は言いません。言葉の意味はわからないと思うけれど、人が言われて重い言葉は犬もストレスを感じると思うので。\n\n性格はおとなしいけど、メス犬が好き。\n\n目を離したすきに、ばっと近所のメス犬の方へ駆け寄っていくことがあります。シェパードの警察犬を演じたことがあるんですけど、その時は直司の様子や鳴き声が参考になりました。そのシェパードもスケベな性格だったものですから。\n\nきれいごとのように単にかわいがるのは嫌いですが、ほっとけない存在です。\n\n直司の残りの人生もできるだけ近くに[45]。\n\n（朝日新聞2013年5月23日付夕刊による）\n\n（注）声優：アニメのキャラクターなどの声を演じる俳優",
+          "questions": [
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2017-07-q41",
+              "number": 41,
+              "options": [
+                "していたはずでした",
+                "していたからでした",
+                "していたころでした",
+                "していたぐらいでした"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2017-07-q42",
+              "number": 42,
+              "options": [
+                "思います",
+                "思うようです",
+                "思うのに",
+                "思って"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2017-07-q43",
+              "number": 43,
+              "options": [
+                "は",
+                "が",
+                "も",
+                "だけ"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2017-07-q44",
+              "number": 44,
+              "options": [
+                "聞いてます",
+                "聞いてきます",
+                "聞いてくれます",
+                "聞かれてます"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2017-07-q45",
+              "number": 45,
+              "options": [
+                "いたいです",
+                "いたがっています",
+                "いたのです",
+                "いたことです"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2017年7月 — 問題7"
+}

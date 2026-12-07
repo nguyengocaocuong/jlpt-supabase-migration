@@ -1,0 +1,94 @@
+{
+ "date": "2023-12-03",
+ "id": "2023-12-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202312/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題7次の文章を読んで、文章全体の趣旨を踏まえて、[41]から[44]の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+     "passage": "以下は、作家が書いたエッセイである。\nエッセイのネタのほとんどを、私は日常の中から探している。もちろん「エッセイに書いて面白いネタ」と「書いてもあまり面白くないネタ」とがある。面白いものを[41]。\nつまり君は、自分が書くエッセイは全部面白いと言いたいのかね?という声が聞こえるので、さらに説明すると、面白いかどうかは、まずは「自分にとって」である。自分にとって面白いとはどういうことか。それは私の場合、「自分がそれまで知らなかったこと」を書く、[42]。知識というよりは感覚や感情であることが多い。今まで見えなかったものが見えたとき。同じ場所なのに違う場所のように感じられたとき。ずっと眠っていた記憶。思いがけない嬉しさや悲しさや淋しさ。不意に自分の中に生まれた、世界というものへのあらたな認識。春になったら暖かくなるとか、困っている人には親切にしたほうがいいとか、不倫はしないほうがいいとか、梅に鶯とか月に雁とか、すでに知っていることは、いくら上手に書いてもつまらない。このエッセイの、665文字という短さの中ですら、書いている途中で退屈になってきてしまう。\nエッセイにかぎらず、[43]でもそうだ。理想を言えば、知らないことを「知った」という報告ではなくて、この世の謎、自分自身の謎に近づいていく過程を書いていきたいと思っているし、そのような書きかたをしているときが、結局、私は一番面白いのだ。あるいはこれは書くことにかぎらず、人生全般に対して採用したいと思っている[44]。",
+     "questions": [
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2023-12-q41",
+       "number": 41,
+       "options": [
+        "選べそうだ",
+        "選び得るか",
+        "選べるとよかった",
+        "選ばなければならない"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2023-12-q42",
+       "number": 42,
+       "options": [
+        "というほどだ",
+        "というわけだ",
+        "ということだ",
+        "というときだ"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2023-12-q43",
+       "number": 43,
+       "options": [
+        "小説",
+        "ある小説",
+        "その小説",
+        "そういった小説"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2023-12-q44",
+       "number": 44,
+       "options": [
+        "アプローチだとか",
+        "アプローチかもしれない",
+        "アプローチにある",
+        "アプローチとされているのだ"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2023年12月 — 問題7"
+}

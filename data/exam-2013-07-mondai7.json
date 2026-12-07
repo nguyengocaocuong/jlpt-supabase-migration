@@ -1,0 +1,111 @@
+{
+  "date": "2013-07-01",
+  "id": "2013-07-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201307/gengo-chishiki-dokkai; đáp án hiển thị trên trang (câu 44 xác nhận qua ảnh chụp màn hình). Lưu ý: chỗ trống trên trang ghi dạng \"( 41)\" — ghi lại dạng ASCII [41]–[45]; đoạn văn kết thúc tại [45] không có dấu 。— giữ nguyên.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、( 41)から( 45)の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "銀杏(注1)が衣を脱ぐ時\n\n毎年、秋も深まって朝夕の冷え込みが厳しさを増す今時分になると、北の郷里の菩提寺の境内(注2)にある銀杏の巨木のことが気にかかる。\n[41]その銀杏が老木だから、台風でもきたら大枝が折れやしないかと心配するのではない。今年の落葉はもう終わったか、どうか。まだなら、落葉するまでにあと何日ぐらい間があるだろうか。そう思って[42]。\nその銀杏は大木だから、葉を厚く繁らせていて、秋の黄葉はまことに見事である。それに、落葉の光景も思わず息を呑むほどのものであるらしい。私はまだ見たことがないから、予定が立つようなら、いちど出かけてみてもいいと思っている。けれども、銀杏としても落葉の予測などつくわけがないだろう。\n一枚や二枚の落葉なら話は別だが、この銀杏の葉は、短時間で一枚残らず落ちてしまうのだから。\n霜が降りたのではないかと思われるほど冷え込みのきつい、かんと晴れ渡った[43]裏山から昇る朝日の光芒が、庫裏(注3)の屋根を乗り越えて境内へ降りてくる。\nまず、銀杏の一番てっぺんに朝日が当たる。[44]、暖められた葉が一枚、ひらと枝先を離れて、舞い落ちる。それを合図に、陽を浴びた葉が次から次へと落ちはじめる。ひっきりなしに落ちる。\n銀杏は、しばしさわさわという落葉の音に包まれる。まるで分厚いこがね色の衣を足元へ脱ぎ落とすかのように、銀杏はみるみる裸になっていく。\n銀杏に訊きたい。今年の落葉は[45]\n\n(注1)銀杏:イチョウ科の落葉高木。中国原産\n(注2)境内:社寺の境域の内\n(注3)庫裏:寺の台所。転じて、住職や家族の居間",
+          "questions": [
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-07-q41",
+              "number": 41,
+              "options": [
+                "気にかかるだろうが",
+                "気にかかるわけがないし",
+                "気にかかるといっても",
+                "気にかかるかはともかく"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-07-q42",
+              "number": 42,
+              "options": [
+                "気が揉めるのである",
+                "気が揉めそうだから",
+                "気を揉むとか",
+                "気を揉むようなものだ"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-07-q43",
+              "number": 43,
+              "options": [
+                "朝だとはお思いのはずだ",
+                "朝だと思って頂きたい",
+                "朝だったとは思いも寄らなかった",
+                "朝だったとお思いのようだ"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-07-q44",
+              "number": 44,
+              "options": [
+                "かえって",
+                "そういえば",
+                "ただし",
+                "すると"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2013-07-q45",
+              "number": 45,
+              "options": [
+                "いつがよかったのか",
+                "どうにかできなかったのか",
+                "いつごろになろうか",
+                "どうにかなろうか"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2013年7月 — 問題7"
+}

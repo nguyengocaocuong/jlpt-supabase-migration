@@ -1,0 +1,111 @@
+{
+  "date": "2012-07-01",
+  "id": "2012-07-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201207/gengo-chishiki-dokkai; đáp án hiển thị trên trang (câu 41–44 xác nhận qua ảnh chụp màn hình). Lưu ý: chỗ trống [43] xuất hiện 4 lần trong đoạn văn (4 ý liệt kê dùng chung 1 câu hỏi 43) — giữ nguyên như đề gốc.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、41 から45の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "わが国では一般に、日本人が外国語を話せないのは、教育の技術が悪いからだと信じられている。はたして[41]。\n確かに教育にも問題があろう。しかし、たとえばつぎの四点を実行[42]、どんなに「会話」がうまくても、国際的な場所では傾聴(注)されないだろう。\n(1) 自分の考えを論理的に表現する[43]。\n(2) 遠慮せず議論に割りこむ[43]。\n(3) 他の人とひと味違った発言をする[43]。\n(4) 五分に一度は聴衆を笑わす[43]。\nこの四点は、考えようによっては、外国語を話すよりも難しい。[44]わが国では、語るには情をもってし、つねに控え目で、皆と同じことを行い、まじめでふざけないことが評価され、美徳とされているからだ。\nこう考えてみると、日本人の外国語下手は、教育技術の問題というよりは、もっと深い文化の問題[45]と思うのである。\n\n(小林善彦「なぜ下手か 日本人の外国語」1992年8月21日付朝日新聞夕刊による)\n\n(注) 傾聴:真剣に聞くこと。",
+          "questions": [
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-07-q41",
+              "number": 41,
+              "options": [
+                "そうであろう",
+                "何であろう",
+                "そうだろうか",
+                "何だろうか"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-07-q42",
+              "number": 42,
+              "options": [
+                "すれば",
+                "しなければ",
+                "しても",
+                "しなくても"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-07-q43",
+              "number": 43,
+              "options": [
+                "のだ",
+                "点",
+                "こと",
+                "ところ"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang (xác nhận qua ảnh chụp màn hình)",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-07-q44",
+              "number": 44,
+              "options": [
+                "それなら",
+                "したがって",
+                "このため",
+                "なぜならば"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2012-07-q45",
+              "number": 45,
+              "options": [
+                "ではないか",
+                "であるべきか",
+                "ではない",
+                "であるべきだ"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2012年7月 — 問題7"
+}

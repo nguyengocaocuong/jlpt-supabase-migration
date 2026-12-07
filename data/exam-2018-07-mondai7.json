@@ -1,0 +1,111 @@
+{
+ "date": "2018-07-01",
+ "id": "2018-07-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201807/gengo-chishiki-dokkai; đáp án hiển thị trên trang. Lưu ý: trang hiển thị \"分別の有る自分\" và câu cuối kết thúc ngay tại chỗ trống không có dấu câu sau — giữ nguyên.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、[41]から[45]の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+     "passage": "以下は、作家が書いた文章である。\n横暴な小説係\nマルチタスク(注1)という言葉が世の中に行き渡るようになって久しいけれども、自分自身の実態には程遠い身の処し方である。いや、テレビをつけながら、傍らに読みかけの文庫本を置き、上の空(注2)でスマートフォンを眺めつつ、晩ごはんは何にしようか、と考えているようなことはたくさんある。そういうことをやたらしてしまうために、わたしは、自分が同時にいろんなことをやるとすべての物事の達成率が著しく下がってしまっていることを熟知している。なので以前、自分しか見ないメモ帳には、分別の有る自分が「スマホを見るときはテレビを[41]と書いていた。守ったり、守らなかったりだ。一日のうちに、いろいろな自分が出没しては退場していく。家事をしている自分、風呂で休んでいる自分、テレビを見たり本を読んだりと娯楽に接している自分、そして仕事をしている自分などそれぞれに淡々とがんばっているが、中にはひどい[42]もいる。わたしがいちばん持て余しているのは「小説を書く係の自分」である。それを職業にしているのに身も蓋もない情けない話なのだが、本当にこいつは扱いにくい。ゲラ(校正紙)を見る係は心配性なので一日のノルマを越えて仕事をしたりもするし、書評係などは、真面目すぎて気の毒なぐらい考え込む時がある。随筆係は、ぐずぐずしたところはあるが、そんなに時間帯や備品のコンディションは問わない。[43]、小説係は「まずお茶とお菓子だ」などと要求し、真夜中でないと仕事はしないとわがままである。しかもすぐに気が散って、動物の画像を検索したがる。そして落ち込みやすい。「文筆課の他の係を見習えよ」とわたしは思う。しかし、この係を中心に結成された文筆課なので、今更組織図から[44]ダメな社内ベンチャーのようなものである。今日もわたしは、小説係のためにお茶を作り、お菓子を調達し、「とにかく書かないと出来不出来はわからないよ」と[45]\n\n（注1）マルチタスク：複数の作業を同時に処理すること\n（注2）上の空：集中できていない状態",
+     "questions": [
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2018-07-q41",
+       "number": 41,
+       "options": [
+        "消してもかまわない",
+        "消せなくて",
+        "消すように",
+        "消さないのではないか"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2018-07-q42",
+       "number": 42,
+       "options": [
+        "やつ",
+        "そいつら",
+        "そんなやつ",
+        "そんなやつら"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2018-07-q43",
+       "number": 43,
+       "options": [
+        "ゆえに",
+        "が",
+        "とはいえ",
+        "また"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2018-07-q44",
+       "number": 44,
+       "options": [
+        "外すべきではなかった",
+        "外していないはずだ。",
+        "外したとは思えない",
+        "外すわけにもいかない"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2018-07-q45",
+       "number": 45,
+       "options": [
+        "励ます",
+        "励ましたいのに",
+        "励ますからだ",
+        "励ましただろうか。"
+       ],
+       "script": null,
+       "stem": "（45）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2018年7月 — 問題7"
+}

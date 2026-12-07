@@ -1,0 +1,94 @@
+{
+ "date": "2024-07-07",
+ "id": "2024-07-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/202407/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題 7 次の文章を読んで、 文章全体の内容を考えて、 41から44 の中に入る最もよいものを1・2・3・4から一つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào nội dung toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–44.",
+     "passage": "人には会いに行こう\n以下は、医師が脳と心の健康について書いた文章である。\n人に会いに行こうというと、当たり前だと思うでしょう。わざわざ人には会いに行こうとしたのは、電話や手紙(もしくはメール)ですませるのではなく、会うことに意味があるからです。\n会うのは、コミュニケーションとしてきわめて重要です。つまり、コミュニケーションは自分の持っている情報を伝えるだけでなく、相手との共感がありますが、自分自身の規制、相手の規制にもつながる場合もあります。会って[41]、相手も変わり、自分も変わる可能性があるということです。\nコミュニケーションではお互いにわかりあう、つまり共感がたいへん重要です。相手の身になって何かを感じる、それは相手の感情かもしれないし、痛みかもしれません。こうした共感こそ、人間のコミュニケーションです。\n会わなくても電話や手紙(メール)でも、こうした共感は生まれますが、相手の身になることができるかというとむずかしいでしょう。やはり実際に[42]本当の共感は生まれると思います。\n脳にとっても、刺激の度合いが違います。初恋の人とデートをしたときのことを[43]。胸がどきどきして、たいへん緊張したでしょう。初恋の人でなくても、好きな人に会えば脳は活性化し、ときめき状態を維持しますし、反対に嫌いな人に会うとそれなりの負の感情が生まれてきます。感情の流れが生まれ、共感も発生します。当然、脳も喜びにあふれるでしょうし、反対に嫌悪の情が流れることもあるでしょう。それだけ活性化される[44]。やはり人には会いに行きましょう。ときめきを求めて。",
+     "questions": [
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2024-07-q41",
+       "number": 41,
+       "options": [
+        "話したとしても",
+        "話そうものなら",
+        "話すことで",
+        "話さないかぎり"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2024-07-q42",
+       "number": 42,
+       "options": [
+        "会うよりも",
+        "会ってこそ",
+        "会うまでに",
+        "会っただけでも"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2024-07-q43",
+       "number": 43,
+       "options": [
+        "思い出したくてたまらないのです",
+        "思い出すのではないでしょうか",
+        "思い出すしかありません",
+        "思い出してください"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2024-07-q44",
+       "number": 44,
+       "options": [
+        "というわけです",
+        "という点です",
+        "とします",
+        "としています"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2024年7月 — 問題7"
+}

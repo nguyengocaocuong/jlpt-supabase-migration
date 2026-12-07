@@ -1,0 +1,111 @@
+{
+  "date": "2015-07-01",
+  "id": "2015-07-mondai7",
+  "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201507/gengo-chishiki-dokkai; đáp án hiển thị trên trang. Lưu ý: dòng hướng dẫn trên trang ghi \"41から45\" không ngoặc và không có dấu 。 cuối dòng — giữ nguyên.",
+  "sections": [
+    {
+      "id": "language-reading",
+      "name": "言語知識・読解",
+      "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+      "parts": [
+        {
+          "id": "p7",
+          "instruction": "次の文章を読んで、文章全体の趣旨を踏まえて、41から45の中に入る最もよいものを、1・2・3・4から一つ選びなさい",
+          "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+          "passage": "以下は、「夫婦格差社会」（橘木俊詔、迫田さやか著）についての書評である。\n\n貧困問題や格差問題は、個人単位で語られることが一般的だった。本書は、日本の格差研究の第一人者が、夫婦単位で格差問題を考えることの重要性を訴えるもの[41]。\n\nこれまで経済学の研究者の間では、結婚は所得格差を縮小するという説が有力だった。その理由は、夫の稼ぎの多寡（注1）が妻の就労に影響すると考えられてきたからである。[42]、夫の所得が多ければ、妻は専業主婦となり、逆に少なければ妻が家計を助けるため働きに出るということだ。\n\n著者らはさまざまな統計を駆使しつつ、この仮説の妥当性を検証していく。まず、近年では、夫の所得が増えても妻の有業率（注2）が下がっていないことを示す。結婚後も女性が働き続けることが以前より一般的に[43]。次に、働いている妻の所得格差が年々大きくなっていることから、妻の就業によって夫婦の所得格差は広がる可能性が高いことを示す。そして、日本にも高所得者同士のパワーカップル、低所得者同士のウィークカップルが少なからず存在するため、夫婦単位の所得格差にさらに拍車がかかっていると説明する。[44]生まれる格差は若年夫婦で群を抜いて大きい。\n\n離婚が所得格差に与える影響を分析しているのも本書の特徴だ。外国と異なり、日本では低学歴のカップルほど離婚率が高いという。さらに、夫の失業も離婚率を高める原因となるそうだ。これらはともに貧困につながる。「金の切れ目が縁の切れ目」と著者はいうが、なんともやりきれない気持ちにさせる。\n\nこのように格差や貧困をテーマとするだけに、本書にはどうしても暗い話題が多くなりがちだ。しかし、それでも最後まで読者を引きつけるのは、その行間から経済的弱者に対する著者たちのやさしい目線が伝わってくるからだろう。\n\n今後の日本社会のあるべき姿を考える上でも大いに勉強になる[45]。\n\n（中島隆信 読売新聞2013年3月24日付朝刊による）\n\n（注1）多寡：多いか少ないか\n（注2）有業率：仕事に就いている割合",
+          "questions": [
+            {
+              "answer": 3,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2015-07-q41",
+              "number": 41,
+              "options": [
+                "だからなのか",
+                "であったのか",
+                "だからであろう",
+                "である"
+              ],
+              "script": null,
+              "stem": "（41）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 2,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2015-07-q42",
+              "number": 42,
+              "options": [
+                "もっとも",
+                "しかも",
+                "すなわち",
+                "それどころか"
+              ],
+              "script": null,
+              "stem": "（42）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2015-07-q43",
+              "number": 43,
+              "options": [
+                "なってきたのだ",
+                "なると考えるはずだ",
+                "なっていたはずだ",
+                "なっていると思うのだ"
+              ],
+              "script": null,
+              "stem": "（43）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 0,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2015-07-q44",
+              "number": 44,
+              "options": [
+                "こうして",
+                "ああして",
+                "これらまで",
+                "あれらから"
+              ],
+              "script": null,
+              "stem": "（44）に入るものとして最もよいもの"
+            },
+            {
+              "answer": 1,
+              "answerDisputed": false,
+              "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+              "audio": null,
+              "explanation": null,
+              "id": "2015-07-q45",
+              "number": 45,
+              "options": [
+                "一冊がいい",
+                "一冊といえる",
+                "一冊でありたい",
+                "一冊を知っている"
+              ],
+              "script": null,
+              "stem": "（45）に入るものとして最もよいもの"
+            }
+          ],
+          "title": "問題7",
+          "type": "cloze"
+        }
+      ],
+      "timeMinutes": 15
+    }
+  ],
+  "title": "JLPT N1 — 2015年7月 — 問題7"
+}

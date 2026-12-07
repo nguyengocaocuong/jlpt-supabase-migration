@@ -1,0 +1,111 @@
+{
+ "date": "2019-07-01",
+ "id": "2019-07-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201907/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題 7 次の文章を読んで、文章全体の内容を考えて、41 から 45 の中に入る最もよいものを、1、2、3、4 から一つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào nội dung toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+     "passage": "人間とは月のようなもの。\nこの世を生き抜く上で知っておくべき言葉がある。まず一つは、「人間は謎」だということ。人は自分ではなんでもわかっているつもりでも、本当は自分自身のことをよく理解できていないものだ。自分で自分のことを理解できていないのに、どうして他人のことを理解できるのか。これが、[41]一つ。それからもう一つは「人間は月のような存在だ」ということ。自分が他人に見せている「自分」は、相手に応じて見せる「光り輝いている部分」であって、ほかのところに行けば、また[42]顔をする。上司の前では部下の顔をするし、お得意様（注1）の前に行けばそれなりの顔をする。自分だけじゃない、みんなが千変万化する（注2）ものであり、人は他人に対して、基本的には常に自分の明るい部分を見せているということだ。他人には満月を見せていて、人という光に当たって誰もが輝いて見えているが、その裏側は黒く、暗いものだ。その暗いものを自分が持っているということを最初からわかって、[43]その人はもう、すぐにでも心が平和になるだろう。そうすれば、「あの人は信じられる」とか「信じられない」とか、「裏切られた」という思いもなくなる。人間社会という宇宙の上に回っていて、その人間が裏側を見せている場合もあるのも仕方のないことで、人間関係というのは引力、とかいろんなことが関係してくるということも[44]だからこそ「人間は謎」であり、たまには元気がなくなったりして、三日月になったりするけど、いつも光って見える。[45]裏側に、真っ暗で人に見せたくない部分を誰もが持っていて、そのすべての面を見ることは誰にもできない。見えている部分の裏側にある面の存在を認識できていれば、変に気持ちが揺さぶられることもなくなるのだ。\n\n（注1）お得意様：ここでは、取引先\n（注2）千変万化する：さまざまに変化する",
+     "questions": [
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2019-07-q41",
+       "number": 41,
+       "options": [
+        "あと",
+        "また",
+        "まず",
+        "もう"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2019-07-q42",
+       "number": 42,
+       "options": [
+        "同じ",
+        "別の",
+        "そんな",
+        "あのときの"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2019-07-q43",
+       "number": 43,
+       "options": [
+        "いて",
+        "いれば",
+        "いるため",
+        "いたとしても"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2019-07-q44",
+       "number": 44,
+       "options": [
+        "わかっていた",
+        "わかってきたのか",
+        "わかっているらしい",
+        "わかってくるはずだ"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2019-07-q45",
+       "number": 45,
+       "options": [
+        "しかしその一方で",
+        "そうしたからといって",
+        "例えばこのように",
+        "どちらかというとむしろ"
+       ],
+       "script": null,
+       "stem": "（45）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2019年7月 — 問題7"
+}

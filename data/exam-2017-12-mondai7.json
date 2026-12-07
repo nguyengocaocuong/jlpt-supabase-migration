@@ -1,0 +1,111 @@
+{
+ "date": "2017-12-01",
+ "id": "2017-12-mondai7",
+ "notes": "Chỉ có 問題7 (điền từ vào đoạn văn). Trích từ https://onjlpt.com/n1/201712/gengo-chishiki-dokkai; đáp án hiển thị trên trang.",
+ "sections": [
+  {
+   "id": "language-reading",
+   "name": "言語知識・読解",
+   "nameVi": "Kiến thức ngôn ngữ & Đọc hiểu",
+   "parts": [
+    {
+     "id": "p7",
+     "instruction": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、(41)から(45)の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+     "instructionVi": "Đọc đoạn văn sau, dựa vào ý chính toàn bài, chọn đáp án đúng nhất điền vào chỗ trống 41–45.",
+     "passage": "以下は、小説『望月青果店』(小手鞠るい著)についての書評である。\n思春期の頃、母親の存在を疎ましく(注1)思った。初めて恋をした頃だった。恋するという感情が嬉しいような恐ろしいような気がしていて、何かのせいにしたかったのだと思う。自分の中には母親と同じ血が流れていて、だから恋なんかするんだ、全てお母さんのせいなのだと変な理屈で恋心を納得させようとしていた。本書の主人公・鈴子[41]母親は天敵のような存在で、母からいつも逃げたいと思っていた。そして結婚に猛反対した母を捨てるような気持ちで誠一郎と一緒になったのだ。50代になった鈴子は、盲目の夫・誠一郎と盲導犬の茶々とアメリカでペンションを経営しながら穏やかな日々を過ごしている。[42]、小さな青果店を営む岡山の実家から母親の体調が悪いことを知らされ、5年ぶりの里帰り(注2)を計画するのだが、大雪による停電が続き里帰りは危ぶまれる。停電の中で様々な過去の記憶が甦る。母との確執、初恋の人・隆史と交わした約束...。過去の記憶を過ぎたことと忘れてしまえればどんなに楽かと[43]。記憶は塗り変えることが出来ないから厄介で、いつまでも胸を締め付ける。思春期の頃に母親に投げかけた酷い言葉がふとした時に生々しく心の中に甦って居たたまれないような気持ちになる(注3)ことがある。[44]、記憶は塗り変えられないけれど、新しい記憶を育むことは出来る。停電の中で鈴子は、結婚前に再会した隆史が時間を超えて果たしてくれた約束を思い出す。それは、母から誠一郎へと旅立つ鈴子の背中を強引に押してくれた。誰にも言えない秘密の思い出だった。記憶は人の心を締め付けることも温めることも出来る。誠一郎との暮らしの中で育まれてゆく静かで豊かな幸福な時間は、鈴子の母への思いを少しずつ和らげてくれる。物語の最後で交わされる母娘の電話の会話はとっても可愛くて微笑ましかった。本を閉じた後、[45]車を実家に走らせた。\n\n（注1）疎ましい：いやな感じがして避けたい\n（注2）里帰り：実家に帰ること\n（注3）居たたまれないような気持ちになる：ここでは、落ち着いた気持ちでいられなくなる",
+     "questions": [
+      {
+       "answer": 3,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2017-12-q41",
+       "number": 41,
+       "options": [
+        "ではないが",
+        "と同じく",
+        "とは違って",
+        "にとっても"
+       ],
+       "script": null,
+       "stem": "（41）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2017-12-q42",
+       "number": 42,
+       "options": [
+        "ある日",
+        "あの日に",
+        "こうして",
+        "そうやって"
+       ],
+       "script": null,
+       "stem": "（42）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 0,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2017-12-q43",
+       "number": 43,
+       "options": [
+        "よく思う",
+        "よく思うらしい",
+        "思った場合だ",
+        "思っただけだ"
+       ],
+       "script": null,
+       "stem": "（43）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 1,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2017-12-q44",
+       "number": 44,
+       "options": [
+        "それに",
+        "ただ",
+        "だって",
+        "まして"
+       ],
+       "script": null,
+       "stem": "（44）に入るものとして最もよいもの"
+      },
+      {
+       "answer": 2,
+       "answerDisputed": false,
+       "answerSource": "onjlpt.com — đáp án hiển thị trên trang",
+       "audio": null,
+       "explanation": null,
+       "id": "2017-12-q45",
+       "number": 45,
+       "options": [
+        "鈴子は会いたくなって",
+        "鈴子は母親に会いたくなって",
+        "母親に会いたくなって",
+        "母親は鈴子に会いたくなって"
+       ],
+       "script": null,
+       "stem": "（45）に入るものとして最もよいもの"
+      }
+     ],
+     "title": "問題7",
+     "type": "cloze"
+    }
+   ],
+   "timeMinutes": 15
+  }
+ ],
+ "title": "JLPT N1 — 2017年12月 — 問題7"
+}
