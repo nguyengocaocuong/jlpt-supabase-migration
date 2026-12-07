@@ -1,0 +1,1 @@
+{"dependencies":{"@supabase/supabase-js":"^2.0.0"},"description":"Seed ngân hàng đề thi JLPT N1 + N2 (file JSON đã audit) vào Supabase.","engines":{"node":">=18"},"name":"jlpt-supabase-seed","private":true,"scripts":{"dry-run":"node seed.mjs --dry-run","seed":"node seed.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,461 @@
+{
+  "generatedAt": "2026-12-06T12:00:28.687Z",
+  "mode": "dry-run",
+  "dataDir": "/home/hatch/workspace/jlpt-practice/data",
+  "filesRead": {
+    "examFiles": [
+      "exam-2010-12-listening.json",
+      "exam-2010-12-p1-6.json",
+      "exam-2011-07-listening.json",
+      "exam-2011-07-p1-6.json",
+      "exam-2011-12-listening.json",
+      "exam-2011-12-mondai7.json",
+      "exam-2011-12-p1-6.json",
+      "exam-2012-07-listening.json",
+      "exam-2012-07-mondai7.json",
+      "exam-2012-07-p1-6.json",
+      "exam-2012-12-listening.json",
+      "exam-2012-12-mondai7.json",
+      "exam-2012-12-p1-6.json",
+      "exam-2013-07-listening.json",
+      "exam-2013-07-mondai7.json",
+      "exam-2013-07-p1-6.json",
+      "exam-2013-12-listening.json",
+      "exam-2013-12-mondai7.json",
+      "exam-2013-12-p1-6.json",
+      "exam-2014-07-listening.json",
+      "exam-2014-07-mondai7.json",
+      "exam-2014-07-p1-6.json",
+      "exam-2014-12-listening.json",
+      "exam-2014-12-mondai7.json",
+      "exam-2014-12-p1-6.json",
+      "exam-2015-07-listening.json",
+      "exam-2015-07-mondai7.json",
+      "exam-2015-07-p1-6.json",
+      "exam-2015-12.json",
+      "exam-2016-07.json",
+      "exam-2016-12-listening.json",
+      "exam-2016-12-mondai7.json",
+      "exam-2016-12-p1-6.json",
+      "exam-2017-07-listening.json",
+      "exam-2017-07-mondai7.json",
+      "exam-2017-07-p1-6.json",
+      "exam-2017-12-listening.json",
+      "exam-2017-12-mondai7.json",
+      "exam-2017-12-p1-6.json",
+      "exam-2018-07-listening.json",
+      "exam-2018-07-mondai7.json",
+      "exam-2018-07-p1-6.json",
+      "exam-2018-12-listening.json",
+      "exam-2018-12-mondai7.json",
+      "exam-2018-12-p1-6.json",
+      "exam-2019-07-listening.json",
+      "exam-2019-07-mondai7.json",
+      "exam-2019-07-p1-6.json",
+      "exam-2019-12-listening.json",
+      "exam-2019-12-mondai7.json",
+      "exam-2019-12-p1-6.json",
+      "exam-2020-12-listening.json",
+      "exam-2020-12-mondai7.json",
+      "exam-2020-12-p1-6.json",
+      "exam-2021-07-listening.json",
+      "exam-2021-07-mondai7.json",
+      "exam-2021-07-p1-6.json",
+      "exam-2021-12-listening.json",
+      "exam-2021-12-mondai7.json",
+      "exam-2021-12-p1-6.json",
+      "exam-2022-07-listening.json",
+      "exam-2022-07-mondai7.json",
+      "exam-2022-07-p1-6.json",
+      "exam-2022-12-listening.json",
+      "exam-2022-12-mondai7.json",
+      "exam-2022-12-p1-6.json",
+      "exam-2023-07-listening.json",
+      "exam-2023-07-mondai7.json",
+      "exam-2023-07-p1-6.json",
+      "exam-2023-12-listening.json",
+      "exam-2023-12-mondai7.json",
+      "exam-2023-12-p1-6.json",
+      "exam-2024-07-listening.json",
+      "exam-2024-07-mondai7.json",
+      "exam-2024-07-p1-6.json",
+      "exam-2024-12-listening.json",
+      "exam-2024-12-mondai7.json",
+      "exam-2024-12-p1-6.json",
+      "exam-2025-07-p1-6.json",
+      "exam-2025-12-p1-6.json",
+      "exam-n2-2010-07-p1-7.json",
+      "exam-n2-2010-12-p1-7.json",
+      "exam-n2-2011-07-p1-7.json",
+      "exam-n2-2011-12-p1-7.json",
+      "exam-n2-2012-07-p1-7.json",
+      "exam-n2-2012-12-p1-7.json",
+      "exam-n2-2013-07-p1-7.json",
+      "exam-n2-2013-12-p1-7.json",
+      "exam-n2-2014-07-p1-7.json",
+      "exam-n2-2014-12-p1-7.json",
+      "exam-n2-2015-07-p1-7.json",
+      "exam-n2-2015-12-p1-7.json",
+      "exam-n2-2016-07-p1-7.json",
+      "exam-n2-2016-12-p1-7.json",
+      "exam-n2-2017-07-p1-7.json",
+      "exam-n2-2017-12-p1-7.json",
+      "exam-n2-2018-07-p1-7.json",
+      "exam-n2-2018-12-p1-7.json",
+      "exam-n2-2019-07-p1-7.json",
+      "exam-n2-2019-12-p1-7.json",
+      "exam-n2-2020-12-p1-7.json",
+      "exam-n2-2021-07-p1-7.json",
+      "exam-n2-2021-12-p1-7.json",
+      "exam-n2-2022-07-p1-7.json",
+      "exam-n2-2022-12-p1-7.json",
+      "exam-n2-2023-07-p1-7.json",
+      "exam-n2-2023-12-p1-7.json",
+      "exam-n2-2024-07-p1-7.json",
+      "exam-n2-2024-12-p1-7.json",
+      "exam-n2-2025-12-p1-7.json",
+      "mondai7-batch6.json"
+    ],
+    "examFileCount": 111,
+    "explanationFileCount": 60,
+    "explanationEntries": 2494
+  },
+  "counts": {
+    "exams": {
+      "total": 60,
+      "byLevel": {
+        "N1": 30,
+        "N2": 30
+      }
+    },
+    "sections": {
+      "total": 88,
+      "bySectionId": {
+        "language-reading": 30,
+        "listening": 28,
+        "language": 30
+      }
+    },
+    "parts": {
+      "total": 570
+    },
+    "questions": {
+      "total": 3649,
+      "byLevel": {
+        "N1": 2355,
+        "N2": 1294
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "N1: 30 kỳ",
+      "expected": 30,
+      "actual": 30,
+      "pass": true
+    },
+    {
+      "name": "N2: 30 kỳ",
+      "expected": 30,
+      "actual": 30,
+      "pass": true
+    },
+    {
+      "name": "Tổng exam: 60 kỳ",
+      "expected": 60,
+      "actual": 60,
+      "pass": true
+    },
+    {
+      "name": "N1: 2.355 câu",
+      "expected": 2355,
+      "actual": 2355,
+      "pass": true
+    },
+    {
+      "name": "N2: 1.294 câu",
+      "expected": 1294,
+      "actual": 1294,
+      "pass": true
+    },
+    {
+      "name": "Tổng câu: 3.649",
+      "expected": 3649,
+      "actual": 3649,
+      "pass": true
+    },
+    {
+      "name": "Id câu hỏi duy nhất (distinct = tổng)",
+      "expected": 3649,
+      "actual": 3649,
+      "pass": true
+    },
+    {
+      "name": "Trùng id câu hỏi khi gộp",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "answerDisputed = true đúng 10 id đã liệt kê",
+      "expected": 10,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "name": "Câu có lời giải gộp",
+      "expected": 2494,
+      "actual": 2494,
+      "pass": true
+    },
+    {
+      "name": "Câu chưa có lời giải (NULL)",
+      "expected": 1155,
+      "actual": 1155,
+      "pass": true
+    },
+    {
+      "name": "Câu chưa có lời giải ngoài 3 nhóm nghe/mondai7/đọc hiểu",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Câu nghe có audio_url khác NULL",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Câu answer NULL",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Câu number dạng chuỗi (3-1/3-2)",
+      "expected": 4,
+      "actual": 4,
+      "pass": true
+    },
+    {
+      "name": "Exam trùng (level, session)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Câu nghe options = [] (trong nguồn)",
+      "expected": 549,
+      "actual": 549,
+      "pass": true
+    },
+    {
+      "name": "Section time NULL ngoài N2",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Part N1 thiếu title sau khi suy",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Part N1 thiếu type sau khi suy",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Lời giải mồ côi (không khớp câu hỏi nào)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "exam_date sai định dạng YYYY-MM-DD (cột DATE sẽ lỗi)",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "details": {
+    "disputedIds": [
+      "2015-12-q36",
+      "2015-12-q37",
+      "2015-12-q51",
+      "2015-12-q54",
+      "2015-12-q63",
+      "2016-07-q36",
+      "2016-07-q37",
+      "2025-07-q15",
+      "2025-07-q20",
+      "2025-07-q8"
+    ],
+    "disputedIdsExpected": [
+      "2015-12-q36",
+      "2015-12-q37",
+      "2015-12-q51",
+      "2015-12-q54",
+      "2015-12-q63",
+      "2016-07-q36",
+      "2016-07-q37",
+      "2025-07-q15",
+      "2025-07-q20",
+      "2025-07-q8"
+    ],
+    "stringNumberQuestions": [
+      {
+        "id": "2015-12-l5-03-1",
+        "number": "3-1"
+      },
+      {
+        "id": "2015-12-l5-03-2",
+        "number": "3-2"
+      },
+      {
+        "id": "2016-07-l5-03-1",
+        "number": "3-1"
+      },
+      {
+        "id": "2016-07-l5-03-2",
+        "number": "3-2"
+      }
+    ],
+    "optionsNullConvertedToEmpty": [
+      "2015-12-l3-01",
+      "2015-12-l3-02",
+      "2015-12-l3-03",
+      "2015-12-l3-04",
+      "2015-12-l3-05",
+      "2015-12-l3-06",
+      "2015-12-l4-01",
+      "2015-12-l4-02",
+      "2015-12-l4-03",
+      "2015-12-l4-04",
+      "2015-12-l4-05",
+      "2015-12-l4-06",
+      "2015-12-l4-07",
+      "2015-12-l4-08",
+      "2015-12-l4-09",
+      "2015-12-l4-10",
+      "2015-12-l4-11",
+      "2015-12-l4-12",
+      "2015-12-l4-13",
+      "2015-12-l4-14",
+      "2015-12-l5-01",
+      "2015-12-l5-02"
+    ],
+    "optionsNullConvertedToEmptyCount": 22,
+    "optionsEmptyCount": 571,
+    "explanationNullByGroup": {
+      "listening": 974,
+      "mondai7_p7": 131,
+      "reading_p8_p13": 50,
+      "other": 0
+    },
+    "explanationNullOtherIds": [],
+    "listeningQuestions": 974,
+    "listeningWithAudio": 0,
+    "sectionsWithNullTime": [
+      "N2-2010-07/language",
+      "N2-2010-12/language",
+      "N2-2011-07/language",
+      "N2-2011-12/language",
+      "N2-2012-07/language",
+      "N2-2012-12/language",
+      "N2-2013-07/language",
+      "N2-2013-12/language",
+      "N2-2014-07/language",
+      "N2-2014-12/language",
+      "N2-2015-07/language",
+      "N2-2015-12/language",
+      "N2-2016-07/language",
+      "N2-2016-12/language",
+      "N2-2017-07/language",
+      "N2-2017-12/language",
+      "N2-2018-07/language",
+      "N2-2018-12/language",
+      "N2-2019-07/language",
+      "N2-2019-12/language",
+      "N2-2020-12/language",
+      "N2-2021-07/language",
+      "N2-2021-12/language",
+      "N2-2022-07/language",
+      "N2-2022-12/language",
+      "N2-2023-07/language",
+      "N2-2023-12/language",
+      "N2-2024-07/language",
+      "N2-2024-12/language",
+      "N2-2025-12/language"
+    ],
+    "sectionsWithNullTimeNonN2": [],
+    "partsNullTitle": 0,
+    "partsNullTypeN1": 0,
+    "partsNullTypeN2": 210,
+    "stemNull": 121,
+    "targetCount": 24,
+    "passageRefCount": 44,
+    "optionCountCount": 93,
+    "metaNotesQuestions": 2,
+    "passages": {
+      "emptyArray": 35,
+      "nonEmptyArray": 12,
+      "null": 523
+    },
+    "partsWithPassageText": 28,
+    "partsWithMeta": 20,
+    "orphanExplanations": [],
+    "duplicateExamIds": [],
+    "badExamDates": [],
+    "examDatesNormalized": [
+      "N2-2010-07: 2010-07 → 2010-07-01",
+      "N2-2010-12: 2010-12 → 2010-12-01",
+      "N2-2011-07: 2011-07 → 2011-07-01",
+      "N2-2011-12: 2011-12 → 2011-12-01",
+      "N2-2012-07: 2012-07 → 2012-07-01",
+      "N2-2012-12: 2012-12 → 2012-12-01",
+      "N2-2013-07: 2013-07 → 2013-07-01",
+      "N2-2013-12: 2013-12 → 2013-12-01",
+      "N2-2014-07: 2014-07 → 2014-07-01",
+      "N2-2014-12: 2014-12 → 2014-12-01",
+      "N2-2015-07: 2015-07 → 2015-07-01",
+      "N2-2015-12: 2015-12 → 2015-12-01",
+      "N2-2016-07: 2016-07 → 2016-07-01",
+      "N2-2016-12: 2016-12 → 2016-12-01",
+      "N2-2017-07: 2017-07 → 2017-07-01",
+      "N2-2022-07: 2022-07 → 2022-07-01"
+    ]
+  },
+  "warnings": [
+    "Kỳ N1-2010-12 có nhiều exam_date khác nhau (2010-12, 2010-12-01) — giữ 2010-12-01.",
+    "Kỳ N1-2011-07 có nhiều exam_date khác nhau (2011-07, 2011-07-01) — giữ 2011-07-01.",
+    "Kỳ N1-2011-12 có nhiều exam_date khác nhau (2011-12, 2011-12-01) — giữ 2011-12-01.",
+    "Kỳ N1-2012-07 có nhiều exam_date khác nhau (2012-07, 2012-07-01) — giữ 2012-07-01.",
+    "Kỳ N1-2012-12 có nhiều exam_date khác nhau (2012-12, 2012-12-01) — giữ 2012-12-01.",
+    "Kỳ N1-2013-07 có nhiều exam_date khác nhau (2013-07, 2013-07-01) — giữ 2013-07-01.",
+    "Kỳ N1-2013-12 có nhiều exam_date khác nhau (2013-12, 2013-12-01) — giữ 2013-12-01.",
+    "Kỳ N1-2014-07 có nhiều exam_date khác nhau (2014-07, 2014-07-01) — giữ 2014-07-01.",
+    "Kỳ N1-2014-12 có nhiều exam_date khác nhau (2014-12, 2014-12-01) — giữ 2014-12-01.",
+    "Kỳ N1-2015-07 có nhiều exam_date khác nhau (2015-07-05, 2015-07-01) — giữ 2015-07-01.",
+    "Kỳ N1-2016-12 có nhiều exam_date khác nhau (2016-12, 2016-12-01) — giữ 2016-12-01.",
+    "Kỳ N1-2017-07 có nhiều exam_date khác nhau (2017-07, 2017-07-01) — giữ 2017-07-01.",
+    "Kỳ N1-2017-12 có nhiều exam_date khác nhau (2017-12, 2017-12-01) — giữ 2017-12-01.",
+    "Kỳ N1-2018-07 có nhiều exam_date khác nhau (2018-07, 2018-07-01) — giữ 2018-07-01.",
+    "Kỳ N1-2018-12 có nhiều exam_date khác nhau (2018-12, 2018-12-02, 2018-12-01) — giữ 2018-12-01.",
+    "Kỳ N1-2019-07 có nhiều exam_date khác nhau (2019-07, 2019-07-01) — giữ 2019-07-01.",
+    "Kỳ N1-2019-12 có nhiều exam_date khác nhau (2019-12, 2019-12-01) — giữ 2019-12-01.",
+    "Kỳ N1-2020-12 có nhiều exam_date khác nhau (2020-12, 2020-12-01) — giữ 2020-12-01.",
+    "Kỳ N1-2021-07 có nhiều exam_date khác nhau (2021-07, 2021-07-01) — giữ 2021-07-01.",
+    "Kỳ N1-2021-12 có nhiều exam_date khác nhau (2021-12, 2021-12-01) — giữ 2021-12-01.",
+    "Kỳ N1-2022-07 có nhiều exam_date khác nhau (2022-07-03, 2022-07-01) — giữ 2022-07-01.",
+    "Kỳ N1-2022-12 có nhiều exam_date khác nhau (2022-12, 2022-12-01) — giữ 2022-12-01.",
+    "Kỳ N1-2023-07 có nhiều exam_date khác nhau (2023-07-01, 2023-07-02) — giữ 2023-07-01.",
+    "Kỳ N1-2023-12 có nhiều exam_date khác nhau (2023-12-01, 2023-12-03) — giữ 2023-12-01.",
+    "Kỳ N1-2024-07 có nhiều exam_date khác nhau (2024-07-01, 2024-07-07) — giữ 2024-07-01.",
+    "Section nghe kỳ N1-2017-12 thiếu name — mặc định \"聴解\".",
+    "Section nghe kỳ N1-2017-12 thiếu nameVi — mặc định \"Nghe hiểu\"."
+  ]
+}
