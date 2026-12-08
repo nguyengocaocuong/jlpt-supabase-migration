@@ -32,6 +32,37 @@ Playwright. Ảnh chụp ở `docs/screenshots/`:
 - Dữ liệu fallback khớp kiểm chứng dry-run: 60 kỳ, 3.649 câu, 10 câu disputed
   (giữ cờ `answerDisputed`, web hiện badge ⚠️).
 
+## Restyle theo bản HTML tĩnh cũ — 2026-12-08
+
+User phản hồi giao diện mới xấu và giải thích đáp án đều một màu. Kiểm chứng
+bằng `artifact.inspect` trên web live `luyen-thi-jlpt-n1` cho thấy bản cũ có
+hệ design token + bộ máy tách giải thích `explSegments()/explKind()/
+explHtml()` mà bản React đã làm rơi. Đã port lại:
+
+- **Tokens:** nền ấm `#f6f6f3`, accent đỏ gạch `#b3352b`, đúng `#1e7b34`,
+  cảnh báo `#9a6a00` (+ bộ dark mode); font Be Vietnam Pro + Noto Serif JP
+  (link Google Fonts trong `frontend/index.html`, fallback hệ thống khi
+  fonts.googleapis.com bị chặn).
+- **Trang chủ:** lưới thẻ 2 cột ≥860px, pill stat (`Kỳ`, `N câu`, `N phút`),
+  nút chính đỏ gạch; **ghi chú nguồn dài trên thẻ kỳ đã ẩn** (như bản cũ —
+  dữ liệu vẫn giữ trong JSON, nguồn vẫn hiện ở dòng nguồn trong màn xem lại).
+- **Màn làm bài:** thanh trên sticky + blur, timer `CÒN LẠI 19px/800` (đỏ khi
+  ≤600s), phiếu trả lời sticky top 84px, ô đã làm nền đen, số câu nền đen,
+  từ gạch dưới `.tgt` (dữ liệu không có field `target` nên `[xxx]`/`［xxx］`
+  trong thân câu được bỏ ngoặc và gạch dưới — dữ liệu 2025-12 dùng ngoặc
+  toàn độ rộng ［］).
+- **Giải thích (`src/lib/explanation.jsx`):** tách đoạn văn dài theo nhãn
+  thành hộp đáp án đúng xanh lá (đáp án gạch chân), khối dịch nghiêng nền
+  xám, dòng sai/đúng thụt 20px viền trái đỏ/xanh + ✗/✓, hộp ghi chú vàng,
+  hộp cảnh báo nguồn đỏ; từ Nhật ngắn in đậm serif, số ①②③④ màu accent.
+  Kiểm chứng segmenter trên 242 giải thích mẫu: 239 có khối đáp án, 232 có
+  dòng sai, 239 có ghi chú, 122 có cảnh báo nguồn, 0 đoạn rỗng.
+- **Kết quả:** điểm lớn 44px/800.
+- `npm run build` pass (64 modules, JS ~260 kB, CSS ~17 kB). Ảnh chụp lại
+  toàn bộ bằng `/tmp/jlpt-shots/shots.cjs` (thêm `05b-explanation.png` —
+  cận cảnh khối giải thích câu 2025-12 Q1: dịch + đáp án đúng 1. がんじょう
+  + 3 dòng sai + Dễ nhầm + Cụm hay gặp + cảnh báo nguồn MOJi).
+
 ## Chưa kiểm chứng ⚠️
 
 - **Đường Supabase live:** chưa có project — data layer Supabase chưa được test

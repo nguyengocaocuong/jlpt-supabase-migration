@@ -417,7 +417,7 @@ export default function App() {
     return (
       <div className="app">
         <header className="header">
-          <h1>📝 Luyện thi JLPT N1/N2</h1>
+          <h1>Luyện thi JLPT N1/N2</h1>
           <p className="subtitle">Đề thi thật — làm bài, bấm giờ như thi thật, chấm điểm và xem lại từng câu.</p>
           <div className="header-row">
             <span className="mode-badge">
@@ -445,7 +445,7 @@ export default function App() {
           </div>
 
           {showGroupPicker && (
-            <div className="group-picker">
+            <div className="group-card">
               <h3>Làm nhóm đề {level} — chọn 問題 rồi chọn kỳ, làm 1 mạch, chấm chung 1 lần</h3>
               <div className="group-label">1. Chọn 問題 (phần ngôn ngữ):</div>
               <div className="chip-row">
@@ -454,7 +454,7 @@ export default function App() {
                   return (
                     <button
                       key={p.partId}
-                      className={`chip ${on ? 'active' : ''}`}
+                      className={`chip mondai-chip ${on ? 'active' : ''}`}
                       onClick={() => setGroupSel((prev) => ({
                         ...prev,
                         parts: on ? prev.parts.filter((x) => x !== p.partId) : [...prev.parts, p.partId],
@@ -482,20 +482,21 @@ export default function App() {
                   return (
                     <button
                       key={e.id}
-                      className={`chip ${on ? 'active' : ''}`}
+                      className={`chip pick-item ${on ? 'active' : ''}`}
                       onClick={() => setGroupSel((prev) => ({
                         ...prev,
                         exams: on ? prev.exams.filter((x) => x !== e.id) : [...prev.exams, e.id],
                       }))}
                     >
-                      {e.session} ({e.questionCount ?? '?'} câu)
+                      {e.session}
+                      <span className="pick-sub">{e.questionCount ?? '?'} câu{on ? ' ✓' : ''}</span>
                     </button>
                   );
                 })}
               </div>
               <div className="group-actions">
                 <button
-                  className="btn primary"
+                  className="btn primary group-start"
                   disabled={groupSel.parts.length === 0 || groupSel.exams.length === 0}
                   onClick={() => startGroup(groupSel.parts, groupSel.exams)}
                 >
@@ -517,14 +518,18 @@ export default function App() {
               <button className="btn small" onClick={() => setListReload((n) => n + 1)}>Thử lại</button>
             </div>
           )}
-          {!listLoading && !listError && examList.map((item) => (
-            <ExamCard
-              key={item.id}
-              item={item}
-              onStart={startSingle}
-              onResume={resumeSingle}
-            />
-          ))}
+          {!listLoading && !listError && (
+            <div className="exam-grid">
+              {examList.map((item) => (
+                <ExamCard
+                  key={item.id}
+                  item={item}
+                  onStart={startSingle}
+                  onResume={resumeSingle}
+                />
+              ))}
+            </div>
+          )}
           <div className="help-box">
             <h3>ℹ️ Lưu ý</h3>
             <ul>
@@ -545,7 +550,7 @@ export default function App() {
     return (
       <div className="app">
         <header className="header small">
-          <h1>📒 Sổ ôn tập</h1>
+          <h1>Sổ ôn tập</h1>
           <button className="btn" onClick={backHome}>← Về trang chủ</button>
         </header>
         <main>
@@ -580,11 +585,13 @@ export default function App() {
     return (
       <div className="app">
         <header className="header small">
-          <h1>📊 Kết quả — {run.title}</h1>
+          <h1>Kết quả — {run.title}</h1>
           <button className="btn" onClick={backHome}>← Về trang chủ</button>
         </header>
         <main className="result">
           <div className="score-box">
+            <h2>Kết quả làm bài</h2>
+            <div className="big-score">{totalScore.correct} / {totalScore.correct + totalScore.wrong} đúng</div>
             <div className="score-line">✅ Đúng: <strong>{totalScore.correct}</strong> / {totalScore.total} câu đã chấm được</div>
             <div className="score-line">❌ Sai: <strong>{totalScore.wrong}</strong></div>
             <div className="score-line">⏳ Chưa chấm được (chưa có đáp án): <strong>{totalScore.unscored}</strong></div>
@@ -692,8 +699,10 @@ export default function App() {
                   : ''}
             </span>
           </div>
-          <div className={`timer ${timeLeft < 300 ? 'urgent' : ''}`}>
-            ⏱ {fmtTime(timeLeft)} / {queueItem?.minutes ?? '?'} phút
+          <div className={`timer ${timeLeft <= 600 ? 'low' : ''}`}>
+            <span className="timer-label">CÒN LẠI</span>
+            {fmtTime(timeLeft)}
+            <span className="timer-total">/ {queueItem?.minutes ?? '?'} phút</span>
             {timeUp && ' — Hết giờ!'}
           </div>
         </header>
@@ -702,8 +711,10 @@ export default function App() {
           <main className="quiz-main">
             {q ? (
               <>
-                <div className="part-instruction">
-                  <strong>{q.partTitle}</strong> — {q.partInstructionVi || q.partInstruction}
+                <div className="part-head">
+                  <h2>{q.partTitle}</h2>
+                  {q.partInstruction && <div className="part-instr">{q.partInstruction}</div>}
+                  {q.partInstructionVi && <div className="part-instr-vi">{q.partInstructionVi}</div>}
                 </div>
                 <QuestionView
                   q={q}
@@ -820,10 +831,12 @@ function ExamCard({ item, onStart, onResume }) {
   return (
     <div className="exam-card">
       <h2>{item.title}</h2>
-      <p className="exam-meta">
-        Kỳ {item.session} · {item.questionCount ?? '?'} câu
-        {item.exam_date ? ` · Ngày thi: ${item.exam_date}` : ''}
-      </p>
+      <div className="exam-stats">
+        <span className="stat">Kỳ {item.session}</span>
+        <span className="stat">{item.questionCount ?? '?'} câu</span>
+        {totalMinutes !== null && <span className="stat">{totalMinutes} phút</span>}
+        {item.exam_date && <span className="stat">{item.exam_date}</span>}
+      </div>
       {!exam && (
         <button className="btn" onClick={ensureExam} disabled={loading}>
           {loading ? 'Đang tải đề…' : 'Mở đề này'}
@@ -870,7 +883,9 @@ function ExamCard({ item, onStart, onResume }) {
               </>
             )}
           </div>
-          {exam.notes && <p className="exam-notes">{exam.notes}</p>}
+          {/* Ghi chú nguồn dài (vd kỳ 2025-12) KHÔNG hiện trên thẻ — như bản
+              tĩnh cũ, chỉ hiện ở dòng nguồn trong màn xem lại từng câu.
+              Dữ liệu vẫn giữ nguyên trong JSON. */}
         </>
       )}
     </div>

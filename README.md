@@ -16,6 +16,8 @@ và web hiện badge ⚠️.
 
 ![Xem đáp án + giải thích ngay khi đang làm](docs/screenshots/05-quiz-answer.png)
 
+![Giải thích tách khối — đáp án đúng, dòng sai, Dễ nhầm, cảnh báo nguồn](docs/screenshots/05b-explanation.png)
+
 ![Kết quả sau khi nộp](docs/screenshots/06-result.png)
 
 ![Sổ ôn tập](docs/screenshots/07-review-book.png)

@@ -5,8 +5,9 @@
 //   - Đánh dấu "Không biết làm" (unknown).
 //   - Ảnh: render `q.images` + ảnh nhúng markdown ![alt](url) trong
 //     stem/passage; ảnh lỗi (404) hiện placeholder text, không crash.
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { audioUrl } from '../lib/exam.js';
+import { splitExplanation, renderInline } from '../lib/explanation.jsx';
 
 // Ảnh an toàn: lazy-load, giới hạn chiều rộng theo màn hình; lỗi tải
 // (404, file chưa có) thì hiện placeholder text thay vì vỡ layout.
@@ -31,11 +32,43 @@ export function SafeImage({ src, alt }) {
   );
 }
 
+// Gạch dưới từ mục tiêu (q.target) trong thân câu — như bản tĩnh cũ
+// (.tgt: underline 2px). Chỉ lần xuất hiện đầu tiên.
+function highlightTarget(text, target, keyPrefix) {
+  if (!target || !text || !text.includes(target)) return text;
+  const idx = text.indexOf(target);
+  return [
+    <span key={`${keyPrefix}-a`}>{text.slice(0, idx)}</span>,
+    <span key={`${keyPrefix}-t`} className="tgt">{target}</span>,
+    <span key={`${keyPrefix}-b`}>{text.slice(idx + target.length)}</span>,
+  ];
+}
+
+// Từ mục tiêu trong thân câu: ưu tiên q.target; dữ liệu hiện tại không
+// có field này nên [xxx] trong thân câu chính là từ gạch dưới (kiểu đề
+// 問題1) — bỏ ngoặc và gạch dưới từ đó, như bản tĩnh cũ.
+function formatStemText(text, target, bracketTarget, keyPrefix) {
+  if (target && text.includes(target)) return highlightTarget(text, target, keyPrefix);
+  if (bracketTarget && (text.includes('[') || text.includes('［'))) {
+    // Ngoặc nửa độ rộng [xxx] lẫn toàn độ rộng ［xxx］ (dữ liệu 2025-12
+    // dùng ngoặc toàn độ rộng).
+    const parts = text.split(/[［\[]([^］\]]+)[］\]]/g);
+    if (parts.length > 1) {
+      return parts.map((p, i) =>
+        i % 2 === 1
+          ? <span key={`${keyPrefix}-${i}`} className="tgt">{p}</span>
+          : <span key={`${keyPrefix}-${i}`}>{p}</span>,
+      );
+    }
+  }
+  return text;
+}
+
 // Tách ảnh markdown ![alt](url) trong text thành các đoạn text + <img>.
 // HTML <img> thô trong text KHÔNG được chèn dạng HTML (tránh XSS) —
 // hiện nguyên văn như text; muốn hiển thị ảnh thì dùng markdown hoặc
 // field `images` (xem frontend/README.md mục "Ảnh trong đề bài").
-export function renderRichText(text) {
+export function renderRichText(text, target, bracketTarget) {
   if (!text) return null;
   const pattern = /!\[([^\]]*)\]\(([^)]+)\)/g;
   const parts = [];
@@ -43,12 +76,32 @@ export function renderRichText(text) {
   let m;
   let key = 0;
   while ((m = pattern.exec(text)) !== null) {
-    if (m.index > last) parts.push(<span key={key++}>{text.slice(last, m.index)}</span>);
+    if (m.index > last) parts.push(<span key={key++}>{formatStemText(text.slice(last, m.index), target, bracketTarget, `t${key}`)}</span>);
     parts.push(<SafeImage key={key++} src={m[2]} alt={m[1]} />);
     last = m.index + m[0].length;
   }
-  if (last < text.length) parts.push(<span key={key++}>{text.slice(last)}</span>);
+  if (last < text.length) parts.push(<span key={key++}>{formatStemText(text.slice(last), target, bracketTarget, `t${key}`)}</span>);
   return parts.length > 0 ? parts : text;
+}
+
+// Giải thích đáp án tách khối như bản tĩnh cũ (xem src/lib/explanation.js):
+// hộp đáp án đúng xanh lá, khối dịch nghiêng nền xám, dòng sai/đúng thụt
+// với viền trái đỏ/xanh + ✗/✓, hộp ghi chú vàng, hộp cảnh báo đỏ.
+function ExplanationBlocks({ explanation }) {
+  const segments = useMemo(() => splitExplanation(explanation), [explanation]);
+  if (!segments.length) {
+    return <div className="expl-block expl-empty">Chưa có giải thích cho câu này.</div>;
+  }
+  return segments.map((seg, i) => {
+    const mark = seg.kind === 'wrong' ? '✗' : seg.kind === 'right' ? '✓' : null;
+    return (
+      <div key={i} className={`expl-block expl-${seg.kind}`}>
+        {mark && <span className="expl-mark">{mark}</span>}
+        {seg.label && <strong className="expl-label">{seg.label} </strong>}
+        {renderInline(seg.text, `e${i}`, seg.answerTerm)}
+      </div>
+    );
+  });
 }
 
 export default function QuestionView({
@@ -148,7 +201,7 @@ export default function QuestionView({
         </div>
       )}
 
-      {q.stem && <div className="stem">{renderRichText(q.stem)}</div>}
+      {q.stem && <div className="stem">{renderRichText(q.stem, q.target, true)}</div>}
       {!q.stem && !isListening && <div className="stem muted">(Không có đề bài in sẵn — xem đoạn đọc ở trên.)</div>}
 
       <div className="options">
@@ -170,14 +223,14 @@ export default function QuestionView({
 
       {showKey && (
         <div className="review-box">
+          <div className="expl-head">Giải thích chi tiết</div>
           {!hasKey && <div className="unscored">Chưa có đáp án cho câu này nên chưa chấm được.</div>}
-          {hasKey && selected === undefined && <div className="unanswered-note">Bạn chưa trả lời câu này.</div>}
-          {hasKey && isCorrect && <div className="correct-note">✅ Bạn trả lời đúng.</div>}
-          {hasKey && isWrong && <div className="wrong-note">❌ Bạn trả lời sai. Đáp án đúng là {q.answer + 1}.</div>}
-          <div className="explanation">
-            <strong>Giải thích:</strong>{' '}
-            {q.explanation ? q.explanation : 'Chưa có giải thích cho câu này.'}
-          </div>
+          {hasKey && selected === undefined && <div className="q-verdict muted">Bạn chưa trả lời câu này.</div>}
+          {hasKey && isCorrect && <div className="q-verdict ok">✅ Bạn trả lời đúng.</div>}
+          {hasKey && isWrong && <div className="q-verdict bad">❌ Bạn trả lời sai. Đáp án đúng là {q.answer + 1}.</div>}
+          {q.explanation
+            ? <ExplanationBlocks explanation={q.explanation} />
+            : <div className="expl-block expl-empty">Chưa có giải thích cho câu này.</div>}
           {q.answerSource && <div className="answer-source">Nguồn đáp án: {q.answerSource}</div>}
         </div>
       )}
