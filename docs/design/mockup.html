@@ -1922,12 +1922,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
       <p class="ink2 small" style="margin-top:7px;line-height:1.9"><span class="word-link jp">議事録</span> · <span class="word-link jp">承認</span> · <span class="word-link jp">対応</span> · <span class="word-link jp">進捗</span> · 60 từ</p>
       <button class="btn small sky" style="margin-top:12px" onclick="go('lesson-vocab')">Học từ của tuần này</button></div>
   </div>
-  <div style="display:flex;gap:8px;align-items:center;justify-content:center;margin-top:22px;flex-wrap:wrap">
-    <button class="btn small">← Trước</button><button class="btn small coral">1</button><button class="btn small">2</button>
-    <button class="btn small">3</button><span class="muted">…</span><button class="btn small">42</button>
-    <button class="btn small">Sau →</button>
-    <span class="small muted" style="margin-left:12px">Hiển thị 20 từ/trang · tổng 842 từ N2</span>
-  </div>
+  <div class="infinite-sentinel" data-kind="vocab" style="text-align:center;padding:26px 0 8px"><span class="small muted" id="vocab-load-status">Cuộn xuống để tải thêm · đã hiện <strong id="vocab-shown">5</strong> / 842 từ N2</span></div>
 </section>
 
 <!-- ===== Danh sách ngữ pháp đầy đủ ===== -->
@@ -1986,12 +1981,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
       <p class="ink2 small" style="margin-top:7px;line-height:1.9"><span class="word-link jp">〜わけだ</span> · <span class="word-link jp">〜はずだ</span> · <span class="word-link jp">〜に違いない</span></p>
       <button class="btn small coral" style="margin-top:12px" onclick="go('compare')">Học nhóm dễ nhầm</button></div>
   </div>
-  <div style="display:flex;gap:8px;align-items:center;justify-content:center;margin-top:22px;flex-wrap:wrap">
-    <button class="btn small">← Trước</button><button class="btn small coral">1</button><button class="btn small">2</button>
-    <button class="btn small">3</button><span class="muted">…</span><button class="btn small">18</button>
-    <button class="btn small">Sau →</button>
-    <span class="small muted" style="margin-left:12px">Hiển thị 20 mẫu/trang · tổng 340 mẫu N2</span>
-  </div>
+  <div class="infinite-sentinel" data-kind="grammar" style="text-align:center;padding:26px 0 8px"><span class="small muted" id="grammar-load-status">Cuộn xuống để tải thêm · đã hiện <strong id="grammar-shown">5</strong> / 340 mẫu N2</span></div>
 </section>
 
 <!-- ===== Danh sách kanji ===== -->
@@ -2005,7 +1995,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <span style="width:14px"></span>
     <button class="btn small sakura">Bộ 言</button><button class="btn small">Bộ 心</button><button class="btn small">Hay nhầm</button>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:15px">
+  <div id="kanji-grid" style="display:grid;grid-template-columns:repeat(6,1fr);gap:15px">
     <div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go('kanji')"><div class="jp" style="font-size:52px">議</div><p class="ink2 small">ギ · bàn bạc</p><span class="chip amber" style="margin-top:8px">đang ôn</span></div>
     <div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go('kanji')"><div class="jp" style="font-size:52px">認</div><p class="ink2 small">ニン · thừa nhận</p><span class="chip teal" style="margin-top:8px">đã vững</span></div>
     <div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go('kanji')"><div class="jp" style="font-size:52px">応</div><p class="ink2 small">オウ · ứng phó</p><span class="chip sky" style="margin-top:8px">chưa học</span></div>
@@ -2013,12 +2003,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go('kanji')"><div class="jp" style="font-size:52px">渉</div><p class="ink2 small">ショウ · giao thiệp</p><span class="chip coral" style="margin-top:8px">hay nhầm</span></div>
     <div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go('kanji')"><div class="jp" style="font-size:52px">請</div><p class="ink2 small">セイ · thỉnh cầu</p><span class="chip amber" style="margin-top:8px">đang ôn</span></div>
   </div>
-  <div style="display:flex;gap:8px;align-items:center;justify-content:center;margin-top:22px;flex-wrap:wrap">
-    <button class="btn small">← Trước</button><button class="btn small coral">1</button><button class="btn small">2</button>
-    <button class="btn small">3</button><span class="muted">…</span><button class="btn small">14</button>
-    <button class="btn small">Sau →</button>
-    <span class="small muted" style="margin-left:12px">30 chữ/trang · bộ 言 có 38 chữ ở N2</span>
-  </div>
+  <div class="infinite-sentinel" data-kind="kanji" style="text-align:center;padding:26px 0 8px"><span class="small muted" id="kanji-load-status">Cuộn xuống để tải thêm · đã hiện <strong id="kanji-shown">5</strong> / 415 chữ N2</span></div>
 </section>
 
 <!-- ===== Danh sách bài đọc ===== -->
@@ -2033,7 +2018,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <button class="btn small">問題9 · đoạn dài</button><button class="btn small">問題10 · so sánh</button>
     <button class="btn small">Đọc mở rộng</button>
   </div>
-  <div style="display:flex;flex-direction:column;gap:15px">
+  <div id="reading-rows" style="display:flex;flex-direction:column;gap:15px">
     <div class="card hover" style="display:flex;gap:19px;align-items:center;cursor:pointer" onclick="go('reading-annotated')">
       <span class="num" style="background:var(--teal-soft);color:#009183;width:52px;height:52px;font-size:18px">1</span>
       <div style="flex:1"><h3 style="font-size:20px">Bài 1 · 問題8 — Ý chính của đoạn văn</h3>
@@ -2059,12 +2044,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
       <span style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><span class="chip coral">N1</span><span class="chip teal">問題9</span><span class="chip grape">bẻ câu</span></span></div>
       <span class="chip sky">chưa học</span></div>
   </div>
-  <div style="display:flex;gap:8px;align-items:center;justify-content:center;margin-top:22px;flex-wrap:wrap">
-    <button class="btn small">← Trước</button><button class="btn small coral">1</button><button class="btn small">2</button>
-    <button class="btn small">3</button><span class="muted">…</span><button class="btn small">9</button>
-    <button class="btn small">Sau →</button>
-    <span class="small muted" style="margin-left:12px">10 bài/trang · 86 bài đọc N1</span>
-  </div>
+  <div class="infinite-sentinel" data-kind="reading" style="text-align:center;padding:26px 0 8px"><span class="small muted" id="reading-load-status">Cuộn xuống để tải thêm · đã hiện <strong id="reading-shown">5</strong> / 86 bài đọc N1</span></div>
 </section>
 
 <!-- ===== Đọc hiểu có chú thích + furigana ===== -->
@@ -2314,6 +2294,82 @@ function quickView(w,r,m,ex){
   document.getElementById('qv-mean').textContent=m;
   document.getElementById('qv-ex').textContent=ex;
 }
+
+/* Cuộn vô hạn: hiện một phần, cuộn tới cuối tự tải thêm */
+var INFINITE = {
+  vocab: {shown:5, total:842, batch:5, items:[
+    ['確認','かくにん','xác nhận','確認をお願いします','Công việc'],
+    ['検討','けんとう','cân nhắc, xem xét','検討中です','Công việc'],
+    ['共有','きょうゆう','chia sẻ','情報を共有する','Công việc'],
+    ['調整','ちょうせい','điều chỉnh, sắp xếp','日程を調整する','Lịch trình'],
+    ['報告','ほうこく','báo cáo','結果を報告する','朝会'],
+    ['連絡','れんらく','liên lạc','連絡を取り合う','Điện thoại'],
+    ['準備','じゅんび','chuẩn bị','準備しておく','Đời sống'],
+    ['説明','せつめい','giải thích','理由を説明する','Họp'],
+    ['提案','ていあん','đề xuất','新しい方法を提案する','Công việc'],
+    ['解決','かいけつ','giải quyết','問題を解決する','Công việc']]},
+  grammar: {shown:5, total:340, batch:5, items:[
+    ['〜に違いない','chắc chắn là, không thể khác','dễ nhầm はずだ'],
+    ['〜かもしれない','có lẽ, biết đâu','khả năng thấp'],
+    ['〜ておく','làm sẵn để chuẩn bị','みんな II · bài 29'],
+    ['〜てみる','thử làm xem sao','みんな II · bài 29'],
+    ['〜ようにする','cố gắng để, tập thói quen','mục tiêu'],
+    ['〜ことにする','quyết định làm','ý chí'],
+    ['〜たばかり','vừa mới làm xong','thời gian'],
+    ['〜うちに','trong lúc còn, tranh thủ','thời gian'],
+    ['〜かわりに','thay cho, đổi lại','đối lập'],
+    ['〜に対して','đối với, ngược lại với','văn viết']]},
+  kanji: {shown:6, total:415, batch:6, items:[
+    ['情','ジョウ · tình cảm'],['報','ホウ · thông báo'],['告','コク · báo cáo'],
+    ['連','レン · liên kết'],['絡','ラク · liên lạc'],['確','カク · chắc chắn'],
+    ['調','チョウ · điều chỉnh'],['整','セイ · sắp xếp'],['提','テイ · đưa ra'],
+    ['案','アン · phương án'],['解','カイ · giải quyết'],['決','ケツ · quyết định']]},
+  reading: {shown:4, total:86, batch:4, items:[
+    ['Bài 5 · 問題10 — Hai quan điểm về làm việc từ xa','So sánh hai đoạn, tìm điểm giống và khác','問題10'],
+    ['Bài 6 · 問題7 — Thư của người mẹ','Đọc hiểu ý ngầm trong thư tay','問題7'],
+    ['Bài 7 · 問題8 — Vì sao người trẻ ít đọc sách','Số liệu và kết luận của tác giả','問題8'],
+    ['Bài 8 · 問題9 — Lịch sử của cửa hàng tiện lợi','Đoạn dài, theo dõi mạch thời gian','問題9']]}
+};
+function infiniteRow(kind, it){
+  if(kind==='vocab') return '<div style="display:grid;grid-template-columns:1.5fr 1.6fr 1.3fr auto;gap:16px;align-items:center;padding:16px 0;border-top:2px solid var(--line)">'
+    +'<span class="jp" style="font-size:21px"><ruby>'+it[0]+'<rt>'+it[1]+'</rt></ruby></span>'
+    +'<span class="ink2">'+it[2]+'<br><span class="jp small">'+it[3]+'</span></span>'
+    +'<span style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip sky">N2</span><span class="chip teal">'+it[4]+'</span></span>'
+    +'<span style="display:flex;gap:7px"><button class="btn small" onclick="go(\'vocab\')">Giải thích</button><button class="btn small sky" onclick="go(\'lesson-vocab\')">Học</button><button class="btn small mark-btn" onclick="markBtn(this)">Đánh dấu</button></span></div>';
+  if(kind==='grammar') return '<div style="display:grid;grid-template-columns:1.4fr 1.7fr 1.3fr auto;gap:16px;align-items:center;padding:16px 0;border-top:2px solid var(--line)">'
+    +'<span class="jp" style="font-size:20px">'+it[0]+'</span><span class="ink2">'+it[1]+'</span>'
+    +'<span style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip coral">N2</span><span class="chip amber">'+it[2]+'</span></span>'
+    +'<span style="display:flex;gap:7px"><button class="btn small" onclick="go(\'grammar\')">Giải thích</button><button class="btn small" onclick="go(\'compare\')">So sánh</button><button class="btn small mark-btn" onclick="markBtn(this)">Đánh dấu</button></span></div>';
+  if(kind==='kanji') return '<div class="card hover" style="text-align:center;cursor:pointer;padding:20px 10px" onclick="go(\'kanji\')"><div class="jp" style="font-size:52px">'+it[0]+'</div><p class="ink2 small">'+it[1]+'</p><span class="chip sky" style="margin-top:8px">chưa học</span></div>';
+  return '<div class="card hover" style="display:flex;gap:19px;align-items:center;cursor:pointer" onclick="go(\'reading-annotated\')">'
+    +'<span class="num" style="background:var(--teal-soft);color:#009183;width:52px;height:52px;font-size:18px">•</span>'
+    +'<div style="flex:1"><h3 style="font-size:20px">'+it[0]+'</h3><p class="ink2 small" style="margin-top:5px">'+it[1]+'</p>'
+    +'<span style="display:flex;gap:6px;margin-top:10px"><span class="chip coral">N1</span><span class="chip teal">'+it[2]+'</span></span></div>'
+    +'<span class="chip sky">chưa học</span></div>';
+}
+function loadMore(kind){
+  var cfg=INFINITE[kind]; if(!cfg || cfg.loading || cfg.shown>=cfg.total) return;
+  cfg.loading=true;
+  var status=document.getElementById(kind+'-load-status');
+  if(status) status.innerHTML='Đang tải thêm…';
+  setTimeout(function(){
+    var box=document.getElementById(kind==='vocab'?'vocab-table':kind==='grammar'?'grammar-table':kind==='kanji'?'kanji-grid':'reading-rows');
+    for(var i=0;i<cfg.batch;i++){
+      var it=cfg.items[(cfg.shown+i)%cfg.items.length];
+      box.insertAdjacentHTML('beforeend', infiniteRow(kind,it));
+    }
+    cfg.shown+=cfg.batch; cfg.loading=false;
+    var shownEl=document.getElementById(kind+'-shown');
+    if(status) status.innerHTML = cfg.shown>=cfg.total ? 'Đã hiện tất cả' : 'Cuộn xuống để tải thêm · đã hiện <strong>'+cfg.shown+'</strong> / '+cfg.total;
+    var s=document.querySelector('.infinite-sentinel[data-kind="'+kind+'"]');
+    if(s && s.getBoundingClientRect().top < window.innerHeight+320) loadMore(kind);
+  }, 550);
+}
+var infiniteObserver=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting) loadMore(e.target.dataset.kind); });
+},{rootMargin:'320px'});
+document.querySelectorAll('.infinite-sentinel').forEach(function(s){ infiniteObserver.observe(s); });
+
 function toggleSidebar(){ document.getElementById('app').classList.toggle('collapsed'); }
 function openDrawer(){
   document.getElementById('drawer-overlay').style.display='block';
