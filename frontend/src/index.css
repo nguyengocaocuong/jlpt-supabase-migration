@@ -772,3 +772,51 @@ input { border: 2px solid var(--line); border-radius: 12px; background: var(--su
   .topbar-chip.countdown { display: none; }
   .dash { padding: 20px 16px 40px; }
 }
+
+/* ===== Auth mockup + sửa tràn topbar ===== */
+.shell-main { overflow-x: hidden; }
+.topbar-search { min-width: 0; }
+.topbar-search input { min-width: 0; }
+.auth-page {
+  min-height: 100vh; padding: 34px 48px;
+  background-color: #fff6ea;
+  background-image: radial-gradient(#f3ddba 2px, transparent 2px);
+  background-size: 26px 26px;
+}
+.auth-logo { display: flex; align-items: center; gap: 12px; background: none; border: none; font-size: 26px; color: var(--ink); }
+.auth-logo img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+.auth-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  max-width: 1180px; margin: 40px auto 0;
+}
+.auth-hero { text-align: center; }
+.auth-hero img {
+  width: 340px; height: 340px; max-width: 80vw; border-radius: 50%;
+  object-fit: cover; background: #fdeed3; border: 8px solid #fff;
+  box-shadow: 0 18px 44px rgba(38,34,74,.12);
+}
+.auth-hero h1 { font-size: 40px; margin: 30px 0 8px; }
+.auth-hero p { color: var(--ink-2); font-size: 17px; }
+.auth-card {
+  background: var(--surface); border-radius: 26px; padding: 34px;
+  box-shadow: 0 22px 54px rgba(38,34,74,.14); border: 2px solid var(--line);
+}
+.auth-tabs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+  background: var(--surface-2); border: 2px solid var(--line);
+  border-radius: 16px; padding: 6px; margin-bottom: 26px;
+}
+.auth-tabs button { border: none; background: none; font-weight: 800; font-size: 16px; padding: 12px; border-radius: 12px; color: var(--ink); }
+.auth-tabs button.active { background: var(--accent); color: #fff; box-shadow: 0 3px 0 #c93a30; }
+.auth-card label { display: block; font-weight: 700; margin-bottom: 18px; }
+.auth-card input {
+  display: block; width: 100%; margin-top: 8px; padding: 15px 16px;
+  font-size: 16px; border-radius: 14px;
+}
+.auth-submit { width: 100%; font-size: 17px; padding: 16px; border-radius: 16px; margin-top: 6px; }
+.auth-submit:disabled { opacity: .55; }
+.auth-foot { text-align: center; color: var(--muted); margin: 20px 0 0; }
+@media (max-width: 900px) {
+  .auth-grid { grid-template-columns: 1fr; gap: 30px; }
+  .auth-page { padding: 24px 18px; }
+}

@@ -626,7 +626,7 @@ export default function App() {
 
   // ---------- TÀI KHOẢN / SRS ----------
   if (screen === 'auth') {
-    return <Shell {...shellProps}><Auth onBack={() => setScreen('home')} onDone={() => setScreen('home')} /></Shell>;
+    return <Auth onBack={() => setScreen('home')} onDone={() => setScreen('home')} />;
   }
   if (screen === 'srs') {
     return <Shell {...shellProps}><Srs user={user} onBack={() => setScreen('home')} onLogin={() => setScreen('auth')} /></Shell>;
