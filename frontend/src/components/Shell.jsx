@@ -14,15 +14,15 @@ const NAV = [
 ];
 
 const PROGRAM_PILLS = [
-  { label: 'JLPT', sub: 'N5–N1', color: '#ff5347', soft: '#ffe9e6' },
-  { label: 'BJT', sub: 'J5–J1+', color: '#7c5cff', soft: '#efe9ff' },
-  { label: 'Tôn kính ngữ', sub: '', color: '#b97d00', soft: '#fff3d6' },
-  { label: 'Kaiwa', sub: '', color: '#00897b', soft: '#e0f7f4' },
+  { key: 'jlpt', label: 'JLPT', sub: 'N5–N1', color: '#ff5347', soft: '#ffe9e6' },
+  { key: 'bjt', label: 'BJT', sub: 'J5–J1+', color: '#7c5cff', soft: '#efe9ff' },
+  { key: 'keigo', label: 'Tôn kính ngữ', sub: '', color: '#b97d00', soft: '#fff3d6' },
+  { key: 'kaiwa', label: 'Kaiwa', sub: '', color: '#00897b', soft: '#e0f7f4' },
 ];
 
 const ACCENTS = ['#ff5347', '#ffb020', '#00b8a9', '#7c5cff', '#3e9bff'];
 
-export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOpen, children }) {
+export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOpen, onProgram, children }) {
   const [query, setQuery] = useState('');
   const results = query.trim() ? Object.entries(SEED_LISTS)
     .flatMap(([tab, rows]) => rows.map((r) => ({ ...r, tab })))
@@ -63,7 +63,7 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOp
             <div className="side-section">CHƯƠNG TRÌNH</div>
             <div className="side-programs">
               {PROGRAM_PILLS.map((p) => (
-                <button key={p.label} className="side-program" onClick={() => setScreen('learn')}>
+                <button key={p.label} className="side-program" onClick={() => (onProgram ? onProgram(p.key) : setScreen('learn'))}>
                   <span className="program-pill" style={{ background: p.soft, color: p.color }}>{p.label}</span>
                   <span className="program-sub">{p.sub}</span>
                 </button>

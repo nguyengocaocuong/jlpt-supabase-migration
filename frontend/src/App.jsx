@@ -95,6 +95,12 @@ export default function App() {
   const [screen, setScreen] = useState(
     () => (localStorage.getItem('mochi-onboarded') ? 'home' : 'landing'),
   );
+  const [catalogTab, setCatalogTab] = useState('vocabulary');
+  const openProgram = (program) => {
+    if (program === 'jlpt') { setScreen('learn'); return; }
+    setCatalogTab(program);
+    setScreen('catalog');
+  };
   const [detail, setDetail] = useState(null);
   const openDetail = (item, tab) => { setDetail({ item, tab }); setScreen('detail'); }; // home | quiz | result | book | learn | catalog | auth | srs
   const [user, setUser] = useState(null);
@@ -435,6 +441,7 @@ export default function App() {
   const answeredCount = currentQuestions.filter((qq) => answers[qq.id] !== undefined).length;
 
   const shellProps = {
+    onProgram: openProgram,
     screen, setScreen, user, onOpen: openDetail,
     onLogin: () => setScreen('auth'),
     onLogout: () => signOut(),
@@ -610,7 +617,7 @@ export default function App() {
 
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
-    return <Shell {...shellProps}><Catalog user={user} onBack={() => setScreen('home')} /></Shell>;
+    return <Shell {...shellProps}><Catalog user={user} initialTab={catalogTab} onBack={() => setScreen('home')} /></Shell>;
   }
 
   if (screen === 'progress') {

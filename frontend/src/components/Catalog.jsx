@@ -38,8 +38,9 @@ function loadMarks() {
   try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
 }
 
-export default function Catalog({ user, onOpen }) {
-  const [tab, setTab] = useState('vocabulary');
+export default function Catalog({ user, onOpen, initialTab = 'vocabulary' }) {
+  const [tab, setTab] = useState(initialTab);
+  useEffect(() => { setTab(initialTab); }, [initialTab]);
   const [levelId, setLevelId] = useState(null);
   const [rows, setRows] = useState([]);
   const [shown, setShown] = useState(PAGE);

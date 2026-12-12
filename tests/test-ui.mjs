@@ -91,6 +91,14 @@ await page.click('.list-pill:text-is("Kính ngữ")');
 await page.waitForTimeout(600);
 t = await text();
 check('danh mục: tab kính ngữ chuyển đổi', t.includes('いらっしゃる') && t.includes('参る'));
+await page.click('.side-program:has-text("Kaiwa")');
+await page.waitForTimeout(800);
+t = await text();
+check('sidebar Kaiwa: mở danh mục kaiwa', t.includes('Danh sách kaiwa') && t.includes('14 mục'));
+await page.click('.side-program:has-text("BJT")');
+await page.waitForTimeout(800);
+t = await text();
+check('sidebar BJT: mở danh mục BJT', t.includes('Danh sách bjt') && t.includes('160 mục'));
 
 // --- Ôn tập SRS ---
 await page.click('.side-nav .side-item:nth-child(3)');
