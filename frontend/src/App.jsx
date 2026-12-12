@@ -16,6 +16,7 @@ import Learn from './components/Learn.jsx';
 import Catalog from './components/Catalog.jsx';
 import Auth from './components/Auth.jsx';
 import Srs from './components/Srs.jsx';
+import Shell from './components/Shell.jsx';
 import { getSessionUser, onAuthChange, signOut } from './lib/learning.js';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
@@ -422,26 +423,24 @@ export default function App() {
   const q = currentQuestions[currentQ];
   const answeredCount = currentQuestions.filter((qq) => answers[qq.id] !== undefined).length;
 
+  const shellProps = {
+    screen, setScreen, user,
+    onLogin: () => setScreen('auth'),
+    onLogout: () => signOut(),
+  };
+
   // ---------- HOME ----------
   if (screen === 'home') {
     return (
+      <Shell {...shellProps}>
       <div className="app">
         <header className="header">
-          <h1>Luyện thi JLPT N1/N2</h1>
-          <p className="subtitle">Đề thi thật — làm bài, bấm giờ như thi thật, chấm điểm và xem lại từng câu.</p>
+          <h1>Chào bạn, học tiếp thôi!</h1>
+          <p className="subtitle">Học để hiểu, sai đâu sửa đó: làm đề, xem giải thích tiếng Việt, ôn đúng điểm yếu.</p>
           <div className="header-row">
             <span className="mode-badge">
               Nguồn dữ liệu: {DATA_MODE === 'supabase' ? 'Supabase API' : 'JSON tĩnh (fallback)'}
             </span>
-            <button className="btn" onClick={() => setScreen('learn')}>
-              📚 Học (từ vựng · ngữ pháp · 読解)
-            </button>
-            <button className="btn" onClick={() => setScreen('catalog')}>
-              🗂️ Danh mục học (DB)
-            </button>
-            <button className="btn" onClick={() => setScreen('srs')}>
-              🔁 Ôn SRS
-            </button>
             {user ? (
               <button className="btn" onClick={() => signOut()}>
                 {user.email} · Đăng xuất
@@ -451,12 +450,29 @@ export default function App() {
                 Đăng nhập
               </button>
             )}
-            <button className="btn" onClick={() => setScreen('book')}>
-              📒 Sổ ôn tập ({book.length} câu)
-            </button>
           </div>
         </header>
         <main className="home">
+          <div className="stat-row">
+            <div className="stat-chip"><span>{examList.length || 60}</span> kỳ đề</div>
+            <div className="stat-chip"><span>3.649</span> câu hỏi</div>
+            <div className="stat-chip"><span>{book.length}</span> câu trong sổ ôn</div>
+          </div>
+          <div className="program-grid">
+            {[
+              { icon: '🎌', bg: '#ffe9e6', title: 'JLPT N5–N1', desc: 'Học theo cấp độ, chủ đề, giáo trình hoặc lẫn lộn', go: 'catalog' },
+              { icon: '💼', bg: '#efe9ff', title: 'BJT công sở', desc: 'Tiếng Nhật đi làm, thang J5 đến J1+', go: 'catalog' },
+              { icon: '🙇', bg: '#fff3d6', title: 'Tôn kính ngữ', desc: '尊敬語 · 謙譲語 · 丁寧語 theo tình huống', go: 'learn' },
+              { icon: '💬', bg: '#e0f7f4', title: 'Kaiwa', desc: 'Hội thoại đóng vai theo tình huống thật', go: 'learn' },
+            ].map((c) => (
+              <button key={c.title} className="program-card" onClick={() => setScreen(c.go)}>
+                <div className="p-icon" style={{ background: c.bg }}>{c.icon}</div>
+                <h3>{c.title}</h3>
+                <p>{c.desc}</p>
+              </button>
+            ))}
+          </div>
+          <h2>Luyện đề JLPT</h2>
           <div className="level-tabs">
             {['N1', 'N2'].map((lv) => (
               <button
@@ -570,29 +586,32 @@ export default function App() {
           </div>
         </main>
       </div>
+      </Shell>
     );
   }
 
   // ---------- HỌC ----------
   if (screen === 'learn') {
     return (
-      <div className="app">
-        <Learn onBack={() => setScreen('home')} />
-      </div>
+      <Shell {...shellProps}>
+        <div className="app">
+          <Learn onBack={() => setScreen('home')} />
+        </div>
+      </Shell>
     );
   }
 
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
-    return <Catalog user={user} onBack={() => setScreen('home')} />;
+    return <Shell {...shellProps}><Catalog user={user} onBack={() => setScreen('home')} /></Shell>;
   }
 
   // ---------- TÀI KHOẢN / SRS ----------
   if (screen === 'auth') {
-    return <Auth onBack={() => setScreen('home')} onDone={() => setScreen('home')} />;
+    return <Shell {...shellProps}><Auth onBack={() => setScreen('home')} onDone={() => setScreen('home')} /></Shell>;
   }
   if (screen === 'srs') {
-    return <Srs user={user} onBack={() => setScreen('home')} onLogin={() => setScreen('auth')} />;
+    return <Shell {...shellProps}><Srs user={user} onBack={() => setScreen('home')} onLogin={() => setScreen('auth')} /></Shell>;
   }
 
   // ---------- SỔ ÔN TẬP ----------
