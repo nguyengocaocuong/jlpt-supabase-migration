@@ -20,7 +20,7 @@ import Shell from './components/Shell.jsx';
 import Dashboard from './components/Dashboard.jsx';
 import LearnHome from './components/LearnHome.jsx';
 import { BjtHome, KeigoHome, KaiwaHome } from './components/ProgramScreens.jsx';
-import { VocabStudy, GrammarStudy, KanjiStudy } from './components/StudyScreens.jsx';
+import { VocabStudy, GrammarStudy, KanjiStudy, KanjiGrid } from './components/StudyScreens.jsx';
 import Progress from './components/Progress.jsx';
 import Settings from './components/Settings.jsx';
 import { ItemDetail, ReadingAnnotated } from './components/Detail.jsx';
@@ -615,6 +615,9 @@ export default function App() {
           openExams={(lv) => { if (lv === 'N1' || lv === 'N2') setLevel(lv); setScreen('exams'); }} />
       </Shell>
     );
+  }
+  if (screen === 'kanji-grid') {
+    return <Shell {...shellProps}><KanjiGrid onBack={() => setScreen('learn')} setScreen={setScreen} /></Shell>;
   }
   if (screen === 'study-vocabulary') {
     return <Shell {...shellProps}><VocabStudy level={studyLevel} onBack={() => setScreen('learn')} setScreen={setScreen} /></Shell>;

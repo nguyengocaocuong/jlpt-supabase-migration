@@ -83,7 +83,7 @@ await page.click('text=Từ vựng N1');
 await page.waitForTimeout(1200);
 t = await text();
 check('học từ vựng: thẻ lật cụm 10 từ', t.includes('cụm 10 từ') && t.includes('Bấm để xem nghĩa'));
-await page.click('.dash-card.continue');
+await page.click('.flash-card');
 await page.waitForTimeout(400);
 t = await text();
 check('học từ vựng: lật thẻ thấy nghĩa + ví dụ', t.includes('Chưa biết · vào SRS'));

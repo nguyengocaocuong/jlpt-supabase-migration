@@ -126,6 +126,20 @@ export default function LearnHome({ setScreen, openLessons, openCatalog, openExa
           </div>
 
           {path === 'kynang' && (
+            <>
+            <div className="path-wrap">
+              {SKILLS.map((sk, i) => (
+                <button key={sk.key} className={`path-node ${i % 2 ? 'offset-r' : 'offset-l'}`}
+                  onClick={() => (sk.key === 'lessons' ? openLessons() : sk.key === 'reading' ? openCatalog('reading', level) : openStudy(sk.key, level))}>
+                  <span className="node-dot" style={{ background: sk.color }}>{i + 1}</span>
+                  <span className="node-card">
+                    <h3>{sk.name} {level} · {counts[sk.key] ?? '…'} mục</h3>
+                    <p>{sk.desc}</p>
+                  </span>
+                  {i === 0 && <img className="node-mascot" src="/assets/mascot-main.webp" alt="" />}
+                </button>
+              ))}
+            </div>
             <div className="track-grid five">
               {SKILLS.map((sk) => (
                 <button key={sk.key} className="track-card"
@@ -136,6 +150,13 @@ export default function LearnHome({ setScreen, openLessons, openCatalog, openExa
                 </button>
               ))}
             </div>
+            </>
+          )}
+
+          {path === 'kynang' && (
+            <button className="btn" style={{ marginTop: 6 }} onClick={() => setScreen('kanji-grid')}>
+              Xem bản đồ 2.136 kanji tô màu theo thành thạo
+            </button>
           )}
 
           {path === 'giaotrinh' && (

@@ -18,7 +18,7 @@ export default function Dashboard({ setScreen }) {
   const fresh = r.due === 0;
   return (
     <main className="dash">
-      <div className="dash-hero">
+      <div className="dash-hero" style={{ background: 'linear-gradient(135deg, #fff3d6, #ffe9e6)', borderRadius: 24, padding: 22, border: '2px solid rgba(38,34,74,.06)' }}>
         <img className="dash-mascot" src="/assets/mascot-main.webp" alt="Mochi" />
         <div>
           <h1>{fresh ? `Chào bạn! Bắt đầu ${r.level} từ bài đầu tiên nhé` : 'Chào bạn! Hôm nay mình học tiếp nhé'}</h1>
@@ -31,6 +31,12 @@ export default function Dashboard({ setScreen }) {
         </div>
       </div>
 
+      <div className="stat-strip">
+        <div className="stat-chip" style={{ background: '#fff3d6' }}><div className="num">🔥 12</div><div>Ngày liên tục</div></div>
+        <div className="stat-chip" style={{ background: '#e0f7f4' }}><div className="num">{r.due}</div><div>Mục chờ ôn</div></div>
+        <div className="stat-chip" style={{ background: '#e3f0ff' }}><div className="num">{r.level}</div><div>Cấp đang học</div></div>
+        <div className="stat-chip" style={{ background: '#efe9ff' }}><div className="num">142</div><div>Ngày tới kỳ thi</div></div>
+      </div>
       <div className="dash-grid">
         <section className="dash-card continue">
           <span className="tag teal">{fresh ? 'Bài đầu tiên' : 'Tiếp tục học'}</span>
@@ -61,6 +67,13 @@ export default function Dashboard({ setScreen }) {
           </button>
         </section>
       </div>
+
+      <h2 className="dash-section">Nhiệm vụ hôm nay</h2>
+      <section className="mission-card" style={{ background: '#fff' }}>
+        <div className="mission-row"><span>Học 1 cụm từ vựng {r.level} (10 từ)</span><button className="btn primary teal" onClick={() => setScreen('learn')}>Học ngay</button></div>
+        <div className="mission-row"><span>Ôn {r.due} mục đến hạn SRS</span><button className="btn" onClick={() => setScreen('srs')}>Ôn tập</button></div>
+        <div className="mission-row"><span>Làm 1 phần luyện đề bấm giờ</span><button className="btn" onClick={() => setScreen('exams')}>Luyện đề</button></div>
+      </section>
 
       <h2 className="dash-section">Track của bạn</h2>
       <div className="track-grid">

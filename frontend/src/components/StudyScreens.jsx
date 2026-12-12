@@ -17,12 +17,15 @@ function SessionShell({ title, sub, color, step, total, children, onBack }) {
   return (
     <main className="dash">
       <button className="btn" onClick={onBack}>← Quay lại</button>
-      <h1 style={{ marginTop: 14 }}>{title}</h1>
-      <p className="subtitle">{sub}</p>
-      <div className="progress" style={{ margin: '14px 0 20px' }}>
-        <span style={{ width: `${total ? (step / total) * 100 : 0}%`, background: color }} />
+      <div className="study-hero" style={{ background: `linear-gradient(135deg, ${color}, ${color}cc)`, marginTop: 14 }}>
+        <h1 style={{ margin: 0 }}>{title}</h1>
+        <p className="subtitle">{sub}</p>
+        <div className="xp-bar" style={{ background: 'rgba(255,255,255,.35)', marginTop: 12, maxWidth: 420 }}>
+          <span style={{ width: `${total ? (step / total) * 100 : 0}%`, background: '#fff' }} />
+        </div>
+        <img className="hero-mascot" src="/assets/mascot-main.webp" alt="" />
       </div>
-      {children}
+      <div style={{ marginTop: 20 }}>{children}</div>
     </main>
   );
 }
@@ -37,8 +40,15 @@ function Quiz({ items, makeQuestion, color, onDone, onBack, title }) {
   if (idx >= items.length) {
     return (
       <SessionShell title={`${title} — Tổng kết`} sub={`Đúng ${score}/${items.length} câu`} color={color} step={items.length} total={items.length} onBack={onBack}>
-        <section className="dash-card continue">
+        <section className="dash-card continue celebrate">
+          <img src="/assets/mascot-celebrate.webp" alt="" />
+          <div>{['#ff5347', '#ffb020', '#00b8a9', '#7c5cff', '#3e9bff'].map((c) => <span key={c} className="confetti-dot" style={{ background: c }} />)}</div>
           <h2>{score === items.length ? 'Hoàn hảo, nhớ hết rồi!' : 'Đã xong phiên học'}</h2>
+          <div className="stat-strip">
+            <div className="stat-chip" style={{ background: '#e0f7f4' }}><div className="num">{score}/{items.length}</div><div>Đúng</div></div>
+            <div className="stat-chip" style={{ background: '#fff3d6' }}><div className="num">{wrong.length}</div><div>Vào SRS ôn lại</div></div>
+            <div className="stat-chip" style={{ background: '#e3f0ff' }}><div className="num">+{score * 10}</div><div>Điểm học</div></div>
+          </div>
           <p className="subtitle">
             {wrong.length
               ? `${wrong.length} mục chưa chắc đã được đánh dấu vào lịch ôn SRS, Mochi sẽ nhắc lại đúng lúc sắp quên.`
@@ -73,7 +83,7 @@ function Quiz({ items, makeQuestion, color, onDone, onBack, title }) {
         </div>
         {picked != null && (
           <>
-            <p className="subtitle" style={{ marginTop: 12 }}>
+            <p className="subtitle feedback-pop" style={{ marginTop: 12, fontSize: 16 }}>
               {picked === q.answer ? 'Đúng rồi! ' : `Chưa đúng. Đáp án: ${q.answer}. `}{q.explain}
             </p>
             <button className="btn primary teal" onClick={() => { setPicked(null); setIdx((i) => i + 1); }}>Câu tiếp theo</button>
@@ -118,7 +128,7 @@ export function VocabStudy({ level = 'N3', onBack, setScreen }) {
   if (!word) return <SessionShell title={`Từ vựng ${level}`} sub="Đang tải…" color="#3e9bff" step={0} total={1} onBack={onBack}><p className="subtitle">Đang tải thẻ học…</p></SessionShell>;
   return (
     <SessionShell title={`Từ vựng ${level} — cụm 10 từ`} sub={`Thẻ ${idx + 1}/${deck.length} · bấm vào thẻ để lật xem nghĩa`} color="#3e9bff" step={idx} total={deck.length} onBack={onBack}>
-      <button className="dash-card continue" style={{ width: '100%', textAlign: 'center', cursor: 'pointer' }}
+      <button className="flash-card" style={{ background: flipped ? '#e3f0ff' : '#fff' }}
         onClick={() => setFlipped((f) => !f)}>
         <div style={{ fontSize: 44, fontWeight: 800 }}>{word.word}</div>
         <div className="subtitle" style={{ fontSize: 18 }}>{word.reading} · {level}</div>
@@ -130,7 +140,7 @@ export function VocabStudy({ level = 'N3', onBack, setScreen }) {
           </>
         ) : <p className="subtitle" style={{ marginTop: 14 }}>Bấm để xem nghĩa và ví dụ</p>}
       </button>
-      <div className="dash-actions" style={{ marginTop: 16 }}>
+      <div className="sticky-actions">
         <button className="btn" onClick={() => { markUnknown(word.id); setFlipped(false); setIdx((i) => Math.min(i + 1, deck.length - 1)); }}>Chưa biết · vào SRS</button>
         <button className="btn primary" onClick={() => { setFlipped(false); if (idx + 1 >= deck.length) setPhase('quiz'); else setIdx(idx + 1); }}>
           {idx + 1 >= deck.length ? 'Luyện tập ngay' : 'Đã nhớ · thẻ tiếp'}
@@ -174,13 +184,51 @@ export function GrammarStudy({ level = 'N3', onBack, setScreen }) {
           </div>
         )}
       </section>
-      <div className="dash-actions" style={{ marginTop: 16 }}>
+      <div className="sticky-actions">
         <button className="btn" onClick={() => { markUnknown(g.id); setIdx((i) => Math.min(i + 1, deck.length - 1)); }}>Chưa chắc · vào SRS</button>
         <button className="btn primary" onClick={() => { if (idx + 1 >= deck.length) setPhase('quiz'); else setIdx(idx + 1); }}>
           {idx + 1 >= deck.length ? 'Luyện tập ngay' : 'Mẫu tiếp theo'}
         </button>
       </div>
     </SessionShell>
+  );
+}
+
+export function KanjiGrid({ onBack, setScreen }) {
+  const [all, setAll] = useState([]);
+  const [level, setLevel] = useState('N3');
+  const [marks] = useState(() => {
+    try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
+  });
+  useEffect(() => { loadKanji().then(setAll).catch(() => {}); }, []);
+  const rows = all.filter((k) => k.level === level);
+  const stage = (k) => (marks[k.id] ? ['Đang học', 'mastery-learning'] : ['Mới', 'mastery-new']);
+  return (
+    <main className="dash">
+      <button className="btn" onClick={onBack}>← Quay lại</button>
+      <div className="study-hero" style={{ background: 'linear-gradient(135deg, #ff8fb1, #ff8fb1cc)', marginTop: 14 }}>
+        <h1 style={{ margin: 0 }}>Bản đồ kanji</h1>
+        <p className="subtitle">2.136 chữ 常用漢字 tô màu theo giai đoạn thành thạo: Mới → Đang học → Quen → Thuộc. Bấm một chữ để học ngay.</p>
+        <img className="hero-mascot" src="/assets/mascot-main.webp" alt="" />
+      </div>
+      <div className="list-row" style={{ marginTop: 16 }}>
+        {['N5', 'N4', 'N3', 'N2', 'N1'].map((lv) => (
+          <button key={lv} className={`level-chip ${level === lv ? 'current' : ''}`} onClick={() => setLevel(lv)}>{lv}</button>
+        ))}
+        <span className="subtitle">{rows.length} chữ {level}</span>
+      </div>
+      <div className="kanji-grid">
+        {rows.map((k) => {
+          const [label, cls] = stage(k);
+          return (
+            <button key={k.id} className="kanji-cell" title={`${k.meaning_vi} · ${label}`}
+              onClick={() => setScreen('study-kanji')}>
+              {k.kanji}<small className={cls} style={{ borderRadius: 99 }}>{label}</small>
+            </button>
+          );
+        })}
+      </div>
+    </main>
   );
 }
 
@@ -221,7 +269,7 @@ export function KanjiStudy({ level = 'N3', onBack, setScreen }) {
           </div>
         )}
       </section>
-      <div className="dash-actions" style={{ marginTop: 16 }}>
+      <div className="sticky-actions">
         <button className="btn" onClick={() => { markUnknown(k.id); setIdx((i) => Math.min(i + 1, deck.length - 1)); }}>Chưa biết · vào SRS</button>
         <button className="btn primary" onClick={() => { if (idx + 1 >= deck.length) setPhase('quiz'); else setIdx(idx + 1); }}>
           {idx + 1 >= deck.length ? 'Luyện tập ngay' : 'Chữ tiếp theo'}

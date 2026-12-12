@@ -997,3 +997,76 @@ input { border: 2px solid var(--line); border-radius: 12px; background: var(--su
   .plan-grid, .compare-grid, .landing-hero { grid-template-columns: 1fr; }
   .landing-hero h1 { font-size: 36px; }
 }
+
+/* ===== Nâng cấp thị giác: đường học, thẻ học giàu hình, ăn mừng ===== */
+.path-wrap { position: relative; margin: 10px auto 6px; max-width: 560px; }
+.path-node {
+  display: flex; align-items: center; gap: 14px; margin: 0 auto 18px; width: 100%;
+  background: none; border: 0; cursor: pointer; text-align: left; padding: 0;
+}
+.path-node .node-dot {
+  flex: 0 0 auto; width: 64px; height: 64px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 20px;
+  border: 3px solid rgba(0,0,0,.08); box-shadow: 0 5px 0 rgba(0,0,0,.18);
+  transition: transform .12s ease;
+}
+.path-node:hover .node-dot { transform: translateY(-2px) scale(1.04); }
+.path-node .node-card {
+  flex: 1; border: 2px solid var(--border, #f0e4d8); border-radius: 18px; padding: 12px 16px;
+  background: var(--surface, #fff); box-shadow: 0 3px 0 rgba(38,34,74,.06);
+}
+.path-node .node-card h3 { margin: 0 0 2px; font-size: 17px; }
+.path-node .node-card p { margin: 0; opacity: .75; font-size: 14px; }
+.path-node.offset-l { transform: translateX(-38px); }
+.path-node.offset-r { transform: translateX(38px); }
+.path-node .node-mascot { width: 58px; height: 58px; object-fit: contain; flex: 0 0 auto; }
+.study-hero {
+  border-radius: 24px; padding: 26px; color: #fff; position: relative; overflow: hidden;
+  box-shadow: 0 6px 0 rgba(38,34,74,.15);
+}
+.study-hero h1, .study-hero h2 { color: #fff; }
+.study-hero .subtitle { color: rgba(255,255,255,.9); }
+.study-hero img.hero-mascot { position: absolute; right: 14px; bottom: 0; height: 120px; object-fit: contain; }
+.flash-card {
+  border-radius: 24px; padding: 34px 26px; text-align: center; width: 100%; cursor: pointer;
+  border: 2px solid rgba(38,34,74,.08); box-shadow: 0 6px 0 rgba(38,34,74,.12);
+  transition: transform .15s ease;
+}
+.flash-card:hover { transform: translateY(-2px); }
+.ring-wrap { display: inline-grid; place-items: center; }
+.feedback-pop { animation: pop .25s ease; }
+@keyframes pop { 0% { transform: scale(.96); } 60% { transform: scale(1.02); } 100% { transform: scale(1); } }
+.celebrate { text-align: center; padding: 30px 20px; }
+.celebrate img { height: 150px; object-fit: contain; }
+.confetti-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 3px; }
+.stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 16px 0; }
+.stat-chip { border-radius: 18px; padding: 14px; text-align: center; border: 2px solid rgba(38,34,74,.07); }
+.stat-chip .num { font-size: 26px; font-weight: 800; }
+.quiz-option { width: 100%; text-align: left; padding: 14px 16px; font-size: 16px; }
+.xp-bar { height: 12px; border-radius: 99px; background: rgba(38,34,74,.08); overflow: hidden; }
+.xp-bar > span { display: block; height: 100%; border-radius: 99px; transition: width .4s ease; }
+@media (max-width: 640px) {
+  .path-node.offset-l, .path-node.offset-r { transform: none; }
+  .study-hero img.hero-mascot { height: 84px; opacity: .85; }
+}
+
+/* ===== Đợt 2 theo nghiên cứu Duolingo/Bunpro/WaniKani ===== */
+.sticky-actions {
+  position: sticky; bottom: 0; display: flex; gap: 10px; padding: 14px 0 10px;
+  background: linear-gradient(transparent, var(--bg, #fff9f2) 30%);
+}
+.mastery-chip { border-radius: 99px; padding: 3px 10px; font-size: 12px; font-weight: 700; }
+.mastery-new { background: #f0e4d8; color: #8a7a63; }
+.mastery-learning { background: #ffe9e6; color: #ff5347; }
+.mastery-familiar { background: #fff3d6; color: #b97d00; }
+.mastery-mastered { background: #e0f7f4; color: #00897b; }
+.kanji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px; }
+.kanji-cell {
+  border-radius: 14px; padding: 10px 4px; text-align: center; cursor: pointer;
+  border: 2px solid rgba(38,34,74,.07); font-size: 24px; font-weight: 700; background: #fff;
+}
+.kanji-cell small { display: block; font-size: 10px; font-weight: 600; opacity: .65; }
+.kanji-cell:hover { transform: translateY(-2px); }
+.mission-card { border-radius: 22px; padding: 20px; border: 2px solid rgba(38,34,74,.07); }
+.mission-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px dashed rgba(38,34,74,.1); }
+.mission-row:last-child { border-bottom: 0; }
