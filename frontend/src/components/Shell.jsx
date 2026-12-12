@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { SEED } from '../lib/seed.js';
+import { SEED, SEED_LISTS } from '../lib/seed.js';
 import Icon from './Icon.jsx';
 
 // Khung giao diện Mochi đúng mockup: sidebar phân mục + thanh trên
@@ -22,7 +22,13 @@ const PROGRAM_PILLS = [
 
 const ACCENTS = ['#ff5347', '#ffb020', '#00b8a9', '#7c5cff', '#3e9bff'];
 
-export default function Shell({ screen, setScreen, user, onLogin, onLogout, children }) {
+export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOpen, children }) {
+  const [query, setQuery] = useState('');
+  const results = query.trim() ? Object.entries(SEED_LISTS)
+    .flatMap(([tab, rows]) => rows.map((r) => ({ ...r, tab })))
+    .filter((r) => `${r.word || r.pattern} ${r.reading || ''} ${r.meaning_vi}`
+      .toLowerCase().includes(query.trim().toLowerCase()))
+    .slice(0, 8) : [];
   const [collapsed, setCollapsed] = useState(false);
   const [drawer, setDrawer] = useState(false);
   const [dark, setDark] = useState(false);
@@ -65,7 +71,7 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
             </div>
             <div className="side-section">CÁ NHÂN</div>
             <nav className="side-nav">
-              <button className="side-item" onClick={() => setScreen('catalog')}>
+              <button className={`side-item ${screen === 'pricing' ? 'active' : ''}`} onClick={() => setScreen('pricing')}>
                 <span className="side-icon"><Icon name="star" /></span><span>Gói Pro</span>
               </button>
               <button className={`side-item ${screen === 'settings' ? 'active' : ''}`} onClick={() => setScreen('settings')}>
@@ -80,11 +86,22 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
         <div className="topbar">
           <button className="topbar-toggle" onClick={() => setCollapsed((v) => !v)}
             aria-label="Thu gọn menu"><Icon name="panel" /></button>
-          <label className="topbar-search">
+          <div className="topbar-search">
             <Icon name="search" size={19} />
-            <input placeholder="Tìm từ vựng, ngữ pháp, bài học…" />
+            <input placeholder="Tìm từ vựng, ngữ pháp, bài học…" value={query}
+              onChange={(e) => setQuery(e.target.value)} />
             <kbd>Ctrl K</kbd>
-          </label>
+            {!!results.length && (
+              <div className="search-results">
+                {results.map((r) => (
+                  <button key={`${r.tab}-${r.slug}`} onClick={() => { setQuery(''); onOpen && onOpen(r, r.tab); }}>
+                    <strong>{r.word || r.pattern}</strong>
+                    <span>{r.meaning_vi}</span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
           <span className="topbar-chip streak"><Icon name="flame" size={17} /> {SEED.streak} ngày</span>
           <span className="topbar-chip countdown">{SEED.daysToExam} ngày tới kỳ thi</span>
           <button className="topbar-avatar" onClick={() => setDrawer(true)}>

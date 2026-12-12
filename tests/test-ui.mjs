@@ -148,6 +148,22 @@ check('mobile: không cuộn ngang',
   await mobile.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
 await mobile.screenshot({ path: '/tmp/test-mobile.png' });
 
+// --- Chi tiết + tìm kiếm + gói cước ---
+await page.goto(BASE, { waitUntil: 'networkidle' });
+await page.waitForTimeout(900);
+await page.fill('.topbar-search input', '議事録');
+await page.waitForTimeout(500);
+t = await text();
+check('tìm kiếm: gợi ý thật', t.includes('biên bản cuộc họp'));
+await page.click('.search-results button');
+await page.waitForTimeout(600);
+t = await text();
+check('chi tiết từ: nghĩa + SRS + liên quan', t.includes('biên bản cuộc họp') && t.includes('Ôn trong SRS'));
+await page.click('.side-item:has-text("Gói Pro")');
+await page.waitForTimeout(600);
+t = await text();
+check('gói cước: Free/Pro + thanh toán', t.includes('99.000đ') && t.includes('VietQR'));
+
 check('không lỗi JS toàn luồng', errors.length === 0, errors.join('; '));
 console.log(`\nUI: ${pass} pass, ${fail} fail${failures.length ? ` — ${failures.join(', ')}` : ''}`);
 await browser.close();

@@ -21,6 +21,9 @@ import Dashboard from './components/Dashboard.jsx';
 import LearnHome from './components/LearnHome.jsx';
 import Progress from './components/Progress.jsx';
 import Settings from './components/Settings.jsx';
+import { ItemDetail, ReadingAnnotated } from './components/Detail.jsx';
+import Pricing from './components/Pricing.jsx';
+import { Landing, Onboarding, Flashcards, ReviewBook, Simple } from './components/Extra.jsx';
 import { getSessionUser, onAuthChange, signOut } from './lib/learning.js';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
@@ -89,7 +92,9 @@ function ReviewList({ questions, answers, title, onClose }) {
 }
 
 export default function App() {
-  const [screen, setScreen] = useState('home'); // home | quiz | result | book | learn | catalog | auth | srs
+  const [screen, setScreen] = useState('home');
+  const [detail, setDetail] = useState(null);
+  const openDetail = (item, tab) => { setDetail({ item, tab }); setScreen('detail'); }; // home | quiz | result | book | learn | catalog | auth | srs
   const [user, setUser] = useState(null);
   useEffect(() => {
     getSessionUser().then(setUser).catch(() => {});
@@ -428,7 +433,7 @@ export default function App() {
   const answeredCount = currentQuestions.filter((qq) => answers[qq.id] !== undefined).length;
 
   const shellProps = {
-    screen, setScreen, user,
+    screen, setScreen, user, onOpen: openDetail,
     onLogin: () => setScreen('auth'),
     onLogout: () => signOut(),
   };
@@ -615,6 +620,19 @@ export default function App() {
         <Settings user={user} onLogin={() => setScreen('auth')} onLogout={() => signOut()} />
       </Shell>
     );
+  }
+
+  if (screen === 'detail' && detail) {
+    return <Shell {...shellProps}><ItemDetail item={detail.item} tab={detail.tab} setScreen={setScreen} onOpen={openDetail} /></Shell>;
+  }
+  if (screen === 'pricing') return <Shell {...shellProps}><Pricing setScreen={setScreen} /></Shell>;
+  if (screen === 'landing') return <Landing setScreen={setScreen} />;
+  if (screen === 'onboarding') return <Shell {...shellProps}><Onboarding setScreen={setScreen} /></Shell>;
+  if (screen === 'flashcards') return <Shell {...shellProps}><Flashcards setScreen={setScreen} /></Shell>;
+  if (screen === 'reviewbook') return <Shell {...shellProps}><ReviewBook setScreen={setScreen} /></Shell>;
+  if (screen === 'reading') return <Shell {...shellProps}><ReadingAnnotated setScreen={setScreen} /></Shell>;
+  if (['weakness','roadmap','achievements','notifications','library','help','profile'].includes(screen)) {
+    return <Shell {...shellProps}><Simple kind={screen} setScreen={setScreen} user={user} /></Shell>;
   }
 
   // ---------- TÀI KHOẢN / SRS ----------

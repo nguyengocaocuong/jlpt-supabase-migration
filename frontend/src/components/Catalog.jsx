@@ -22,7 +22,7 @@ function loadMarks() {
   try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
 }
 
-export default function Catalog({ user }) {
+export default function Catalog({ user, onOpen }) {
   const [tab, setTab] = useState('vocabulary');
   const [levelId, setLevelId] = useState(null);
   const [rows, setRows] = useState([]);
@@ -141,7 +141,8 @@ export default function Catalog({ user }) {
                 <button className="btn" onClick={() => setOpen(open === r.slug ? null : r.slug)}>
                   Giải thích
                 </button>
-                <button className="btn primary" style={{ background: tabMeta.color, borderColor: tabMeta.color, boxShadow: '0 3px 0 rgba(0,0,0,.2)' }}>
+                <button className="btn primary" style={{ background: tabMeta.color, borderColor: tabMeta.color, boxShadow: '0 3px 0 rgba(0,0,0,.2)' }}
+                  onClick={() => onOpen && onOpen(r, tab)}>
                   Học
                 </button>
                 <button className={`btn ${marks[r.slug] ? 'tab active' : ''}`}
