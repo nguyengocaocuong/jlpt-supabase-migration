@@ -1,5 +1,7 @@
-import { useState } from 'react';
-import { SEED, SEED_LISTS } from '../lib/seed.js';
+import { useEffect, useState } from 'react';
+import { SEED_LISTS } from '../lib/seed.js';
+import { realStreak, markCount, examCountdown } from '../lib/activity.js';
+import { loadVocab, loadGrammar, loadKanji } from '../lib/crawled.js';
 import Icon from './Icon.jsx';
 
 // Khung giao diện Mochi đúng mockup: sidebar phân mục + thanh trên
@@ -7,7 +9,7 @@ import Icon from './Icon.jsx';
 const NAV = [
   { key: 'home', label: 'Trang chủ', icon: 'home' },
   { key: 'learn', label: 'Học', icon: 'book' },
-  { key: 'srs', label: 'Ôn tập', icon: 'refresh', badge: SEED.due.total },
+  { key: 'srs', label: 'Ôn tập', icon: 'refresh', badge: markCount() || null },
   { key: 'exams', label: 'Luyện đề', icon: 'pen' },
   { key: 'book', label: 'Sổ ôn tập', icon: 'bookmark' },
   { key: 'progress', label: 'Tiến độ', icon: 'chart' },
@@ -24,8 +26,18 @@ const ACCENTS = ['#ff5347', '#ffb020', '#00b8a9', '#7c5cff', '#3e9bff'];
 
 export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOpen, onProgram, children }) {
   const [query, setQuery] = useState('');
-  const results = query.trim() ? Object.entries(SEED_LISTS)
-    .flatMap(([tab, rows]) => rows.map((r) => ({ ...r, tab })))
+  const [pool, setPool] = useState([]);
+  useEffect(() => {
+    Promise.all([loadVocab(), loadGrammar(), loadKanji()]).then(([v, g, k]) => {
+      setPool([
+        ...v.map((x) => ({ slug: x.id, word: x.word, reading: x.reading, meaning_vi: x.meaning_vi, tab: 'vocabulary' })),
+        ...g.map((x) => ({ slug: x.id, pattern: x.pattern, reading: '', meaning_vi: x.meaning_vi, tab: 'grammar' })),
+        ...k.map((x) => ({ slug: x.id, word: x.kanji, reading: x.on, meaning_vi: x.meaning_vi, tab: 'kanji' })),
+        ...Object.entries(SEED_LISTS).flatMap(([tab, rows]) => rows.map((r) => ({ ...r, tab }))),
+      ]);
+    }).catch(() => {});
+  }, []);
+  const results = query.trim() ? pool
     .filter((r) => `${r.word || r.pattern} ${r.reading || ''} ${r.meaning_vi}`
       .toLowerCase().includes(query.trim().toLowerCase()))
     .slice(0, 8) : [];
@@ -102,8 +114,8 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, onOp
               </div>
             )}
           </div>
-          <span className="topbar-chip streak"><Icon name="flame" size={17} /> {SEED.streak} ngày</span>
-          <span className="topbar-chip countdown">{SEED.daysToExam} ngày tới kỳ thi</span>
+          <span className="topbar-chip streak"><Icon name="flame" size={17} /> {realStreak()} ngày</span>
+          <span className="topbar-chip countdown">{examCountdown().days} ngày tới kỳ thi</span>
           <button className="topbar-avatar" onClick={() => setDrawer(true)}>
             <img src="/assets/mascot-main.webp" alt="Tài khoản" />
           </button>

@@ -101,12 +101,13 @@ export default function Srs({ user, onBack }) {
             )}
           </section>
 
-          <div className="srs-grades">
+          {picked === null && <p className="subtitle" style={{ textAlign: 'center' }}>Chọn một đáp án để xem giải thích, rồi chấm mức nhớ của bạn.</p>}
+          {picked !== null && (<div className="srs-grades">
             <button className="srs-grade" onClick={() => grade(0)}>Quên rồi<span>10 phút nữa</span></button>
             <button className="srs-grade" onClick={() => grade(1)}>Khó<span>1 ngày</span></button>
             <button className="srs-grade primary" onClick={() => grade(2)}>Nhớ<span>3 ngày</span></button>
             <button className="srs-grade teal" onClick={() => grade(3)}>Dễ<span>7 ngày</span></button>
-          </div>
+          </div>)}
           <p className="srs-keys">Phím tắt: 1–4 chọn đáp án · Space hiện giải thích · Enter sang thẻ tiếp</p>
         </>
       )}

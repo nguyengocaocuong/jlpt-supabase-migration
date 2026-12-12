@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { loadVocab, loadGrammar, loadKanji, loadSentences } from '../lib/crawled.js';
+import { speakJa, saveScore } from '../lib/activity.js';
 
 // Màn học theo bài cho Từ vựng / Ngữ pháp / Kanji:
 // học từng thẻ (nghĩa, ví dụ, điểm cần nhớ) -> luyện tập trắc nghiệm
@@ -37,6 +38,7 @@ function Quiz({ items, makeQuestion, color, onDone, onBack, title }) {
   const [wrong, setWrong] = useState([]);
   const q = useMemo(() => (items[idx] ? makeQuestion(items[idx], items) : null), [idx, items]);
   if (!q) return null;
+  useEffect(() => { if (idx >= items.length && items.length) saveScore(title, score, items.length); }, [idx]);
   if (idx >= items.length) {
     return (
       <SessionShell title={`${title} — Tổng kết`} sub={`Đúng ${score}/${items.length} câu`} color={color} step={items.length} total={items.length} onBack={onBack}>
@@ -135,7 +137,14 @@ export function VocabStudy({ level = 'N3', onBack, setScreen }) {
         {flipped ? (
           <>
             <h2 style={{ marginTop: 14 }}>{word.meaning_vi}</h2>
-            {word.example_jp && <p style={{ fontSize: 17 }}>{word.example_jp}</p>}
+            {word.example_jp && (
+              <p style={{ fontSize: 17 }}>
+                {word.example_jp.split(word.word).map((part, i, arr) => (
+                  <span key={i}>{part}{i < arr.length - 1 && <strong style={{ color: '#3e9bff' }}>{word.word}</strong>}</span>
+                ))}
+              </p>
+            )}
+            <button className="btn" onClick={(e) => { e.stopPropagation(); speakJa(word.example_jp || word.word); }}>Nghe phát âm</button>
             {exampleVi && <p className="subtitle">{exampleVi}</p>}
           </>
         ) : <p className="subtitle" style={{ marginTop: 14 }}>Bấm để xem nghĩa và ví dụ</p>}

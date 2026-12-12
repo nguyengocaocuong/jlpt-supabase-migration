@@ -969,6 +969,8 @@ function ExamCard({ item, onStart, onResume }) {
 
   return (
     <div className="exam-card">
+      <span className="tag" style={{ background: '#e0f7f4', color: '#00897b' }}>Có giải thích tiếng Việt</span>
+      {hasAttempt && <span className="tag" style={{ background: '#fff3d6', color: '#b97d00' }}>Đang làm dở · {Object.keys(progress.answers || {}).length} câu đã trả lời</span>}
       <h2>{item.title}</h2>
       <div className="exam-stats">
         <span className="stat">Kỳ {item.session}</span>

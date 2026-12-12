@@ -1,16 +1,23 @@
 import Icon from './Icon.jsx';
-import { SEED } from '../lib/seed.js';
+import { realStreak, markCount, scores, examCountdown } from '../lib/activity.js';
 
 // Tiến độ & điểm yếu đúng mockup. Số liệu seed, thay bằng dữ liệu
 // thật từ attempts/srs_states khi có tiến độ người dùng.
-const TRACKS = [
-  { name: 'Từ vựng', pct: 58, color: '#3e9bff', soft: '#e3f0ff' },
-  { name: 'Ngữ pháp', pct: 44, color: '#ff5347', soft: '#ffe9e6' },
-  { name: 'Kanji', pct: 27, color: '#ff8fb1', soft: '#ffeef4' },
-  { name: 'Đọc hiểu', pct: 39, color: '#00b8a9', soft: '#e0f7f4' },
-  { name: 'Nghe hiểu', pct: 18, color: '#7c5cff', soft: '#efe9ff' },
-  { name: 'Kính ngữ', pct: 35, color: '#ffb020', soft: '#fff3d6' },
-];
+function tracks() {
+  const s = scores();
+  const pct = (kind) => {
+    const v = s[kind];
+    return v && v.total ? Math.round((v.correct / v.total) * 100) : 0;
+  };
+  return [
+    { name: 'Từ vựng', pct: pct('Từ vựng N1') || pct('Từ vựng N2') || pct('Từ vựng N3'), color: '#3e9bff', soft: '#e3f0ff' },
+    { name: 'Ngữ pháp', pct: pct('Ngữ pháp N1') || pct('Ngữ pháp N2') || pct('Ngữ pháp N3'), color: '#ff5347', soft: '#ffe9e6' },
+    { name: 'Kanji', pct: pct('Kanji N1') || pct('Kanji N2') || pct('Kanji N3'), color: '#ff8fb1', soft: '#ffeef4' },
+    { name: 'Đọc hiểu', pct: 0, color: '#00b8a9', soft: '#e0f7f4' },
+    { name: 'Nghe hiểu', pct: 0, color: '#7c5cff', soft: '#efe9ff' },
+    { name: 'Kính ngữ', pct: 0, color: '#ffb020', soft: '#fff3d6' },
+  ];
+}
 const WEAK = [
   { title: '〜わけだ / 〜はずだ', sub: 'Sai 4/5 · bài so sánh 12 phút', cta: 'Học ngay', soft: '#ffe9e6', color: '#ff5347' },
   { title: 'Đọc hiểu 問題9 中文', sub: 'Đúng 40% · Bài 3–4 読解', cta: 'Học ngay', soft: '#e0f7f4', color: '#00897b' },
@@ -25,18 +32,18 @@ export default function Progress({ setScreen }) {
 
       <div className="stat-grid">
         <div className="stat-card">
-          <div className="stat-num amber"><Icon name="flame" size={34} /> {SEED.streak}</div>
-          <p>ngày học liên tiếp · còn 2 freeze</p>
+          <div className="stat-num amber"><Icon name="flame" size={34} /> {realStreak()}</div>
+          <p>ngày học liên tiếp</p>
         </div>
-        <div className="stat-card"><div className="stat-num">1.284</div><p>từ vựng đã vững</p></div>
-        <div className="stat-card"><div className="stat-num">186</div><p>mẫu ngữ pháp đã học</p></div>
-        <div className="stat-card"><div className="stat-num accent">{SEED.daysToExam}</div><p>ngày tới kỳ thi N1</p></div>
+        <div className="stat-card"><div className="stat-num">{markCount()}</div><p>mục đang chờ ôn SRS</p></div>
+        <div className="stat-card"><div className="stat-num">{Object.values(scores()).reduce((a, v) => a + v.sessions, 0)}</div><p>phiên luyện tập đã xong</p></div>
+        <div className="stat-card"><div className="stat-num accent">{examCountdown().days}</div><p>ngày tới kỳ thi JLPT gần nhất</p></div>
       </div>
 
       <div className="progress-grid">
         <section className="dash-card">
           <h2 style={{ marginTop: 0 }}>Thành thạo theo track</h2>
-          {TRACKS.map((t) => (
+          {tracks().map((t) => (
             <div key={t.name} className="mastery-row">
               <div className="mastery-head">
                 <span className="tag" style={{ background: t.soft, color: t.color }}>{t.name}</span>

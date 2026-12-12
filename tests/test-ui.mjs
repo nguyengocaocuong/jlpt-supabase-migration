@@ -43,7 +43,7 @@ check('dashboard: track của bạn', t.includes('Track của bạn'));
 check('sidebar: đủ 6 mục + chương trình + cá nhân',
   ['Trang chủ', 'Học', 'Ôn tập', 'Luyện đề', 'Sổ ôn tập', 'Tiến độ', 'CHƯƠNG TRÌNH', 'CÁ NHÂN']
     .every((x) => t.includes(x)));
-check('topbar: tìm kiếm + streak + đếm ngược', t.includes('12 ngày') && t.includes('142 ngày'));
+check('topbar: tìm kiếm + streak + đếm ngược thật', t.includes('ngày tới kỳ thi') && /\d+ ngày/.test(t));
 check('icon SVG, không emoji hệ thống',
   await page.evaluate(() => document.querySelectorAll('svg').length) >= 10);
 check('không cuộn ngang desktop', await noHScroll());
@@ -179,7 +179,7 @@ await page.click('.side-nav .side-item:nth-child(6)');
 await page.waitForTimeout(600);
 t = await text();
 check('tiến độ: số liệu + thành thạo + điểm yếu',
-  t.includes('1.284') && t.includes('Thành thạo theo track') && t.includes('Điểm yếu cần bổ'));
+  t.includes('mục đang chờ ôn SRS') && t.includes('Thành thạo theo track') && t.includes('Điểm yếu cần bổ'));
 
 // --- Cài đặt + dark mode ---
 await page.click('text=Cài đặt');
