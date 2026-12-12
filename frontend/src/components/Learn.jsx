@@ -17,6 +17,7 @@ import bai01 from '../data/lessons/dokkai-bai-01.md?raw';
 import bai02 from '../data/lessons/dokkai-bai-02.md?raw';
 import bai03 from '../data/lessons/dokkai-bai-03.md?raw';
 import bai04 from '../data/lessons/dokkai-bai-04.md?raw';
+import bai05 from '../data/lessons/dokkai-bai-05.md?raw';
 
 const DOKKAI_LESSONS = [
   {
@@ -46,6 +47,13 @@ const DOKKAI_LESSONS = [
     title: '問題9 中文 — 「大人の時間はなぜ短いのか」',
     sub: '一川誠 · đề 2015-12 · Q53–Q55 — câu hỏi lý do なぜか và diễn biến thời gian',
     md: bai04,
+  },
+  {
+    id: 'dokkai-05',
+    num: 5,
+    title: '問題9 中文 — 「二足歩行」',
+    sub: 'Đề 2015-12 · Q56–Q58 — khuôn nhiều lớp: đọc đề trước, từ khóa, ngắt câu 5 bước, từ vựng/ngữ pháp trong đoạn',
+    md: bai05,
   },
 ];
 
