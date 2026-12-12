@@ -117,7 +117,7 @@ check('danh mục: đánh dấu đổi trạng thái', t.includes('Đã đánh d
 await page.click('text=Ngữ pháp >> nth=0');
 await page.waitForTimeout(600);
 t = await text();
-check('danh mục: tab ngữ pháp lọc N1 85 mẫu', t.includes('85 mục') && t.includes('〜や否や'));
+check('danh mục: tab ngữ pháp lọc N1 205 mẫu', t.includes('205 mục') && t.includes('〜や否や'));
 await page.click('.list-pill:text-is("BJT")');
 await page.waitForTimeout(600);
 t = await text();
