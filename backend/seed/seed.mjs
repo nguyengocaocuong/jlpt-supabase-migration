@@ -782,6 +782,7 @@ async function seedReal({ exams, sections, parts, questions }) {
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
+  const exportArg = args.indexOf('--export');
   const dataDirArg = args.indexOf('--data-dir');
   if (args.includes('--help') || args.includes('-h')) {
     log('Dùng: node seed.mjs [--dry-run] [--data-dir <đường dẫn>]');
@@ -799,6 +800,19 @@ async function main() {
   const examFiles = await loadExamFiles(dataDir);
   const transformed = transform(examFiles, explanations);
   log(`[3/4] Transform xong: ${transformed.exams.length} exams, ${transformed.sections.length} sections, ${transformed.parts.length} parts, ${transformed.questions.length} questions.`);
+
+  if (exportArg !== -1 && args[exportArg + 1]) {
+    const out = path.resolve(args[exportArg + 1]);
+    const clean = (rows) => rows.map(({ _optionsWasNull, ...row }) => row);
+    await fs.writeFile(out, JSON.stringify({
+      exams: clean(transformed.exams),
+      sections: clean(transformed.sections),
+      parts: clean(transformed.parts),
+      questions: clean(transformed.questions),
+    }), 'utf8');
+    log(`Đã export rows ra ${out}`);
+    return;
+  }
 
   if (dryRun) {
     const report = buildReport({

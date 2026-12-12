@@ -409,3 +409,9 @@ CREATE TRIGGER trg_exams_updated_at
 --   -- 2017-12 thiếu time trong JSON gốc nhưng seed đã điền 60 theo quy tắc)
 --   SELECT exam_id, id, name FROM sections WHERE time_minutes IS NULL ORDER BY exam_id, sort_order;
 -- ============================================================================
+
+-- Quyền đọc cho frontend (publishable/anon key) và user đã đăng nhập.
+-- RLS policy ở trên vẫn quyết định dòng nào đọc được; thiếu GRANT thì
+-- PostgREST trả 42501 permission denied (phát hiện khi test thật 2026-12-12).
+GRANT SELECT ON exams, sections, parts, questions, audio_files TO anon, authenticated;
+GRANT SELECT ON exam_question_counts TO anon, authenticated;
