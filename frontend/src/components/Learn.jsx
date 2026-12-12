@@ -1,11 +1,14 @@
 // Mục Học — học tiếng Nhật theo bài học (không phải đề thi):
-// 3 track Từ vựng / Ngữ pháp / 読解. 読解 đã có bài học thật (soạn từ
-// đoạn văn đề thật + phương pháp ngắt câu 5 bước); Từ vựng và Ngữ pháp
-// chờ chọn nguồn tư liệu nên tạm ghi "sắp có", không bịa nội dung.
+// 3 track Từ vựng / Ngữ pháp / 読解. Bài 読解 dạy nhiều lớp: đọc đề trước
+// + định vị đoạn liên quan, từ khóa quyết định ý, ngắt câu 5 bước để dịch,
+// từ vựng + ngữ pháp trong câu, làm câu hỏi theo quy trình loại trừ bằng
+// chứng cứ. Mẫu ngữ pháp trong bài link tới bài học ngữ pháp tương ứng
+// (markdown [〜mẫu](#grammar/<id>), dữ liệu ở src/data/grammar.js).
 // Nội dung bài học là file markdown tĩnh trong src/data/lessons/,
 // render bằng marked (nội dung của mình, không có input người dùng).
 import { useMemo, useState } from 'react';
 import { marked } from 'marked';
+import { GRAMMAR_POINTS, getGrammarPoint } from '../data/grammar.js';
 import bai01 from '../data/lessons/dokkai-bai-01.md?raw';
 import bai02 from '../data/lessons/dokkai-bai-02.md?raw';
 import bai03 from '../data/lessons/dokkai-bai-03.md?raw';
@@ -16,7 +19,7 @@ const DOKKAI_LESSONS = [
     id: 'dokkai-01',
     num: 1,
     title: 'Đọc ngắn, tìm ý tác giả muốn nói',
-    sub: '問題8 短文 · đề 2015-12 · Q46 — tổng quan 7 dạng bài 読解 + cách ngắt câu 5 bước',
+    sub: '問題8 短文 · đề 2015-12 · Q46 — đọc đề trước, từ khóa, ngắt câu 5 bước, ngữ pháp bấm mở được',
     md: bai01,
   },
   {
@@ -51,28 +54,88 @@ function renderLesson(md) {
 }
 
 export default function Learn({ onBack }) {
-  const [openId, setOpenId] = useState(null);
-  const lesson = DOKKAI_LESSONS.find((l) => l.id === openId) || null;
+  const [openLessonId, setOpenLessonId] = useState(null);
+  const [openGrammarId, setOpenGrammarId] = useState(null);
+  // Quay lại từ bài ngữ pháp: về bài đọc hiểu đang đọc, hoặc về mục Học.
+  const [grammarReturnLessonId, setGrammarReturnLessonId] = useState(null);
+
+  const lesson = DOKKAI_LESSONS.find((l) => l.id === openLessonId) || null;
+  const grammar = openGrammarId ? getGrammarPoint(openGrammarId) : null;
   const lessonHtml = useMemo(
     () => (lesson ? renderLesson(lesson.md) : ''),
     [lesson],
   );
 
   function openLesson(id) {
-    setOpenId(id);
+    setOpenGrammarId(null);
+    setOpenLessonId(id);
     window.scrollTo({ top: 0 });
   }
 
+  function openGrammar(id, fromLessonId) {
+    setGrammarReturnLessonId(fromLessonId || null);
+    setOpenGrammarId(id);
+    window.scrollTo({ top: 0 });
+  }
+
+  // Bấm link ngữ pháp trong thân bài học: [〜mẫu](#grammar/<id>)
+  function onLessonBodyClick(e) {
+    const a = e.target.closest('a[href^="#grammar/"]');
+    if (!a) return;
+    e.preventDefault();
+    const id = a.getAttribute('href').replace('#grammar/', '');
+    if (getGrammarPoint(id)) openGrammar(id, openLessonId);
+  }
+
+  // ---------- Bài học ngữ pháp ----------
+  if (grammar) {
+    return (
+      <>
+        <header className="header small">
+          <h1>Học — Ngữ pháp</h1>
+          <button
+            className="btn"
+            onClick={() => {
+              setOpenGrammarId(null);
+              if (grammarReturnLessonId) setOpenLessonId(grammarReturnLessonId);
+            }}
+          >
+            {grammarReturnLessonId ? '← Quay lại bài đọc hiểu' : '← Mục Học'}
+          </button>
+        </header>
+        <main className="learn">
+          <article className="grammar-detail">
+            <div className="grammar-pattern">{grammar.pattern}</div>
+            <div className="grammar-reading">{grammar.reading}</div>
+            <div className="grammar-meaning">{grammar.meaning}</div>
+            <h3>Cách dùng</h3>
+            <p>{grammar.usage}</p>
+            <h3>Ví dụ trong bài đọc</h3>
+            <div className="grammar-example">
+              <div className="grammar-example-jp">{grammar.exampleJp}</div>
+              <div className="grammar-example-vi">{grammar.exampleVi}</div>
+            </div>
+            <h3>Dễ nhầm</h3>
+            <p>{grammar.confusable}</p>
+            <div className="grammar-from">Gặp trong: {grammar.fromLesson}</div>
+          </article>
+        </main>
+      </>
+    );
+  }
+
+  // ---------- Bài học 読解 ----------
   if (lesson) {
     return (
       <>
         <header className="header small">
           <h1>Học — 読解 Bài {lesson.num}</h1>
-          <button className="btn" onClick={() => setOpenId(null)}>← Danh sách bài học</button>
+          <button className="btn" onClick={() => setOpenLessonId(null)}>← Danh sách bài học</button>
         </header>
         <main className="learn">
           <article
             className="lesson-body"
+            onClick={onLessonBodyClick}
             dangerouslySetInnerHTML={{ __html: lessonHtml }}
           />
           <div className="nav-buttons">
@@ -97,6 +160,7 @@ export default function Learn({ onBack }) {
     );
   }
 
+  // ---------- Trang mục Học ----------
   return (
     <>
       <header className="header small">
@@ -105,8 +169,9 @@ export default function Learn({ onBack }) {
       </header>
       <main className="learn">
         <p className="subtitle">
-          Học theo bài, không phải làm đề: lý thuyết cách làm từng dạng bài,
-          phân tích ngắt câu để dịch, giải thích từng lựa chọn và bảng từ vựng kèm cách đọc.
+          Học theo bài, không phải làm đề: đọc đề trước để định vị đoạn liên quan,
+          tách từ khóa quyết định ý, ngắt câu để dịch, học từ vựng và ngữ pháp ngay
+          trong câu, rồi làm câu hỏi theo quy trình loại trừ bằng chứng cứ.
         </p>
 
         <section className="track-card">
@@ -116,7 +181,8 @@ export default function Learn({ onBack }) {
           </div>
           <p className="track-desc">
             Các dạng bài đọc hiểu N1 (問題7 điền từ, 問題8 ngắn, 問題9 vừa…):
-            cách phân tích đoạn văn, ngắt câu theo 5 bước, điểm cần chú ý khi làm đề.
+            cách đọc đề trước, tìm đoạn liên quan, phân tích đoạn văn và ngắt câu
+            theo 5 bước, điểm cần chú ý khi làm đề.
           </p>
           <div className="lesson-list">
             {DOKKAI_LESSONS.map((l) => (
@@ -126,34 +192,44 @@ export default function Learn({ onBack }) {
                   <strong>{l.title}</strong>
                   <span className="lesson-item-sub">{l.sub}</span>
                 </span>
-                <span className="lesson-item-go">Đọc →</span>
+                <span className="lesson-item-go">Học →</span>
               </button>
             ))}
           </div>
         </section>
 
-        <div className="track-grid">
-          <section className="track-card soon">
-            <div className="track-head">
-              <h2>Từ vựng</h2>
-              <span className="soon-badge">Sắp có</span>
-            </div>
-            <p className="track-desc">
-              Học từ theo chủ đề và cụm hay gặp, kèm cách đọc và điểm dễ nhầm.
-              Đang chờ chọn nguồn tư liệu để biên soạn.
-            </p>
-          </section>
-          <section className="track-card soon">
-            <div className="track-head">
-              <h2>Ngữ pháp</h2>
-              <span className="soon-badge">Sắp có</span>
-            </div>
-            <p className="track-desc">
-              Mẫu ngữ pháp N1 theo nhóm ý nghĩa, cách dùng và mẫu dễ nhầm lẫn.
-              Đang chờ chọn nguồn tư liệu để biên soạn.
-            </p>
-          </section>
-        </div>
+        <section className="track-card">
+          <div className="track-head">
+            <h2>Ngữ pháp</h2>
+            <span className="stat">{GRAMMAR_POINTS.length} mẫu</span>
+          </div>
+          <p className="track-desc">
+            Mẫu ngữ pháp gặp trong các bài đọc hiểu, gom dần thành bài học riêng:
+            cách dùng, ví dụ thật trong bài và mẫu dễ nhầm. Trong bài 読解, bấm vào
+            mẫu ngữ pháp là mở thẳng tới đây.
+          </p>
+          <div className="grammar-list">
+            {GRAMMAR_POINTS.map((g) => (
+              <button key={g.id} className="grammar-item" onClick={() => openGrammar(g.id, null)}>
+                <span className="grammar-item-pattern">{g.pattern}</span>
+                <span className="grammar-item-meaning">{g.meaning}</span>
+                <span className="lesson-item-go">Học →</span>
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <section className="track-card soon">
+          <div className="track-head">
+            <h2>Từ vựng</h2>
+            <span className="soon-badge">Sắp có</span>
+          </div>
+          <p className="track-desc">
+            Học từ theo chủ đề và cụm hay gặp, kèm cách đọc và điểm dễ nhầm.
+            Hiện tại từ vựng nằm trong bảng ở cuối mỗi bài 読解; track riêng đang
+            chờ chọn nguồn tư liệu để biên soạn.
+          </p>
+        </section>
       </main>
     </>
   );
