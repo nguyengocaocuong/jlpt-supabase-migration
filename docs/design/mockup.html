@@ -264,9 +264,9 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
   </div>
   <h3 style="font-size:22px;margin:34px 0 15px">Track của bạn</h3>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
-    <div class="card hover" onclick="go('lesson')" style="cursor:pointer"><span class="chip sky">Từ vựng N2</span><p class="ink2 small" style="margin:11px 0 13px">Chủ đề Công việc · bài 7/12 · 1.284 từ đã vững</p><div class="progress"><i style="width:58%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
-    <div class="card hover" onclick="go('grammar')" style="cursor:pointer"><span class="chip coral">Ngữ pháp N2</span><p class="ink2 small" style="margin:11px 0 13px">Nhóm dễ nhầm · 〜わけだ / 〜はずだ đang yếu</p><div class="progress"><i style="width:44%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
-    <div class="card hover" onclick="go('grammar')" style="cursor:pointer"><span class="chip grape">Kính ngữ</span><p class="ink2 small" style="margin:11px 0 13px">Báo cáo trong 朝会 · bài 4/10</p><div class="progress"><i style="width:35%;background:linear-gradient(90deg,var(--grape),#A58BFF)"></i></div></div>
+    <div class="card hover" onclick="go('vocab-list')" style="cursor:pointer"><span class="chip sky">Từ vựng N2</span><p class="ink2 small" style="margin:11px 0 13px">Chủ đề Công việc · bài 7/12 · 1.284 từ đã vững</p><div class="progress"><i style="width:58%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+    <div class="card hover" onclick="go('grammar-list')" style="cursor:pointer"><span class="chip coral">Ngữ pháp N2</span><p class="ink2 small" style="margin:11px 0 13px">Nhóm dễ nhầm · 〜わけだ / 〜はずだ đang yếu</p><div class="progress"><i style="width:44%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
+    <div class="card hover" onclick="go('keigo')" style="cursor:pointer"><span class="chip grape">Kính ngữ</span><p class="ink2 small" style="margin:11px 0 13px">Báo cáo trong 朝会 · bài 4/10</p><div class="progress"><i style="width:35%;background:linear-gradient(90deg,var(--grape),#A58BFF)"></i></div></div>
   </div>
   <div class="card" style="margin-top:20px;background:linear-gradient(120deg,#FFF3D9,#FFE9E6);border-color:#FFE1A8;display:flex;gap:18px;align-items:center">
     <img data-img="mascot-reading" alt="" style="width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:top;flex:0 0 auto">
@@ -308,6 +308,14 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
 
   <!-- ===== Panel JLPT ===== -->
   <div class="program-panel" id="panel-jlpt" style="margin-top:26px">
+    <div style="display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:20px">
+      <strong class="display" style="font-size:16px;margin-right:2px">Danh sách đầy đủ:</strong>
+      <button class="btn small sky" onclick="go('vocab-list')">Từ vựng · 8.432</button>
+      <button class="btn small coral" onclick="go('grammar-list')">Ngữ pháp · 612</button>
+      <button class="btn small sakura" onclick="go('kanji-list')">Kanji · 2.136</button>
+      <button class="btn small teal" onclick="go('reading-list')">Bài đọc · 86</button>
+      <button class="btn small amber" onclick="go('books')">Giáo trình · 6 bộ</button>
+    </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
       <strong class="display" style="font-size:18px;margin-right:4px">Cấp độ:</strong>
       <button class="btn small level-pill" onclick="pickLevel(this)">N5 · 100%</button>
@@ -326,11 +334,11 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <!-- Trục: theo cấp độ -->
     <div class="axis-view" id="axis-level" style="margin-top:22px">
       <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px">
-        <div class="card hover" style="border-top:9px solid var(--sky);cursor:pointer;padding:20px" onclick="go('lesson')"><span class="chip sky">Từ vựng N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">36 bài</div><p class="ink2 small">Chủ đề Công việc · bài 7/12</p><div class="progress" style="margin-top:13px"><i style="width:58%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
-        <div class="card hover" style="border-top:9px solid var(--coral);cursor:pointer;padding:20px" onclick="go('grammar')"><span class="chip coral">Ngữ pháp N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">48 bài</div><p class="ink2 small">Nhóm dễ nhầm · 〜わけだ đang yếu</p><div class="progress" style="margin-top:13px"><i style="width:44%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
-        <div class="card hover" style="border-top:9px solid var(--sakura);cursor:pointer;padding:20px"><span class="chip sakura">Kanji N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">30 bài</div><p class="ink2 small">Học qua từ ghép · bộ thủ</p><div class="progress" style="margin-top:13px"><i style="width:27%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div></div>
-        <div class="card hover" style="border-top:9px solid var(--teal);cursor:pointer;padding:20px" onclick="go('reading')"><span class="chip teal">Đọc hiểu N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">24 bài</div><p class="ink2 small">Theo dạng 問題8–12</p><div class="progress" style="margin-top:13px"><i style="width:39%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div></div>
-        <div class="card hover" style="border-top:9px solid var(--grape);cursor:pointer;padding:20px"><span class="chip grape">Nghe hiểu N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">24 bài</div><p class="ink2 small">Script chú thích · shadowing</p><div class="progress" style="margin-top:13px"><i style="width:18%;background:linear-gradient(90deg,var(--grape),#A58BFF)"></i></div></div>
+        <div class="card hover" style="border-top:9px solid var(--sky);cursor:pointer;padding:20px" onclick="go('vocab-list')"><span class="chip sky">Từ vựng N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">36 bài</div><p class="ink2 small">Chủ đề Công việc · bài 7/12</p><div class="progress" style="margin-top:13px"><i style="width:58%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+        <div class="card hover" style="border-top:9px solid var(--coral);cursor:pointer;padding:20px" onclick="go('grammar-list')"><span class="chip coral">Ngữ pháp N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">48 bài</div><p class="ink2 small">Nhóm dễ nhầm · 〜わけだ đang yếu</p><div class="progress" style="margin-top:13px"><i style="width:44%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
+        <div class="card hover" style="border-top:9px solid var(--sakura);cursor:pointer;padding:20px" onclick="go('kanji-list')"><span class="chip sakura">Kanji N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">30 bài</div><p class="ink2 small">Học qua từ ghép · bộ thủ</p><div class="progress" style="margin-top:13px"><i style="width:27%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div></div>
+        <div class="card hover" style="border-top:9px solid var(--teal);cursor:pointer;padding:20px" onclick="go('reading-list')"><span class="chip teal">Đọc hiểu N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">24 bài</div><p class="ink2 small">Theo dạng 問題8–12</p><div class="progress" style="margin-top:13px"><i style="width:39%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div></div>
+        <div class="card hover" style="border-top:9px solid var(--grape);cursor:pointer;padding:20px" onclick="go('listening')"><span class="chip grape">Nghe hiểu N2</span><div class="display" style="font-size:26px;margin:11px 0 2px">24 bài</div><p class="ink2 small">Script chú thích · shadowing</p><div class="progress" style="margin-top:13px"><i style="width:18%;background:linear-gradient(90deg,var(--grape),#A58BFF)"></i></div></div>
       </div>
       <div class="card" style="border-top:9px solid var(--sky);margin-top:20px">
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
