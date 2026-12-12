@@ -41,7 +41,7 @@ export default function Srs({ user, onBack }) {
   return (
     <main className="dash srs-page">
       <div className="srs-head">
-        <h1>↻ Ôn tập</h1>
+        <h1>Ôn tập</h1>
         <span className="tag" style={{ background: '#fff3d6', color: '#b97d00' }}>Còn {Math.max(total - idx, 0)} mục</span>
         <span className="tag" style={{ background: '#e3f0ff', color: '#3e9bff' }}>Từ vựng {SEED.due.vocab}</span>
         <span className="tag coral">Ngữ pháp {SEED.due.grammar}</span>

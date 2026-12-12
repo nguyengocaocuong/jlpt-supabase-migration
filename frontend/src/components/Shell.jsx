@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import { SEED } from '../lib/seed.js';
+import Icon from './Icon.jsx';
 
 // Khung giao diện Mochi đúng mockup: sidebar phân mục + thanh trên
 // (tìm kiếm, streak, đếm ngược kỳ thi, avatar mở drawer cài đặt).
 const NAV = [
-  { key: 'home', label: 'Trang chủ', icon: '⌂' },
-  { key: 'learn', label: 'Học', icon: '▤' },
-  { key: 'srs', label: 'Ôn tập', icon: '↻', badge: SEED.due.total },
-  { key: 'exams', label: 'Luyện đề', icon: '✎' },
-  { key: 'book', label: 'Sổ ôn tập', icon: '⚑' },
-  { key: 'catalog', label: 'Danh mục học', icon: '▦' },
+  { key: 'home', label: 'Trang chủ', icon: 'home' },
+  { key: 'learn', label: 'Học', icon: 'book' },
+  { key: 'srs', label: 'Ôn tập', icon: 'refresh', badge: SEED.due.total },
+  { key: 'exams', label: 'Luyện đề', icon: 'pen' },
+  { key: 'book', label: 'Sổ ôn tập', icon: 'bookmark' },
+  { key: 'catalog', label: 'Danh mục học', icon: 'grid' },
 ];
 
 const PROGRAM_PILLS = [
@@ -44,7 +45,7 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
             <button key={n.key}
               className={`side-item ${screen === n.key ? 'active' : ''}`}
               onClick={() => setScreen(n.key)}>
-              <span className="side-icon">{n.icon}</span>
+              <span className="side-icon"><Icon name={n.icon} /></span>
               {!collapsed && <span>{n.label}</span>}
               {!collapsed && n.badge && <span className="side-badge">{n.badge}</span>}
             </button>
@@ -65,10 +66,10 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
             <div className="side-section">CÁ NHÂN</div>
             <nav className="side-nav">
               <button className="side-item" onClick={() => setScreen('catalog')}>
-                <span className="side-icon">☆</span><span>Gói Pro</span>
+                <span className="side-icon"><Icon name="star" /></span><span>Gói Pro</span>
               </button>
               <button className="side-item" onClick={() => setDrawer(true)}>
-                <span className="side-icon">⚙</span><span>Cài đặt</span>
+                <span className="side-icon"><Icon name="gear" /></span><span>Cài đặt</span>
               </button>
             </nav>
           </>
@@ -78,13 +79,13 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
       <div className="shell-main">
         <div className="topbar">
           <button className="topbar-toggle" onClick={() => setCollapsed((v) => !v)}
-            aria-label="Thu gọn menu">▭</button>
+            aria-label="Thu gọn menu"><Icon name="panel" /></button>
           <label className="topbar-search">
-            <span>⌕</span>
+            <Icon name="search" size={19} />
             <input placeholder="Tìm từ vựng, ngữ pháp, bài học…" />
             <kbd>Ctrl K</kbd>
           </label>
-          <span className="topbar-chip streak">🔥 {SEED.streak} ngày</span>
+          <span className="topbar-chip streak"><Icon name="flame" size={17} /> {SEED.streak} ngày</span>
           <span className="topbar-chip countdown">{SEED.daysToExam} ngày tới kỳ thi</span>
           <button className="topbar-avatar" onClick={() => setDrawer(true)}>
             <img src="/assets/mascot-main.webp" alt="Tài khoản" />

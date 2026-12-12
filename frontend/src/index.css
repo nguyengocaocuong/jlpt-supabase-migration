@@ -881,3 +881,9 @@ input { border: 2px solid var(--line); border-radius: 12px; background: var(--su
   .srs-grades { grid-template-columns: 1fr 1fr; }
   .srs-front { font-size: 27px; }
 }
+
+/* Icon SVG căn giữa */
+.side-icon { display: inline-flex; align-items: center; justify-content: center; }
+.topbar-chip { display: inline-flex; align-items: center; gap: 6px; }
+.topbar-toggle { display: grid; place-items: center; color: var(--ink-2); }
+.p-icon svg { display: block; }

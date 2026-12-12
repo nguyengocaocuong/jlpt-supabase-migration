@@ -25,7 +25,7 @@ export default function Dashboard({ setScreen }) {
           <p className="subtitle">{s.continueLesson.sub}</p>
           <div className="progress"><span style={{ width: `${s.continueLesson.progress}%`, background: '#00b8a9' }} /></div>
           <div className="dash-actions">
-            <button className="btn primary teal" onClick={() => setScreen('learn')}>▶ Tiếp tục học</button>
+            <button className="btn primary teal" onClick={() => setScreen('learn')}>Tiếp tục học</button>
             <button className="btn" onClick={() => setScreen('learn')}>Xem lộ trình</button>
           </div>
         </section>
@@ -37,7 +37,7 @@ export default function Dashboard({ setScreen }) {
             {s.due.vocab} từ vựng · {s.due.grammar} mẫu ngữ pháp · {s.due.wrong} câu sai
           </p>
           <button className="btn primary" onClick={() => setScreen('srs')}>
-            ↻ Ôn ngay · khoảng {s.due.minutes} phút
+            Ôn ngay · khoảng {s.due.minutes} phút
           </button>
         </section>
       </div>

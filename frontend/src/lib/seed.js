@@ -23,10 +23,10 @@ export const SEED = {
     sub: 'Bạn sai 4/5 câu phân biệt 〜わけだ / 〜はずだ. Học bài so sánh 12 phút rồi luyện 12 câu là gỡ được.',
   },
   programs: [
-    { slug: 'jlpt', name: 'JLPT', icon: '🏅', color: '#ff5347', soft: '#ffe9e6', desc: 'N5 → N1 · từ vựng, ngữ pháp, kanji, đọc, nghe, luyện đề' },
-    { slug: 'bjt', name: 'BJT', icon: '💼', color: '#7c5cff', soft: '#efe9ff', desc: 'ビジネス日本語 · thang J5 → J1+ · nghe, đọc, tổng hợp công sở' },
-    { slug: 'keigo', name: 'Tôn kính ngữ', icon: '🙇', color: '#ffb020', soft: '#fff3d6', desc: '尊敬語 · 謙譲語 · 丁寧語 · email, điện thoại, họp, Horenso' },
-    { slug: 'kaiwa', name: 'Kaiwa', icon: '💡', color: '#00b8a9', soft: '#e0f7f4', desc: 'Hội thoại hằng ngày theo tình huống: mua sắm, bệnh viện, nhà ở…' },
+    { slug: 'jlpt', name: 'JLPT', icon: 'medal', color: '#ff5347', soft: '#ffe9e6', desc: 'N5 → N1 · từ vựng, ngữ pháp, kanji, đọc, nghe, luyện đề' },
+    { slug: 'bjt', name: 'BJT', icon: 'briefcase', color: '#7c5cff', soft: '#efe9ff', desc: 'ビジネス日本語 · thang J5 → J1+ · nghe, đọc, tổng hợp công sở' },
+    { slug: 'keigo', name: 'Tôn kính ngữ', icon: 'bow', color: '#ffb020', soft: '#fff3d6', desc: '尊敬語 · 謙譲語 · 丁寧語 · email, điện thoại, họp, Horenso' },
+    { slug: 'kaiwa', name: 'Kaiwa', icon: 'bulb', color: '#00b8a9', soft: '#e0f7f4', desc: 'Hội thoại hằng ngày theo tình huống: mua sắm, bệnh viện, nhà ở…' },
   ],
   lists: [
     { label: 'Từ vựng · 8.432', color: '#3e9bff', tab: 'vocabulary' },

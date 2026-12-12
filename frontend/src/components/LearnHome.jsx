@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { SEED } from '../lib/seed.js';
+import Icon from './Icon.jsx';
 
 // Màn Học đúng mockup: chọn chương trình, danh sách đầy đủ, cấp độ,
 // trục học (cấp độ/chủ đề/giáo trình/lẫn lộn), track theo kỹ năng.
@@ -24,7 +25,7 @@ export default function LearnHome({ setScreen, openLessons }) {
             className={`program-card ${program === p.slug ? 'selected' : ''}`}
             style={program === p.slug ? { borderColor: p.color } : undefined}
             onClick={() => setProgram(p.slug)}>
-            <div className="p-icon" style={{ background: p.soft }}>{p.icon}</div>
+            <div className="p-icon" style={{ background: p.soft, color: p.color }}><Icon name={p.icon} size={25} /></div>
             <h3>{p.name}</h3>
             <p>{p.desc}</p>
           </button>
@@ -75,7 +76,7 @@ export default function LearnHome({ setScreen, openLessons }) {
           </span>
         </div>
         <p className="subtitle">議事録 · 折り返し · 対応 · 承認 — học theo cụm cố định, chạm từ xem nghĩa, đánh dấu chưa biết vào SRS.</p>
-        <button className="btn primary teal" onClick={openLessons}>▶ Vào bài học</button>
+        <button className="btn primary teal" onClick={openLessons}>Vào bài học</button>
       </section>
     </main>
   );
