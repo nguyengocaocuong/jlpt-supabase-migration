@@ -1,0 +1,632 @@
+[
+ {
+  "id": "bjt-r01",
+  "title_vi": "Email thông báo thay đổi lịch họp",
+  "level": "J3",
+  "passage_jp": "件名：定例会議の時間変更について\n\n関係各位\n\nお疲れ様です。総務部の田中です。\n来週月曜日の定例会議は、会議室の都合により、開始時間を午前10時から午前11時に変更いたします。場所は第2会議室のままです。\n事前資料は金曜日までに共有いたしますので、ご確認をお願いいたします。\nご不明な点がございましたら、総務部までご連絡ください。\n\n以上、よろしくお願いいたします。",
+  "vocab": [
+   {
+    "word": "関係各位",
+    "reading": "かんけいかくい",
+    "meaning_vi": "kính gửi các bên liên quan"
+   },
+   {
+    "word": "都合",
+    "reading": "つごう",
+    "meaning_vi": "hoàn cảnh, lý do sắp xếp"
+   },
+   {
+    "word": "事前資料",
+    "reading": "じぜんしりょう",
+    "meaning_vi": "tài liệu chuẩn bị trước"
+   },
+   {
+    "word": "不明な点",
+    "reading": "ふめいなてん",
+    "meaning_vi": "điểm chưa rõ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "会議の開始時間はどう変わりますか。",
+    "options": [
+     "午前10時から午前9時に変わる",
+     "午前10時から午前11時に変わる",
+     "午後3時に変わる",
+     "変わらない"
+    ],
+    "answer": 1,
+    "explain_vi": "Thư ghi rõ đổi từ 10 giờ sáng sang 11 giờ sáng vì lý do phòng họp."
+   },
+   {
+    "q": "事前資料はいつ共有されますか。",
+    "options": [
+     "月曜日まで",
+     "金曜日まで",
+     "当日",
+     "来月"
+    ],
+    "answer": 1,
+    "explain_vi": "Tài liệu chuẩn bị trước sẽ được chia sẻ trước thứ Sáu."
+   },
+   {
+    "q": "このメールの目的は何ですか。",
+    "options": [
+     "新しい社員の紹介",
+     "会議時間の変更通知",
+     "予算の承認依頼",
+     "休暇の申請"
+    ],
+    "answer": 1,
+    "explain_vi": "Mục đích là thông báo thay đổi giờ họp định kỳ."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r02",
+  "title_vi": "Thông báo bảo trì hệ thống",
+  "level": "J3",
+  "passage_jp": "社内通知：システム定期メンテナンスのお知らせ\n\n情報システム部よりお知らせいたします。\n今週土曜日の午後10時から翌日午前2時まで、社内システムの定期メンテナンスを実施いたします。この時間帯はメールとファイル共有が利用できません。\n作業中のデータは事前に保存してください。緊急の連絡は電話でお願いいたします。\nご協力のほど、よろしくお願いいたします。",
+  "vocab": [
+   {
+    "word": "定期メンテナンス",
+    "reading": "ていきメンテナンス",
+    "meaning_vi": "bảo trì định kỳ"
+   },
+   {
+    "word": "時間帯",
+    "reading": "じかんたい",
+    "meaning_vi": "khoảng thời gian"
+   },
+   {
+    "word": "利用できません",
+    "reading": "りようできません",
+    "meaning_vi": "không thể sử dụng"
+   },
+   {
+    "word": "事前に",
+    "reading": "じぜんに",
+    "meaning_vi": "trước, từ trước"
+   }
+  ],
+  "questions": [
+   {
+    "q": "メンテナンスはいつ行われますか。",
+    "options": [
+     "金曜日の夜",
+     "土曜日の午後10時から翌日午前2時",
+     "月曜日の朝",
+     "日曜日の昼"
+    ],
+    "answer": 1,
+    "explain_vi": "Bảo trì từ 22 giờ thứ Bảy đến 2 giờ sáng hôm sau."
+   },
+   {
+    "q": "その時間にできないことは何ですか。",
+    "options": [
+     "電話",
+     "メールとファイル共有",
+     "会議",
+     "出勤"
+    ],
+    "answer": 1,
+    "explain_vi": "Trong thời gian bảo trì không dùng được email và chia sẻ file."
+   },
+   {
+    "q": "社員は何をしなければなりませんか。",
+    "options": [
+     "残業する",
+     "作業中のデータを保存する",
+     "会社に来る",
+     "メールを送る"
+    ],
+    "answer": 1,
+    "explain_vi": "Nhân viên cần lưu dữ liệu đang làm trước giờ bảo trì."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r03",
+  "title_vi": "Báo cáo tiến độ dự án",
+  "level": "J2",
+  "passage_jp": "プロジェクト進捗報告（第4週）\n\n開発は予定どおり進んでいます。基本設計は完了し、現在は実装段階に入っています。\n一方、テスト環境の準備に遅れが出ています。サーバーの設定に時間がかかり、来週までずれ込む見込みです。\n対策として、外部の技術者に支援を依頼しました。全体の納期への影響は小さいと判断しています。\n次回は金曜日に中間報告を提出いたします。",
+  "vocab": [
+   {
+    "word": "予定どおり",
+    "reading": "よていどおり",
+    "meaning_vi": "đúng như kế hoạch"
+   },
+   {
+    "word": "実装段階",
+    "reading": "じっそうだんかい",
+    "meaning_vi": "giai đoạn triển khai"
+   },
+   {
+    "word": "ずれ込む",
+    "reading": "ずれこむ",
+    "meaning_vi": "bị chậm, lùi lại"
+   },
+   {
+    "word": "納期",
+    "reading": "のうき",
+    "meaning_vi": "thời hạn giao"
+   }
+  ],
+  "questions": [
+   {
+    "q": "開発の状況はどうですか。",
+    "options": [
+     "大幅に遅れている",
+     "予定どおり進んでいる",
+     "中止になった",
+     "完了した"
+    ],
+    "answer": 1,
+    "explain_vi": "Báo cáo ghi việc phát triển đang tiến triển đúng kế hoạch."
+   },
+   {
+    "q": "遅れが出ているのは何ですか。",
+    "options": [
+     "基本設計",
+     "テスト環境の準備",
+     "実装",
+     "報告書の作成"
+    ],
+    "answer": 1,
+    "explain_vi": "Việc chuẩn bị môi trường kiểm thử bị chậm do cài đặt máy chủ tốn thời gian."
+   },
+   {
+    "q": "納期への影響はどう判断されていますか。",
+    "options": [
+     "大きい",
+     "小さい",
+     "まだ分からない",
+     "納期が延びた"
+    ],
+    "answer": 1,
+    "explain_vi": "Nhóm đánh giá ảnh hưởng đến thời hạn giao là nhỏ."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r04",
+  "title_vi": "Email xin lỗi giao hàng chậm",
+  "level": "J2",
+  "passage_jp": "件名：納品遅延のお詫びとご連絡\n\n株式会社青山商事\n購買部　佐藤様\n\nいつもお世話になっております。山田製作所の鈴木です。\n本日納品予定の部品につきまして、輸送中のトラブルにより、到着が明日午前中になる見込みです。ご迷惑をおかけし、誠に申し訳ございません。\n到着次第、すぐにご連絡いたします。お急ぎの場合は、代替品の手配も可能ですのでご相談ください。\n\n何卒よろしくお願い申し上げます。",
+  "vocab": [
+   {
+    "word": "納品遅延",
+    "reading": "のうひんちえん",
+    "meaning_vi": "chậm giao hàng"
+   },
+   {
+    "word": "お詫び",
+    "reading": "おわび",
+    "meaning_vi": "lời xin lỗi"
+   },
+   {
+    "word": "到着次第",
+    "reading": "とうちゃくしだい",
+    "meaning_vi": "ngay khi đến nơi"
+   },
+   {
+    "word": "代替品",
+    "reading": "だいたいひん",
+    "meaning_vi": "sản phẩm thay thế"
+   }
+  ],
+  "questions": [
+   {
+    "q": "部品はいつ届く見込みですか。",
+    "options": [
+     "今日の夕方",
+     "明日午前中",
+     "来週",
+     "明後日"
+    ],
+    "answer": 1,
+    "explain_vi": "Linh kiện dự kiến đến vào sáng mai do sự cố vận chuyển."
+   },
+   {
+    "q": "遅れた原因は何ですか。",
+    "options": [
+     "工場の故障",
+     "輸送中のトラブル",
+     "注文の間違い",
+     "天候"
+    ],
+    "answer": 1,
+    "explain_vi": "Nguyên nhân là sự cố trong quá trình vận chuyển."
+   },
+   {
+    "q": "急ぐ場合、どうできますか。",
+    "options": [
+     "返金できる",
+     "代替品を手配できる",
+     "割引できる",
+     "キャンセルできる"
+    ],
+    "answer": 1,
+    "explain_vi": "Nếu gấp, công ty có thể sắp xếp sản phẩm thay thế."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r05",
+  "title_vi": "Tin nội bộ về chế độ làm việc từ xa",
+  "level": "J2",
+  "passage_jp": "社内報：テレワーク制度の拡大について\n\n来月から、テレワークの対象が全社員に拡大されます。これまでは週2日まででしたが、今後は週3日まで利用できます。\n利用する場合は、前日までに上司へ申請してください。また、会議がある日は出社が原則です。\nセキュリティのため、自宅のネットワーク環境の確認もお願いいたします。\n詳細は人事部のページをご覧ください。",
+  "vocab": [
+   {
+    "word": "対象",
+    "reading": "たいしょう",
+    "meaning_vi": "đối tượng áp dụng"
+   },
+   {
+    "word": "拡大",
+    "reading": "かくだい",
+    "meaning_vi": "mở rộng"
+   },
+   {
+    "word": "原則",
+    "reading": "げんそく",
+    "meaning_vi": "nguyên tắc"
+   },
+   {
+    "word": "申請",
+    "reading": "しんせい",
+    "meaning_vi": "đăng ký, xin phép"
+   }
+  ],
+  "questions": [
+   {
+    "q": "テレワークは何日まで利用できますか。",
+    "options": [
+     "週1日",
+     "週2日",
+     "週3日",
+     "毎日"
+    ],
+    "answer": 2,
+    "explain_vi": "Từ tháng tới được làm từ xa tối đa 3 ngày mỗi tuần."
+   },
+   {
+    "q": "利用する前に何が必要ですか。",
+    "options": [
+     "人事部への電話",
+     "前日までに上司へ申請",
+     "会議の予約",
+     "出社の報告"
+    ],
+    "answer": 1,
+    "explain_vi": "Cần xin phép cấp trên trước ngày hôm trước."
+   },
+   {
+    "q": "会議がある日はどうしますか。",
+    "options": [
+     "テレワークできる",
+     "出社が原則",
+     "休める",
+     "上司が決める"
+    ],
+    "answer": 1,
+    "explain_vi": "Ngày có họp thì nguyên tắc là đến công ty."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r06",
+  "title_vi": "Báo cáo kết quả kinh doanh quý",
+  "level": "J1",
+  "passage_jp": "第2四半期 業績報告\n\n当四半期の売上は前年同期比で8％増加し、営業利益も改善しました。特に海外事業の伸びが大きく、全体の成長をけん引しています。\n一方、原材料価格の上昇により、製造コストが増加しています。今後は価格の見直しと生産効率の向上に取り組みます。\n通期の見通しについては、売上目標を据え置き、利益目標をやや上方修正いたします。",
+  "vocab": [
+   {
+    "word": "業績",
+    "reading": "ぎょうせき",
+    "meaning_vi": "thành tích kinh doanh"
+   },
+   {
+    "word": "前年同期比",
+    "reading": "ぜんねんどうきひ",
+    "meaning_vi": "so với cùng kỳ năm trước"
+   },
+   {
+    "word": "けん引する",
+    "reading": "けんいんする",
+    "meaning_vi": "dẫn dắt, kéo theo"
+   },
+   {
+    "word": "据え置き",
+    "reading": "すえおき",
+    "meaning_vi": "giữ nguyên"
+   }
+  ],
+  "questions": [
+   {
+    "q": "売上はどうなりましたか。",
+    "options": [
+     "8％減少した",
+     "8％増加した",
+     "変わらなかった",
+     "20％増加した"
+    ],
+    "answer": 1,
+    "explain_vi": "Doanh thu tăng 8% so với cùng kỳ năm trước."
+   },
+   {
+    "q": "成長をけん引したのは何ですか。",
+    "options": [
+     "国内事業",
+     "海外事業",
+     "新規事業",
+     "製造部門"
+    ],
+    "answer": 1,
+    "explain_vi": "Mảng kinh doanh nước ngoài tăng trưởng mạnh và dẫn dắt toàn bộ."
+   },
+   {
+    "q": "利益目標はどう修正されますか。",
+    "options": [
+     "下方修正",
+     "据え置き",
+     "やや上方修正",
+     "未定"
+    ],
+    "answer": 2,
+    "explain_vi": "Mục tiêu lợi nhuận được điều chỉnh tăng nhẹ, còn mục tiêu doanh thu giữ nguyên."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r07",
+  "title_vi": "Email đề xuất hợp tác",
+  "level": "J1",
+  "passage_jp": "件名：業務提携のご提案\n\n株式会社未来テクノロジー\n事業開発部　高橋様\n\n突然のご連絡失礼いたします。合同会社サクラの田村と申します。\n弊社は小売向けの在庫管理システムを開発しております。貴社の販売データ分析の技術と組み合わせることで、顧客に新しい価値を提案できると考えております。\nつきましては、一度ご説明の機会をいただけますでしょうか。来週であれば、火曜日か木曜日の午後に伺えます。\nご検討のほど、よろしくお願いいたします。",
+  "vocab": [
+   {
+    "word": "業務提携",
+    "reading": "ぎょうむていけい",
+    "meaning_vi": "hợp tác kinh doanh"
+   },
+   {
+    "word": "在庫管理",
+    "reading": "ざいこかんり",
+    "meaning_vi": "quản lý tồn kho"
+   },
+   {
+    "word": "組み合わせる",
+    "reading": "くみあわせる",
+    "meaning_vi": "kết hợp"
+   },
+   {
+    "word": "ご説明の機会",
+    "reading": "ごせつめいのきかい",
+    "meaning_vi": "cơ hội được trình bày"
+   }
+  ],
+  "questions": [
+   {
+    "q": "田村さんの会社は何を開発していますか。",
+    "options": [
+     "販売データ分析",
+     "在庫管理システム",
+     "会計ソフト",
+     "人事システム"
+    ],
+    "answer": 1,
+    "explain_vi": "Công ty của Tamura phát triển hệ thống quản lý tồn kho cho bán lẻ."
+   },
+   {
+    "q": "提携で何を目指していますか。",
+    "options": [
+     "コスト削減",
+     "顧客への新しい価値の提案",
+     "社員の採用",
+     "海外展開"
+    ],
+    "answer": 1,
+    "explain_vi": "Mục tiêu là đề xuất giá trị mới cho khách hàng bằng cách kết hợp hai công nghệ."
+   },
+   {
+    "q": "田村さんは何を依頼していますか。",
+    "options": [
+     "契約の締結",
+     "説明の機会",
+     "資料の送付",
+     "値引き"
+    ],
+    "answer": 1,
+    "explain_vi": "Anh ấy xin một cơ hội được trình bày, đề xuất chiều thứ Ba hoặc thứ Năm tuần tới."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r08",
+  "title_vi": "Thông báo thay đổi quy trình thanh toán chi phí",
+  "level": "J3",
+  "passage_jp": "経費精算の手続き変更について\n\n経理部よりお知らせします。来月から、経費精算は紙の申請書ではなく、社内システムから申請してください。領収書は写真を撮って添付してください。\n申請期限は、支出した月の翌月5日までです。期限を過ぎると精算できませんのでご注意ください。\n不明な点は経理部へお問い合わせください。",
+  "vocab": [
+   {
+    "word": "経費精算",
+    "reading": "けいひせいさん",
+    "meaning_vi": "thanh toán chi phí"
+   },
+   {
+    "word": "申請書",
+    "reading": "しんせいしょ",
+    "meaning_vi": "đơn đăng ký"
+   },
+   {
+    "word": "添付",
+    "reading": "てんぷ",
+    "meaning_vi": "đính kèm"
+   },
+   {
+    "word": "支出",
+    "reading": "ししゅつ",
+    "meaning_vi": "chi tiêu"
+   }
+  ],
+  "questions": [
+   {
+    "q": "来月から精算はどう申請しますか。",
+    "options": [
+     "紙の申請書",
+     "社内システム",
+     "メール",
+     "電話"
+    ],
+    "answer": 1,
+    "explain_vi": "Từ tháng tới nộp qua hệ thống nội bộ thay cho giấy."
+   },
+   {
+    "q": "領収書はどうしますか。",
+    "options": [
+     "原本を郵送する",
+     "写真を撮って添付する",
+     "捨てる",
+     "上司に渡す"
+    ],
+    "answer": 1,
+    "explain_vi": "Chụp ảnh biên lai và đính kèm khi nộp."
+   },
+   {
+    "q": "申請期限はいつですか。",
+    "options": [
+     "支出した月の末日",
+     "翌月5日まで",
+     "翌月末まで",
+     "いつでもよい"
+    ],
+    "answer": 1,
+    "explain_vi": "Hạn nộp là ngày 5 của tháng sau tháng chi tiêu."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r09",
+  "title_vi": "Biên bản họp ngắn về kế hoạch bán hàng",
+  "level": "J2",
+  "passage_jp": "営業会議 議事録（要約）\n\n日時：6月10日 10:00〜11:00\n出席者：営業部全員\n\n1．先月の売上は目標を達成した。新規顧客の獲得が要因である。\n2．今月は既存顧客への提案を強化する。特に、契約更新が近い顧客を優先する。\n3．価格改定については、来週の会議で決定する。資料は営業部長が準備する。\n\n次回会議：6月17日 10:00",
+  "vocab": [
+   {
+    "word": "議事録",
+    "reading": "ぎじろく",
+    "meaning_vi": "biên bản cuộc họp"
+   },
+   {
+    "word": "要約",
+    "reading": "ようやく",
+    "meaning_vi": "bản tóm tắt"
+   },
+   {
+    "word": "新規顧客",
+    "reading": "しんきこきゃく",
+    "meaning_vi": "khách hàng mới"
+   },
+   {
+    "word": "既存顧客",
+    "reading": "きぞんこきゃく",
+    "meaning_vi": "khách hàng hiện hữu"
+   }
+  ],
+  "questions": [
+   {
+    "q": "先月の売上が目標を達成した要因は何ですか。",
+    "options": [
+     "価格改定",
+     "新規顧客の獲得",
+     "広告の増加",
+     "人員の増加"
+    ],
+    "answer": 1,
+    "explain_vi": "Doanh thu tháng trước đạt mục tiêu nhờ có thêm khách hàng mới."
+   },
+   {
+    "q": "今月優先するのはどんな顧客ですか。",
+    "options": [
+     "新規顧客",
+     "契約更新が近い既存顧客",
+     "海外の顧客",
+     "個人の顧客"
+    ],
+    "answer": 1,
+    "explain_vi": "Ưu tiên khách hàng hiện hữu sắp đến kỳ gia hạn hợp đồng."
+   },
+   {
+    "q": "価格改定はいつ決定しますか。",
+    "options": [
+     "今日",
+     "来週の会議",
+     "来月",
+     "未定"
+    ],
+    "answer": 1,
+    "explain_vi": "Việc sửa giá sẽ quyết định ở cuộc họp tuần tới."
+   }
+  ]
+ },
+ {
+  "id": "bjt-r10",
+  "title_vi": "Thông báo tuyển dụng nội bộ",
+  "level": "J1",
+  "passage_jp": "社内公募のお知らせ：新規事業プロジェクトメンバー\n\n新規事業推進室では、新しいプロジェクトのメンバーを社内公募いたします。\n応募資格は、入社3年以上で、プロジェクト管理の経験がある方です。英語での会議に対応できる方を歓迎します。\n応募は人事部のフォームから、今月末までにお願いいたします。選考は書類審査と面談により行います。\n新しい挑戦をしたい方のご応募をお待ちしております。",
+  "vocab": [
+   {
+    "word": "社内公募",
+    "reading": "しゃないこうぼ",
+    "meaning_vi": "tuyển dụng nội bộ công khai"
+   },
+   {
+    "word": "応募資格",
+    "reading": "おうぼしかく",
+    "meaning_vi": "điều kiện ứng tuyển"
+   },
+   {
+    "word": "書類審査",
+    "reading": "しょるいしんさ",
+    "meaning_vi": "xét hồ sơ"
+   },
+   {
+    "word": "歓迎します",
+    "reading": "かんげいします",
+    "meaning_vi": "hoan nghênh"
+   }
+  ],
+  "questions": [
+   {
+    "q": "応募できるのはどんな人ですか。",
+    "options": [
+     "入社1年以上の人",
+     "入社3年以上でプロジェクト管理の経験がある人",
+     "管理職だけ",
+     "新入社員"
+    ],
+    "answer": 1,
+    "explain_vi": "Điều kiện là vào công ty từ 3 năm và có kinh nghiệm quản lý dự án."
+   },
+   {
+    "q": "歓迎されるのはどんな人ですか。",
+    "options": [
+     "英語の会議に対応できる人",
+     "海外経験のある人",
+     "資格を持っている人",
+     "営業経験のある人"
+    ],
+    "answer": 0,
+    "explain_vi": "Hoan nghênh người có thể họp bằng tiếng Anh."
+   },
+   {
+    "q": "選考はどう行われますか。",
+    "options": [
+     "筆記試験のみ",
+     "書類審査と面談",
+     "上司の推薦",
+     "抽選"
+    ],
+    "answer": 1,
+    "explain_vi": "Tuyển chọn qua xét hồ sơ và buổi trao đổi."
+   }
+  ]
+ }
+]

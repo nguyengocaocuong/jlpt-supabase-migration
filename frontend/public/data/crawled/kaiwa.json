@@ -982,5 +982,2253 @@
   ],
   "source": "tự soạn",
   "license": "tự soạn"
+ },
+ {
+  "id": "kw-15",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "いらっしゃいませ。本日はどのようなご用件ですか。",
+    "reading": "いらっしゃいませ。ほんじつは どのような ごようけんですか",
+    "speaker": "行員",
+    "vi": "Xin chào quý khách. Hôm nay anh/chị cần hỗ trợ việc gì ạ?"
+   },
+   {
+    "jp": "口座を作りたいのですが。",
+    "reading": "こうざを つくりたいのですが",
+    "speaker": "客",
+    "vi": "Tôi muốn mở tài khoản ạ."
+   },
+   {
+    "jp": "かしこまりました。在留カードとパスポートはお持ちですか。",
+    "reading": "かしこまりました。ざいりゅうカードと パスポートは おもちですか",
+    "speaker": "行員",
+    "vi": "Dạ vâng. Anh/chị có mang thẻ cư trú và hộ chiếu không ạ?"
+   },
+   {
+    "jp": "はい、持っています。こちらです。",
+    "reading": "はい、もっています。こちらです",
+    "speaker": "客",
+    "vi": "Vâng, tôi có mang. Đây ạ."
+   },
+   {
+    "jp": "ありがとうございます。こちらの申込書に名前と住所をお書きください。",
+    "reading": "ありがとうございます。こちらの もうしこみしょに なまえと じゅうしょを おかきください",
+    "speaker": "行員",
+    "vi": "Cảm ơn anh/chị. Anh/chị vui lòng điền tên và địa chỉ vào tờ đăng ký này ạ."
+   },
+   {
+    "jp": "すみません、この漢字の読み方が分かりません。",
+    "reading": "すみません、この かんじの よみかたが わかりません",
+    "speaker": "客",
+    "vi": "Xin lỗi, tôi không biết cách đọc chữ Hán này ạ."
+   },
+   {
+    "jp": "大丈夫ですよ。ここに電話番号も書いてください。",
+    "reading": "だいじょうぶですよ。ここに でんわばんごうも かいてください",
+    "speaker": "行員",
+    "vi": "Không sao ạ. Anh/chị viết thêm số điện thoại vào đây nhé."
+   },
+   {
+    "jp": "書きました。次はどうすればいいですか。",
+    "reading": "かきました。つぎは どうすれば いいですか",
+    "speaker": "客",
+    "vi": "Tôi viết xong rồi. Tiếp theo tôi cần làm gì ạ?"
+   },
+   {
+    "jp": "暗証番号を四桁で決めてください。",
+    "reading": "あんしょうばんごうを よんけたで きめてください",
+    "speaker": "行員",
+    "vi": "Anh/chị vui lòng đặt mật khẩu gồm bốn chữ số ạ."
+   },
+   {
+    "jp": "はい、決めました。通帳はいつもらえますか。",
+    "reading": "はい、きめました。つうちょうは いつ もらえますか",
+    "speaker": "客",
+    "vi": "Vâng, tôi đặt xong rồi. Khi nào tôi nhận được sổ tiết kiệm ạ?"
+   },
+   {
+    "jp": "本日お渡しできます。キャッシュカードは一週間ほどで郵送します。",
+    "reading": "ほんじつ おわたしできます。キャッシュカードは いっしゅうかんほどで ゆうそうします",
+    "speaker": "行員",
+    "vi": "Hôm nay tôi có thể giao cho anh/chị luôn ạ. Thẻ ATM sẽ được gửi qua bưu điện trong khoảng một tuần."
+   },
+   {
+    "jp": "分かりました。ありがとうございました。",
+    "reading": "わかりました。ありがとうございました",
+    "speaker": "客",
+    "vi": "Tôi hiểu rồi. Cảm ơn anh/chị nhiều ạ."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Mở tài khoản ngân hàng",
+  "vocab": [
+   {
+    "meaning_vi": "việc cần làm, việc cần hỗ trợ",
+    "reading": "ようけん",
+    "word": "用件"
+   },
+   {
+    "meaning_vi": "tài khoản ngân hàng",
+    "reading": "こうざ",
+    "word": "口座"
+   },
+   {
+    "meaning_vi": "thẻ cư trú",
+    "reading": "ざいりゅうカード",
+    "word": "在留カード"
+   },
+   {
+    "meaning_vi": "tờ đăng ký, đơn đăng ký",
+    "reading": "もうしこみしょ",
+    "word": "申込書"
+   },
+   {
+    "meaning_vi": "địa chỉ",
+    "reading": "じゅうしょ",
+    "word": "住所"
+   },
+   {
+    "meaning_vi": "mật khẩu, mã PIN",
+    "reading": "あんしょうばんごう",
+    "word": "暗証番号"
+   },
+   {
+    "meaning_vi": "sổ tiết kiệm, sổ ngân hàng",
+    "reading": "つうちょう",
+    "word": "通帳"
+   },
+   {
+    "meaning_vi": "gửi qua bưu điện",
+    "reading": "ゆうそう",
+    "word": "郵送"
+   }
+  ]
+ },
+ {
+  "id": "kw-16",
+  "level": "N5",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "いらっしゃいませ。今日はどうしますか。",
+    "reading": "いらっしゃいませ。きょうは どうしますか",
+    "speaker": "美容師",
+    "vi": "Xin chào quý khách. Hôm nay anh/chị muốn làm kiểu gì ạ?"
+   },
+   {
+    "jp": "髪を切ってください。",
+    "reading": "かみを きってください",
+    "speaker": "客",
+    "vi": "Cho tôi cắt tóc ạ."
+   },
+   {
+    "jp": "どのくらい切りますか。",
+    "reading": "どのくらい きりますか",
+    "speaker": "美容師",
+    "vi": "Anh/chị muốn cắt ngắn bao nhiêu ạ?"
+   },
+   {
+    "jp": "五センチぐらいお願いします。",
+    "reading": "ごセンチぐらい おねがいします",
+    "speaker": "客",
+    "vi": "Khoảng năm phân ạ."
+   },
+   {
+    "jp": "前髪はどうしますか。",
+    "reading": "まえがみは どうしますか",
+    "speaker": "美容師",
+    "vi": "Tóc mái thì sao ạ?"
+   },
+   {
+    "jp": "少し短くしてください。",
+    "reading": "すこし みじかくしてください",
+    "speaker": "客",
+    "vi": "Cho tôi ngắn đi một chút ạ."
+   },
+   {
+    "jp": "洗いますね。水は熱くないですか。",
+    "reading": "あらいますね。みずは あつくないですか",
+    "speaker": "美容師",
+    "vi": "Tôi gội đầu nhé. Nước có nóng không ạ?"
+   },
+   {
+    "jp": "大丈夫です。ちょうどいいです。",
+    "reading": "だいじょうぶです。ちょうど いいです",
+    "speaker": "客",
+    "vi": "Không sao ạ. Vừa rồi ạ."
+   },
+   {
+    "jp": "鏡を見てください。どうですか。",
+    "reading": "かがみを みてください。どうですか",
+    "speaker": "美容師",
+    "vi": "Anh/chị xem gương nhé. Thế nào ạ?"
+   },
+   {
+    "jp": "とてもいいです。ありがとうございます。",
+    "reading": "とても いいです。ありがとうございます",
+    "speaker": "客",
+    "vi": "Rất đẹp ạ. Cảm ơn bạn."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Cắt tóc ở tiệm",
+  "vocab": [
+   {
+    "meaning_vi": "tóc",
+    "reading": "かみ",
+    "word": "髪"
+   },
+   {
+    "meaning_vi": "cắt",
+    "reading": "きる",
+    "word": "切る"
+   },
+   {
+    "meaning_vi": "tóc mái",
+    "reading": "まえがみ",
+    "word": "前髪"
+   },
+   {
+    "meaning_vi": "gội, rửa",
+    "reading": "あらう",
+    "word": "洗う"
+   },
+   {
+    "meaning_vi": "nóng",
+    "reading": "あつい",
+    "word": "熱い"
+   },
+   {
+    "meaning_vi": "gương",
+    "reading": "かがみ",
+    "word": "鏡"
+   }
+  ]
+ },
+ {
+  "id": "kw-17",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "おはようございます。パスポートをお願いします。",
+    "reading": "おはようございます。パスポートを おねがいします",
+    "speaker": "係員",
+    "vi": "Chào buổi sáng ạ. Anh/chị cho tôi xin hộ chiếu ạ."
+   },
+   {
+    "jp": "はい、どうぞ。ハノイ行きの便です。",
+    "reading": "はい、どうぞ。ハノイいきの びんです",
+    "speaker": "客",
+    "vi": "Vâng, đây ạ. Tôi đi chuyến bay tới Hà Nội."
+   },
+   {
+    "jp": "ありがとうございます。お預けの荷物はありますか。",
+    "reading": "ありがとうございます。おあずけの にもつは ありますか",
+    "speaker": "係員",
+    "vi": "Cảm ơn anh/chị. Anh/chị có hành lý ký gửi không ạ?"
+   },
+   {
+    "jp": "このスーツケースを一つお願いします。",
+    "reading": "この スーツケースを ひとつ おねがいします",
+    "speaker": "客",
+    "vi": "Nhờ anh/chị gửi chiếc vali này ạ."
+   },
+   {
+    "jp": "重さを量りますね。十八キロです。問題ありません。",
+    "reading": "おもさを はかりますね。じゅうはちキロです。もんだいありません",
+    "speaker": "係員",
+    "vi": "Tôi cân nhé. Mười tám ký ạ. Không có vấn đề gì."
+   },
+   {
+    "jp": "よかったです。座席は窓側がいいのですが。",
+    "reading": "よかったです。ざせきは まどがわが いいのですが",
+    "speaker": "客",
+    "vi": "May quá. Tôi muốn ghế cạnh cửa sổ ạ."
+   },
+   {
+    "jp": "窓側の席が空いています。こちらが搭乗券です。",
+    "reading": "まどがわの せきが あいています。こちらが とうじょうけんです",
+    "speaker": "係員",
+    "vi": "Ghế cạnh cửa sổ còn trống ạ. Đây là thẻ lên máy bay của anh/chị."
+   },
+   {
+    "jp": "出発は何時ですか。",
+    "reading": "しゅっぱつは なんじですか",
+    "speaker": "客",
+    "vi": "Mấy giờ máy bay cất cánh ạ?"
+   },
+   {
+    "jp": "十時三十分です。九時五十分までに搭乗口へお越しください。",
+    "reading": "じゅうじ さんじゅっぷんです。くじ ごじゅっぷんまでに とうじょうぐちへ おこしください",
+    "speaker": "係員",
+    "vi": "Mười giờ ba mươi phút ạ. Anh/chị vui lòng đến cửa lên máy bay trước chín giờ năm mươi phút."
+   },
+   {
+    "jp": "分かりました。ありがとうございます。",
+    "reading": "わかりました。ありがとうございます",
+    "speaker": "客",
+    "vi": "Tôi hiểu rồi. Cảm ơn anh/chị ạ."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Check-in ở sân bay",
+  "vocab": [
+   {
+    "meaning_vi": "chuyến bay",
+    "reading": "びん",
+    "word": "便"
+   },
+   {
+    "meaning_vi": "hành lý",
+    "reading": "にもつ",
+    "word": "荷物"
+   },
+   {
+    "meaning_vi": "trọng lượng",
+    "reading": "おもさ",
+    "word": "重さ"
+   },
+   {
+    "meaning_vi": "ghế ngồi",
+    "reading": "ざせき",
+    "word": "座席"
+   },
+   {
+    "meaning_vi": "phía cửa sổ",
+    "reading": "まどがわ",
+    "word": "窓側"
+   },
+   {
+    "meaning_vi": "thẻ lên máy bay",
+    "reading": "とうじょうけん",
+    "word": "搭乗券"
+   },
+   {
+    "meaning_vi": "cất cánh, khởi hành",
+    "reading": "しゅっぱつ",
+    "word": "出発"
+   },
+   {
+    "meaning_vi": "cửa lên máy bay",
+    "reading": "とうじょうぐち",
+    "word": "搭乗口"
+   }
+  ]
+ },
+ {
+  "id": "kw-18",
+  "level": "N5",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "今日は暑いですね。",
+    "reading": "きょうは あついですね",
+    "speaker": "ユキ",
+    "vi": "Hôm nay nóng nhỉ."
+   },
+   {
+    "jp": "そうですね。昨日は雨でした。",
+    "reading": "そうですね。きのうは あめでした",
+    "speaker": "リン",
+    "vi": "Đúng vậy. Hôm qua trời mưa."
+   },
+   {
+    "jp": "明日は晴れますか。",
+    "reading": "あしたは はれますか",
+    "speaker": "ユキ",
+    "vi": "Ngày mai trời có nắng không?"
+   },
+   {
+    "jp": "テレビでは晴れと言っていました。",
+    "reading": "テレビでは はれと いっていました",
+    "speaker": "リン",
+    "vi": "Trên tivi nói là trời nắng."
+   },
+   {
+    "jp": "よかったです。明日、公園へ行きます。",
+    "reading": "よかったです。あした、こうえんへ いきます",
+    "speaker": "ユキ",
+    "vi": "May quá. Ngày mai tôi đi công viên."
+   },
+   {
+    "jp": "いいですね。風は強いですか。",
+    "reading": "いいですね。かぜは つよいですか",
+    "speaker": "リン",
+    "vi": "Thích nhỉ. Gió có mạnh không?"
+   },
+   {
+    "jp": "今日は少し強いです。傘を持って行きます。",
+    "reading": "きょうは すこし つよいです。かさを もっていきます",
+    "speaker": "ユキ",
+    "vi": "Hôm nay hơi mạnh. Tôi sẽ mang ô theo."
+   },
+   {
+    "jp": "冬は寒くなりますね。",
+    "reading": "ふゆは さむくなりますね",
+    "speaker": "リン",
+    "vi": "Mùa đông sẽ lạnh nhỉ."
+   },
+   {
+    "jp": "そうですね。雪も降ります。",
+    "reading": "そうですね。ゆきも ふります",
+    "speaker": "ユキ",
+    "vi": "Đúng vậy. Tuyết cũng rơi nữa."
+   },
+   {
+    "jp": "雪を見たいです。",
+    "reading": "ゆきを みたいです",
+    "speaker": "リン",
+    "vi": "Tôi muốn ngắm tuyết."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Nói chuyện về thời tiết",
+  "vocab": [
+   {
+    "meaning_vi": "nóng (thời tiết)",
+    "reading": "あつい",
+    "word": "暑い"
+   },
+   {
+    "meaning_vi": "mưa",
+    "reading": "あめ",
+    "word": "雨"
+   },
+   {
+    "meaning_vi": "trời nắng, trời quang",
+    "reading": "はれ",
+    "word": "晴れ"
+   },
+   {
+    "meaning_vi": "gió",
+    "reading": "かぜ",
+    "word": "風"
+   },
+   {
+    "meaning_vi": "ô, dù",
+    "reading": "かさ",
+    "word": "傘"
+   },
+   {
+    "meaning_vi": "mùa đông",
+    "reading": "ふゆ",
+    "word": "冬"
+   },
+   {
+    "meaning_vi": "lạnh",
+    "reading": "さむい",
+    "word": "寒い"
+   },
+   {
+    "meaning_vi": "tuyết",
+    "reading": "ゆき",
+    "word": "雪"
+   }
+  ]
+ },
+ {
+  "id": "kw-19",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "ユキさんは音楽が好きですか。",
+    "reading": "ユキさんは おんがくが すきですか",
+    "speaker": "リン",
+    "vi": "Yuki có thích âm nhạc không?"
+   },
+   {
+    "jp": "はい、大好きです。毎日聞いています。",
+    "reading": "はい、だいすきです。まいにち きいています",
+    "speaker": "ユキ",
+    "vi": "Có, tôi rất thích. Ngày nào tôi cũng nghe."
+   },
+   {
+    "jp": "どんな音楽を聞きますか。",
+    "reading": "どんな おんがくを ききますか",
+    "speaker": "リン",
+    "vi": "Bạn nghe nhạc thể loại nào?"
+   },
+   {
+    "jp": "ポップスが多いです。時々ピアノの曲も聞きます。",
+    "reading": "ポップスが おおいです。ときどき ピアノの きょくも ききます",
+    "speaker": "ユキ",
+    "vi": "Chủ yếu là nhạc pop. Thỉnh thoảng tôi cũng nghe nhạc piano."
+   },
+   {
+    "jp": "楽器は弾けますか。",
+    "reading": "がっきは ひけますか",
+    "speaker": "リン",
+    "vi": "Bạn có chơi được nhạc cụ nào không?"
+   },
+   {
+    "jp": "ギターが少し弾けます。高校の時、練習しました。",
+    "reading": "ギターが すこし ひけます。こうこうの とき、れんしゅうしました",
+    "speaker": "ユキ",
+    "vi": "Tôi chơi được guitar một chút. Hồi cấp ba tôi đã tập."
+   },
+   {
+    "jp": "すごいですね。今度、カラオケに行きませんか。",
+    "reading": "すごいですね。こんど、カラオケに いきませんか",
+    "speaker": "リン",
+    "vi": "Giỏi quá. Lần tới đi hát karaoke không?"
+   },
+   {
+    "jp": "いいですね。日本の歌を歌いたいです。",
+    "reading": "いいですね。にほんの うたを うたいたいです",
+    "speaker": "ユキ",
+    "vi": "Hay đấy. Tôi muốn hát nhạc Nhật."
+   },
+   {
+    "jp": "私はベトナムの歌も好きです。",
+    "reading": "わたしは ベトナムの うたも すきです",
+    "speaker": "リン",
+    "vi": "Tôi cũng thích nhạc Việt Nam."
+   },
+   {
+    "jp": "じゃあ、今週の土曜日に行きましょう。",
+    "reading": "じゃあ、こんしゅうの どようびに いきましょう",
+    "speaker": "ユキ",
+    "vi": "Vậy thứ Bảy tuần này đi nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Sở thích âm nhạc",
+  "vocab": [
+   {
+    "meaning_vi": "âm nhạc",
+    "reading": "おんがく",
+    "word": "音楽"
+   },
+   {
+    "meaning_vi": "bản nhạc, bài hát",
+    "reading": "きょく",
+    "word": "曲"
+   },
+   {
+    "meaning_vi": "nhạc cụ",
+    "reading": "がっき",
+    "word": "楽器"
+   },
+   {
+    "meaning_vi": "chơi (đàn)",
+    "reading": "ひく",
+    "word": "弾く"
+   },
+   {
+    "meaning_vi": "luyện tập",
+    "reading": "れんしゅう",
+    "word": "練習"
+   },
+   {
+    "meaning_vi": "bài hát",
+    "reading": "うた",
+    "word": "歌"
+   },
+   {
+    "meaning_vi": "hát",
+    "reading": "うたう",
+    "word": "歌う"
+   }
+  ]
+ },
+ {
+  "id": "kw-20",
+  "level": "N3",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "本日はありがとうございます。まず、自己紹介をお願いします。",
+    "reading": "ほんじつは ありがとうございます。まず、じこしょうかいを おねがいします",
+    "speaker": "店長",
+    "vi": "Cảm ơn bạn đã đến hôm nay. Trước hết, bạn hãy giới thiệu về bản thân."
+   },
+   {
+    "jp": "はい。ベトナムから来ましたリンと申します。日本語学校に通っています。",
+    "reading": "はい。ベトナムから きました リンと もうします。にほんごがっこうに かよっています",
+    "speaker": "リン",
+    "vi": "Vâng. Tôi tên là Linh, đến từ Việt Nam. Tôi đang học tại trường tiếng Nhật."
+   },
+   {
+    "jp": "なぜこの店で働きたいと思ったのですか。",
+    "reading": "なぜ この みせで はたらきたいと おもったのですか",
+    "speaker": "店長",
+    "vi": "Tại sao bạn muốn làm việc ở cửa hàng này?"
+   },
+   {
+    "jp": "家から近くて、接客の仕事に興味があるからです。",
+    "reading": "いえから ちかくて、せっきゃくの しごとに きょうみが あるからです",
+    "speaker": "リン",
+    "vi": "Vì gần nhà và tôi quan tâm đến công việc phục vụ khách hàng."
+   },
+   {
+    "jp": "週に何日ぐらい働けますか。",
+    "reading": "しゅうに なんにちぐらい はたらけますか",
+    "speaker": "店長",
+    "vi": "Một tuần bạn có thể làm khoảng mấy ngày?"
+   },
+   {
+    "jp": "週に四日、夕方から夜まで働けます。",
+    "reading": "しゅうに よっか、ゆうがたから よるまで はたらけます",
+    "speaker": "リン",
+    "vi": "Tôi có thể làm bốn ngày một tuần, từ chiều đến tối."
+   },
+   {
+    "jp": "土日も出勤できますか。忙しい時間帯もあります。",
+    "reading": "どにちも しゅっきんできますか。いそがしい じかんたいも あります",
+    "speaker": "店長",
+    "vi": "Cuối tuần bạn có đi làm được không? Có những khung giờ rất bận."
+   },
+   {
+    "jp": "はい、大丈夫です。以前、レストランで働いた経験があります。",
+    "reading": "はい、だいじょうぶです。いぜん、レストランで はたらいた けいけんが あります",
+    "speaker": "リン",
+    "vi": "Vâng, được ạ. Trước đây tôi đã có kinh nghiệm làm ở nhà hàng."
+   },
+   {
+    "jp": "分かりました。結果は三日以内に連絡します。",
+    "reading": "わかりました。けっかは みっかいないに れんらくします",
+    "speaker": "店長",
+    "vi": "Tôi hiểu rồi. Kết quả sẽ được thông báo trong vòng ba ngày."
+   },
+   {
+    "jp": "ありがとうございました。よろしくお願いいたします。",
+    "reading": "ありがとうございました。よろしく おねがいいたします",
+    "speaker": "リン",
+    "vi": "Cảm ơn anh/chị nhiều. Rất mong được anh/chị giúp đỡ."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Phỏng vấn việc làm thêm part-time",
+  "vocab": [
+   {
+    "meaning_vi": "giới thiệu bản thân",
+    "reading": "じこしょうかい",
+    "word": "自己紹介"
+   },
+   {
+    "meaning_vi": "tên là, gọi là (khiêm nhường ngữ của 言う)",
+    "reading": "もうす",
+    "word": "申す"
+   },
+   {
+    "meaning_vi": "phục vụ khách hàng",
+    "reading": "せっきゃく",
+    "word": "接客"
+   },
+   {
+    "meaning_vi": "sự quan tâm, hứng thú",
+    "reading": "きょうみ",
+    "word": "興味"
+   },
+   {
+    "meaning_vi": "đi làm",
+    "reading": "しゅっきん",
+    "word": "出勤"
+   },
+   {
+    "meaning_vi": "khung giờ",
+    "reading": "じかんたい",
+    "word": "時間帯"
+   },
+   {
+    "meaning_vi": "kinh nghiệm",
+    "reading": "けいけん",
+    "word": "経験"
+   },
+   {
+    "meaning_vi": "kết quả",
+    "reading": "けっか",
+    "word": "結果"
+   }
+  ]
+ },
+ {
+  "id": "kw-21",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "もしもし、お母さん？元気？",
+    "reading": "もしもし、おかあさん？げんき？",
+    "speaker": "リン",
+    "vi": "A lô, mẹ ạ? Mẹ khỏe không ạ?"
+   },
+   {
+    "jp": "リン、久しぶりね。元気よ。そっちはどう？",
+    "reading": "リン、ひさしぶりね。げんきよ。そっちは どう？",
+    "speaker": "母",
+    "vi": "Linh à, lâu rồi không gọi. Mẹ khỏe. Bên đó thế nào?"
+   },
+   {
+    "jp": "こっちも元気だよ。仕事が少し忙しいけど、大丈夫。",
+    "reading": "こっちも げんきだよ。しごとが すこし いそがしいけど、だいじょうぶ",
+    "speaker": "リン",
+    "vi": "Bên này con cũng khỏe ạ. Công việc hơi bận nhưng vẫn ổn."
+   },
+   {
+    "jp": "ご飯はちゃんと食べている？",
+    "reading": "ごはんは ちゃんと たべている？",
+    "speaker": "母",
+    "vi": "Con có ăn uống đầy đủ không?"
+   },
+   {
+    "jp": "うん、自炊しているよ。日本の野菜は少し高いけどね。",
+    "reading": "うん、じすいしているよ。にほんの やさいは すこし たかいけどね",
+    "speaker": "リン",
+    "vi": "Có ạ, con tự nấu ăn. Rau ở Nhật hơi đắt một chút."
+   },
+   {
+    "jp": "お父さんは毎日畑に行っているよ。",
+    "reading": "おとうさんは まいにち はたけに いっているよ",
+    "speaker": "母",
+    "vi": "Bố con ngày nào cũng ra đồng."
+   },
+   {
+    "jp": "来月、少しお金を送るね。",
+    "reading": "らいげつ、すこし おかねを おくるね",
+    "speaker": "リン",
+    "vi": "Tháng sau con gửi ít tiền về nhé."
+   },
+   {
+    "jp": "無理しないでね。体に気をつけて。",
+    "reading": "むりしないでね。からだに きをつけて",
+    "speaker": "母",
+    "vi": "Đừng cố quá nhé. Nhớ giữ gìn sức khỏe."
+   },
+   {
+    "jp": "ありがとう。また来週電話するね。",
+    "reading": "ありがとう。また らいしゅう でんわするね",
+    "speaker": "リン",
+    "vi": "Cảm ơn mẹ. Tuần sau con lại gọi nhé."
+   },
+   {
+    "jp": "うん、待っているよ。じゃあね。",
+    "reading": "うん、まっているよ。じゃあね",
+    "speaker": "母",
+    "vi": "Ừ, mẹ chờ nhé. Tạm biệt con."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Gọi điện về cho gia đình",
+  "vocab": [
+   {
+    "meaning_vi": "lâu rồi không gặp, lâu rồi mới...",
+    "reading": "ひさしぶり",
+    "word": "久しぶり"
+   },
+   {
+    "meaning_vi": "tự nấu ăn",
+    "reading": "じすい",
+    "word": "自炊"
+   },
+   {
+    "meaning_vi": "ruộng, đồng",
+    "reading": "はたけ",
+    "word": "畑"
+   },
+   {
+    "meaning_vi": "gửi",
+    "reading": "おくる",
+    "word": "送る"
+   },
+   {
+    "meaning_vi": "cố quá sức, quá mức",
+    "reading": "むり",
+    "word": "無理"
+   },
+   {
+    "meaning_vi": "chú ý, giữ gìn",
+    "reading": "きをつける",
+    "word": "気をつける"
+   }
+  ]
+ },
+ {
+  "id": "kw-22",
+  "level": "N3",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "今度の週末、どこかへ旅行しませんか。",
+    "reading": "こんどの しゅうまつ、どこかへ りょこうしませんか",
+    "speaker": "ユキ",
+    "vi": "Cuối tuần này đi du lịch đâu đó không?"
+   },
+   {
+    "jp": "いいですね。どこへ行きたいですか。",
+    "reading": "いいですね。どこへ いきたいですか",
+    "speaker": "リン",
+    "vi": "Hay đấy. Bạn muốn đi đâu?"
+   },
+   {
+    "jp": "箱根はどうですか。温泉に入りたいです。",
+    "reading": "はこねは どうですか。おんせんに はいりたいです",
+    "speaker": "ユキ",
+    "vi": "Hakone thì sao? Tôi muốn tắm suối nước nóng."
+   },
+   {
+    "jp": "箱根なら新宿から電車で一時間半ぐらいですね。",
+    "reading": "はこねなら しんじゅくから でんしゃで いちじかんはんぐらいですね",
+    "speaker": "リン",
+    "vi": "Nếu đi Hakone thì từ Shinjuku đi tàu khoảng một tiếng rưỡi nhỉ."
+   },
+   {
+    "jp": "宿はもう予約しましたか。",
+    "reading": "やどは もう よやくしましたか",
+    "speaker": "ユキ",
+    "vi": "Bạn đã đặt chỗ ở chưa?"
+   },
+   {
+    "jp": "まだです。安くて評判のいい旅館を探しましょう。",
+    "reading": "まだです。やすくて ひょうばんの いい りょかんを さがしましょう",
+    "speaker": "リン",
+    "vi": "Chưa. Mình tìm một nhà trọ kiểu Nhật giá rẻ mà được đánh giá tốt nhé."
+   },
+   {
+    "jp": "土曜日の朝出発して、日曜日に帰る予定です。",
+    "reading": "どようびの あさ しゅっぱつして、にちようびに かえる よていです",
+    "speaker": "ユキ",
+    "vi": "Kế hoạch là sáng thứ Bảy khởi hành, Chủ nhật về."
+   },
+   {
+    "jp": "予算は一人二万円ぐらいですか。",
+    "reading": "よさんは ひとり にまんえんぐらいですか",
+    "speaker": "リン",
+    "vi": "Ngân sách khoảng hai man yên một người phải không?"
+   },
+   {
+    "jp": "交通費も入れると、もう少しかかるかもしれません。",
+    "reading": "こうつうひも いれると、もう すこし かかるかもしれません",
+    "speaker": "ユキ",
+    "vi": "Nếu tính cả phí đi lại thì có thể tốn hơn một chút."
+   },
+   {
+    "jp": "天気予報では晴れらしいので、楽しみですね。",
+    "reading": "てんきよほうでは はれらしいので、たのしみですね",
+    "speaker": "リン",
+    "vi": "Dự báo thời tiết nói trời nắng nên đáng mong chờ nhỉ."
+   },
+   {
+    "jp": "じゃあ、今夜、宿を予約しておきます。",
+    "reading": "じゃあ、こんや、やどを よやくしておきます",
+    "speaker": "ユキ",
+    "vi": "Vậy tối nay tôi sẽ đặt chỗ ở trước nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Lên kế hoạch du lịch cuối tuần",
+  "vocab": [
+   {
+    "meaning_vi": "du lịch",
+    "reading": "りょこう",
+    "word": "旅行"
+   },
+   {
+    "meaning_vi": "suối nước nóng",
+    "reading": "おんせん",
+    "word": "温泉"
+   },
+   {
+    "meaning_vi": "chỗ trọ, nơi lưu trú",
+    "reading": "やど",
+    "word": "宿"
+   },
+   {
+    "meaning_vi": "đặt trước",
+    "reading": "よやく",
+    "word": "予約"
+   },
+   {
+    "meaning_vi": "đánh giá, danh tiếng",
+    "reading": "ひょうばん",
+    "word": "評判"
+   },
+   {
+    "meaning_vi": "nhà trọ kiểu Nhật",
+    "reading": "りょかん",
+    "word": "旅館"
+   },
+   {
+    "meaning_vi": "ngân sách",
+    "reading": "よさん",
+    "word": "予算"
+   },
+   {
+    "meaning_vi": "phí đi lại",
+    "reading": "こうつうひ",
+    "word": "交通費"
+   }
+  ]
+ },
+ {
+  "id": "kw-23",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "リンさん、毎朝走っているんですか。",
+    "reading": "リンさん、まいあさ はしっているんですか",
+    "speaker": "ユキ",
+    "vi": "Linh, sáng nào bạn cũng chạy bộ à?"
+   },
+   {
+    "jp": "はい、六時に起きて、公園を三十分走っています。",
+    "reading": "はい、ろくじに おきて、こうえんを さんじゅっぷん はしっています",
+    "speaker": "リン",
+    "vi": "Vâng, tôi dậy lúc sáu giờ và chạy quanh công viên ba mươi phút."
+   },
+   {
+    "jp": "すごいですね。私は朝起きるのが苦手です。",
+    "reading": "すごいですね。わたしは あさ おきるのが にがてです",
+    "speaker": "ユキ",
+    "vi": "Giỏi quá. Tôi thì kém khoản dậy sớm."
+   },
+   {
+    "jp": "最初は大変でしたが、今は習慣になりました。",
+    "reading": "さいしょは たいへんでしたが、いまは しゅうかんに なりました",
+    "speaker": "リン",
+    "vi": "Lúc đầu thì vất vả nhưng giờ đã thành thói quen rồi."
+   },
+   {
+    "jp": "走った後はどうしますか。",
+    "reading": "はしった あとは どうしますか",
+    "speaker": "ユキ",
+    "vi": "Chạy xong bạn làm gì?"
+   },
+   {
+    "jp": "シャワーを浴びて、朝ご飯を食べます。体が軽くなりますよ。",
+    "reading": "シャワーを あびて、あさごはんを たべます。からだが かるくなりますよ",
+    "speaker": "リン",
+    "vi": "Tôi tắm rồi ăn sáng. Người cảm thấy nhẹ nhõm hẳn."
+   },
+   {
+    "jp": "週末はほかのスポーツもしますか。",
+    "reading": "しゅうまつは ほかの スポーツも しますか",
+    "speaker": "ユキ",
+    "vi": "Cuối tuần bạn có chơi môn thể thao nào khác không?"
+   },
+   {
+    "jp": "時々友達とバドミントンをします。",
+    "reading": "ときどき ともだちと バドミントンを します",
+    "speaker": "リン",
+    "vi": "Thỉnh thoảng tôi chơi cầu lông với bạn."
+   },
+   {
+    "jp": "今度、私も一緒に走ってもいいですか。",
+    "reading": "こんど、わたしも いっしょに はしっても いいですか",
+    "speaker": "ユキ",
+    "vi": "Lần tới tôi chạy cùng có được không?"
+   },
+   {
+    "jp": "もちろんです。明日、公園の入口で会いましょう。",
+    "reading": "もちろんです。あした、こうえんの いりぐちで あいましょう",
+    "speaker": "リン",
+    "vi": "Tất nhiên rồi. Ngày mai gặp nhau ở cổng công viên nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Chạy bộ và thể thao buổi sáng",
+  "vocab": [
+   {
+    "meaning_vi": "chạy",
+    "reading": "はしる",
+    "word": "走る"
+   },
+   {
+    "meaning_vi": "thức dậy",
+    "reading": "おきる",
+    "word": "起きる"
+   },
+   {
+    "meaning_vi": "kém, không giỏi (việc gì)",
+    "reading": "にがて",
+    "word": "苦手"
+   },
+   {
+    "meaning_vi": "thói quen",
+    "reading": "しゅうかん",
+    "word": "習慣"
+   },
+   {
+    "meaning_vi": "tắm (シャワーを浴びる: tắm vòi sen)",
+    "reading": "あびる",
+    "word": "浴びる"
+   },
+   {
+    "meaning_vi": "nhẹ",
+    "reading": "かるい",
+    "word": "軽い"
+   },
+   {
+    "meaning_vi": "lối vào, cổng",
+    "reading": "いりぐち",
+    "word": "入口"
+   }
+  ]
+ },
+ {
+  "id": "kw-24",
+  "level": "N3",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "昨日見た映画、どうでしたか。",
+    "reading": "きのう みた えいが、どうでしたか",
+    "speaker": "ユキ",
+    "vi": "Bộ phim xem hôm qua thế nào?"
+   },
+   {
+    "jp": "とても感動しました。最後の場面で泣いてしまいました。",
+    "reading": "とても かんどうしました。さいごの ばめんで ないてしまいました",
+    "speaker": "リン",
+    "vi": "Rất cảm động. Tôi đã khóc ở cảnh cuối."
+   },
+   {
+    "jp": "主人公の演技が素晴らしかったですね。",
+    "reading": "しゅじんこうの えんぎが すばらしかったですね",
+    "speaker": "ユキ",
+    "vi": "Diễn xuất của nhân vật chính tuyệt vời nhỉ."
+   },
+   {
+    "jp": "ストーリーも予想と違って、最後まで飽きませんでした。",
+    "reading": "ストーリーも よそうと ちがって、さいごまで あきませんでした",
+    "speaker": "リン",
+    "vi": "Cốt truyện cũng khác với dự đoán nên xem đến cuối không chán."
+   },
+   {
+    "jp": "音楽も映画の雰囲気に合っていました。",
+    "reading": "おんがくも えいがの ふんいきに あっていました",
+    "speaker": "ユキ",
+    "vi": "Âm nhạc cũng rất hợp với bầu không khí của phim."
+   },
+   {
+    "jp": "あの監督の作品は初めて見ましたが、ファンになりました。",
+    "reading": "あの かんとくの さくひんは はじめて みましたが、ファンに なりました",
+    "speaker": "リン",
+    "vi": "Đây là lần đầu tôi xem tác phẩm của đạo diễn đó và đã trở thành fan luôn."
+   },
+   {
+    "jp": "来月、続編が公開されるらしいですよ。",
+    "reading": "らいげつ、ぞくへんが こうかいされるらしいですよ",
+    "speaker": "ユキ",
+    "vi": "Nghe nói tháng sau phần tiếp theo sẽ được công chiếu đấy."
+   },
+   {
+    "jp": "本当ですか。ぜひ一緒に見に行きましょう。",
+    "reading": "ほんとうですか。ぜひ いっしょに みに いきましょう",
+    "speaker": "リン",
+    "vi": "Thật ạ? Nhất định mình cùng đi xem nhé."
+   },
+   {
+    "jp": "チケットは早めに予約したほうがいいですね。",
+    "reading": "チケットは はやめに よやくしたほうが いいですね",
+    "speaker": "ユキ",
+    "vi": "Vé thì nên đặt sớm nhỉ."
+   },
+   {
+    "jp": "週末は混みそうですから、金曜日に予約します。",
+    "reading": "しゅうまつは こみそうですから、きんようびに よやくします",
+    "speaker": "リン",
+    "vi": "Cuối tuần có vẻ đông nên tôi sẽ đặt vào thứ Sáu."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Bàn về bộ phim vừa xem",
+  "vocab": [
+   {
+    "meaning_vi": "phim",
+    "reading": "えいが",
+    "word": "映画"
+   },
+   {
+    "meaning_vi": "cảm động",
+    "reading": "かんどう",
+    "word": "感動"
+   },
+   {
+    "meaning_vi": "cảnh, phân cảnh",
+    "reading": "ばめん",
+    "word": "場面"
+   },
+   {
+    "meaning_vi": "nhân vật chính",
+    "reading": "しゅじんこう",
+    "word": "主人公"
+   },
+   {
+    "meaning_vi": "diễn xuất",
+    "reading": "えんぎ",
+    "word": "演技"
+   },
+   {
+    "meaning_vi": "dự đoán",
+    "reading": "よそう",
+    "word": "予想"
+   },
+   {
+    "meaning_vi": "bầu không khí",
+    "reading": "ふんいき",
+    "word": "雰囲気"
+   },
+   {
+    "meaning_vi": "đạo diễn",
+    "reading": "かんとく",
+    "word": "監督"
+   }
+  ]
+ },
+ {
+  "id": "kw-25",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "今日は一緒に餃子を作りましょう。材料は買ってありますか。",
+    "reading": "きょうは いっしょに ぎょうざを つくりましょう。ざいりょうは かって ありますか",
+    "speaker": "ユキ",
+    "vi": "Hôm nay chúng mình cùng làm sủi cảo nhé. Bạn đã mua nguyên liệu chưa?"
+   },
+   {
+    "jp": "はい、豚肉とキャベツとニラを買いました。皮もあります。",
+    "reading": "はい、ぶたにくと きゃべつと にらを かいました。かわも あります",
+    "speaker": "リン",
+    "vi": "Rồi, mình mua thịt heo, bắp cải và hẹ rồi. Vỏ bánh cũng có."
+   },
+   {
+    "jp": "じゃあ、まずキャベツを細かく切ってください。",
+    "reading": "じゃあ、まず きゃべつを こまかく きって ください",
+    "speaker": "ユキ",
+    "vi": "Vậy trước tiên bạn cắt nhỏ bắp cải nhé."
+   },
+   {
+    "jp": "分かりました。ニラはどうしますか。",
+    "reading": "わかりました。にらは どう しますか",
+    "speaker": "リン",
+    "vi": "Mình hiểu rồi. Còn hẹ thì làm thế nào?"
+   },
+   {
+    "jp": "ニラも小さく切って、肉と混ぜてください。塩としょうゆも少し入れてください。",
+    "reading": "にらも ちいさく きって、にくと まぜて ください。しおと しょうゆも すこし いれて ください",
+    "speaker": "ユキ",
+    "vi": "Hẹ cũng cắt nhỏ rồi trộn với thịt nhé. Cho thêm một chút muối và nước tương nữa."
+   },
+   {
+    "jp": "混ぜ終わりました。次は包みますね。",
+    "reading": "まぜ おわりました。つぎは つつみますね",
+    "speaker": "リン",
+    "vi": "Mình trộn xong rồi. Tiếp theo là gói bánh nhỉ."
+   },
+   {
+    "jp": "皮の真ん中に具をのせて、端に水をつけてから包むときれいにできますよ。",
+    "reading": "かわの まんなかに ぐを のせて、はしに みずを つけてから つつむと きれいに できますよ",
+    "speaker": "ユキ",
+    "vi": "Đặt nhân vào giữa vỏ, thấm nước vào mép rồi gói thì sẽ đẹp đấy."
+   },
+   {
+    "jp": "あ、破れてしまいました。もう一度やってみます。",
+    "reading": "あ、やぶれて しまいました。もう いちど やって みます",
+    "speaker": "リン",
+    "vi": "Ôi, bị rách mất rồi. Mình thử lại lần nữa."
+   },
+   {
+    "jp": "大丈夫ですよ。具を入れすぎないほうがいいです。",
+    "reading": "だいじょうぶですよ。ぐを いれ すぎない ほうが いいです",
+    "speaker": "ユキ",
+    "vi": "Không sao đâu. Đừng cho quá nhiều nhân thì tốt hơn."
+   },
+   {
+    "jp": "できました。フライパンで焼きましょうか。",
+    "reading": "できました。ふらいぱんで やきましょうか",
+    "speaker": "リン",
+    "vi": "Xong rồi. Mình chiên bằng chảo nhé?"
+   },
+   {
+    "jp": "はい。少し油を入れて、焼き色がついたら水を入れて蒸してください。",
+    "reading": "はい。すこし あぶらを いれて、やきいろが ついたら みずを いれて むして ください",
+    "speaker": "ユキ",
+    "vi": "Ừ. Cho một ít dầu, khi mặt dưới vàng rồi thì cho nước vào hấp nhé."
+   },
+   {
+    "jp": "いい匂いがします。いただきます！とてもおいしいです。",
+    "reading": "いい においが します。いただきます！とても おいしいです",
+    "speaker": "リン",
+    "vi": "Thơm quá. Mình ăn nhé! Ngon lắm."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Nấu ăn cùng bạn",
+  "vocab": [
+   {
+    "meaning_vi": "nguyên liệu",
+    "reading": "ざいりょう",
+    "word": "材料"
+   },
+   {
+    "meaning_vi": "thịt heo",
+    "reading": "ぶたにく",
+    "word": "豚肉"
+   },
+   {
+    "meaning_vi": "cắt nhỏ, thái nhỏ",
+    "reading": "こまかくきる",
+    "word": "細かく切る"
+   },
+   {
+    "meaning_vi": "trộn",
+    "reading": "まぜる",
+    "word": "混ぜる"
+   },
+   {
+    "meaning_vi": "gói, bọc",
+    "reading": "つつむ",
+    "word": "包む"
+   },
+   {
+    "meaning_vi": "bị rách",
+    "reading": "やぶれる",
+    "word": "破れる"
+   },
+   {
+    "meaning_vi": "hấp",
+    "reading": "むす",
+    "word": "蒸す"
+   }
+  ]
+ },
+ {
+  "id": "kw-26",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "いらっしゃいませ。どんな携帯電話をお探しですか。",
+    "reading": "いらっしゃいませ。どんな けいたいでんわを おさがしですか",
+    "speaker": "店員",
+    "vi": "Xin chào quý khách. Anh/chị đang tìm điện thoại như thế nào ạ?"
+   },
+   {
+    "jp": "今の携帯は電池がすぐなくなるので、新しいのがほしいです。",
+    "reading": "いまの けいたいは でんちが すぐ なくなるので、あたらしいのが ほしいです",
+    "speaker": "客",
+    "vi": "Điện thoại hiện tại của tôi mau hết pin nên tôi muốn mua cái mới."
+   },
+   {
+    "jp": "こちらは電池が長く持ちますし、カメラもきれいですよ。",
+    "reading": "こちらは でんちが ながく もちますし、かめらも きれいですよ",
+    "speaker": "店員",
+    "vi": "Mẫu này pin dùng được lâu, máy ảnh cũng đẹp ạ."
+   },
+   {
+    "jp": "値段はいくらですか。",
+    "reading": "ねだんは いくらですか",
+    "speaker": "客",
+    "vi": "Giá bao nhiêu vậy?"
+   },
+   {
+    "jp": "九万八千円です。分割でも払えます。",
+    "reading": "きゅうまん はっせんえんです。ぶんかつでも はらえます",
+    "speaker": "店員",
+    "vi": "98.000 yên ạ. Anh/chị cũng có thể trả góp."
+   },
+   {
+    "jp": "分割だと、月にいくらぐらいですか。",
+    "reading": "ぶんかつだと、つきに いくらぐらいですか",
+    "speaker": "客",
+    "vi": "Nếu trả góp thì mỗi tháng khoảng bao nhiêu?"
+   },
+   {
+    "jp": "二年間で、月々四千円ぐらいです。",
+    "reading": "にねんかんで、つきづき よんせんえんぐらいです",
+    "speaker": "店員",
+    "vi": "Trong 2 năm, mỗi tháng khoảng 4.000 yên ạ."
+   },
+   {
+    "jp": "色はほかにありますか。黒がいいです。",
+    "reading": "いろは ほかに ありますか。くろが いいです",
+    "speaker": "客",
+    "vi": "Màu khác có không? Tôi thích màu đen."
+   },
+   {
+    "jp": "はい、黒も在庫があります。画面の大きさはこれで大丈夫ですか。",
+    "reading": "はい、くろも ざいこが あります。がめんの おおきさは これで だいじょうぶですか",
+    "speaker": "店員",
+    "vi": "Vâng, màu đen cũng còn hàng. Kích thước màn hình này có ổn không ạ?"
+   },
+   {
+    "jp": "はい、ちょうどいいです。これにします。",
+    "reading": "はい、ちょうど いいです。これに します",
+    "speaker": "客",
+    "vi": "Vâng, vừa đẹp. Tôi lấy cái này."
+   },
+   {
+    "jp": "ありがとうございます。データの移行もお手伝いしますね。",
+    "reading": "ありがとうございます。でーたの いこうも おてつだい しますね",
+    "speaker": "店員",
+    "vi": "Cảm ơn anh/chị. Tôi sẽ hỗ trợ chuyển dữ liệu luôn ạ."
+   },
+   {
+    "jp": "助かります。よろしくお願いします。",
+    "reading": "たすかります。よろしく おねがいします",
+    "speaker": "客",
+    "vi": "Vậy thì đỡ quá. Nhờ bạn giúp nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Mua điện thoại mới",
+  "vocab": [
+   {
+    "meaning_vi": "điện thoại di động",
+    "reading": "けいたいでんわ",
+    "word": "携帯電話"
+   },
+   {
+    "meaning_vi": "pin",
+    "reading": "でんち",
+    "word": "電池"
+   },
+   {
+    "meaning_vi": "giá cả",
+    "reading": "ねだん",
+    "word": "値段"
+   },
+   {
+    "meaning_vi": "trả góp, chia nhỏ",
+    "reading": "ぶんかつ",
+    "word": "分割"
+   },
+   {
+    "meaning_vi": "hàng tồn kho, còn hàng",
+    "reading": "ざいこ",
+    "word": "在庫"
+   },
+   {
+    "meaning_vi": "màn hình",
+    "reading": "がめん",
+    "word": "画面"
+   },
+   {
+    "meaning_vi": "chuyển (dữ liệu)",
+    "reading": "いこう",
+    "word": "移行"
+   }
+  ]
+ },
+ {
+  "id": "kw-27",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、自転車のタイヤがパンクしてしまいました。直せますか。",
+    "reading": "すみません、じてんしゃの たいやが ぱんくして しまいました。なおせますか",
+    "speaker": "客",
+    "vi": "Xin lỗi, lốp xe đạp của tôi bị thủng rồi. Có sửa được không ạ?"
+   },
+   {
+    "jp": "はい、見せてください。あ、釘が刺さっていますね。",
+    "reading": "はい、みせて ください。あ、くぎが ささって いますね",
+    "speaker": "店員",
+    "vi": "Vâng, cho tôi xem nhé. À, có đinh cắm vào rồi."
+   },
+   {
+    "jp": "修理にどのぐらい時間がかかりますか。",
+    "reading": "しゅうりに どのぐらい じかんが かかりますか",
+    "speaker": "客",
+    "vi": "Sửa mất khoảng bao lâu ạ?"
+   },
+   {
+    "jp": "三十分ぐらいです。値段は千五百円です。",
+    "reading": "さんじゅっぷんぐらいです。ねだんは せん ごひゃくえんです",
+    "speaker": "店員",
+    "vi": "Khoảng 30 phút ạ. Giá là 1.500 yên."
+   },
+   {
+    "jp": "お願いします。ブレーキも少し弱い気がします。",
+    "reading": "おねがいします。ぶれーきも すこし よわい きが します",
+    "speaker": "客",
+    "vi": "Nhờ bạn sửa nhé. Phanh cũng hơi yếu thì phải."
+   },
+   {
+    "jp": "分かりました。ブレーキも一緒に見ておきます。",
+    "reading": "わかりました。ぶれーきも いっしょに みて おきます",
+    "speaker": "店員",
+    "vi": "Tôi hiểu rồi. Tôi sẽ kiểm tra phanh luôn."
+   },
+   {
+    "jp": "ありがとうございます。終わったら電話をもらえますか。",
+    "reading": "ありがとうございます。おわったら でんわを もらえますか",
+    "speaker": "客",
+    "vi": "Cảm ơn bạn. Xong rồi bạn gọi điện cho tôi được không?"
+   },
+   {
+    "jp": "はい。お名前と電話番号を教えてください。",
+    "reading": "はい。おなまえと でんわばんごうを おしえて ください",
+    "speaker": "店員",
+    "vi": "Vâng. Anh/chị cho tôi biết tên và số điện thoại ạ."
+   },
+   {
+    "jp": "リンです。番号は090-1234-5678です。",
+    "reading": "りんです。ばんごうは ぜろきゅうぜろ いちにさんよん ごろくななはちです",
+    "speaker": "客",
+    "vi": "Tôi là Linh. Số là 090-1234-5678."
+   },
+   {
+    "jp": "ありがとうございます。では、三十分後にお電話します。",
+    "reading": "ありがとうございます。では、さんじゅっぷんごに おでんわ します",
+    "speaker": "店員",
+    "vi": "Cảm ơn anh/chị. Vậy 30 phút nữa tôi sẽ gọi điện ạ."
+   },
+   {
+    "jp": "よろしくお願いします。",
+    "reading": "よろしく おねがいします",
+    "speaker": "客",
+    "vi": "Nhờ bạn nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Sửa xe đạp ở tiệm",
+  "vocab": [
+   {
+    "meaning_vi": "xe đạp",
+    "reading": "じてんしゃ",
+    "word": "自転車"
+   },
+   {
+    "meaning_vi": "bị thủng lốp",
+    "reading": "ぱんくする",
+    "word": "パンクする"
+   },
+   {
+    "meaning_vi": "sửa",
+    "reading": "なおす",
+    "word": "直す"
+   },
+   {
+    "meaning_vi": "đinh",
+    "reading": "くぎ",
+    "word": "釘"
+   },
+   {
+    "meaning_vi": "sửa chữa",
+    "reading": "しゅうり",
+    "word": "修理"
+   },
+   {
+    "meaning_vi": "phanh",
+    "reading": "ぶれーき",
+    "word": "ブレーキ"
+   },
+   {
+    "meaning_vi": "số điện thoại",
+    "reading": "でんわばんごう",
+    "word": "電話番号"
+   }
+  ]
+ },
+ {
+  "id": "kw-28",
+  "level": "N5",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、本を借りたいです。",
+    "reading": "すみません、ほんを かりたいです",
+    "speaker": "リン",
+    "vi": "Xin lỗi, tôi muốn mượn sách ạ."
+   },
+   {
+    "jp": "はい。カードはありますか。",
+    "reading": "はい。かーどは ありますか",
+    "speaker": "図書館員",
+    "vi": "Vâng. Bạn có thẻ không ạ?"
+   },
+   {
+    "jp": "いいえ、ありません。",
+    "reading": "いいえ、ありません",
+    "speaker": "リン",
+    "vi": "Không, tôi chưa có."
+   },
+   {
+    "jp": "では、ここに名前と住所を書いてください。",
+    "reading": "では、ここに なまえと じゅうしょを かいて ください",
+    "speaker": "図書館員",
+    "vi": "Vậy bạn viết tên và địa chỉ vào đây nhé."
+   },
+   {
+    "jp": "はい、書きました。",
+    "reading": "はい、かきました",
+    "speaker": "リン",
+    "vi": "Vâng, tôi viết xong rồi."
+   },
+   {
+    "jp": "ありがとうございます。カードを作りました。どの本を借りますか。",
+    "reading": "ありがとうございます。かーどを つくりました。どの ほんを かりますか",
+    "speaker": "図書館員",
+    "vi": "Cảm ơn bạn. Tôi làm thẻ xong rồi. Bạn mượn sách nào ạ?"
+   },
+   {
+    "jp": "日本語の本です。これを借りたいです。",
+    "reading": "にほんごの ほんです。これを かりたいです",
+    "speaker": "リン",
+    "vi": "Sách tiếng Nhật ạ. Tôi muốn mượn cuốn này."
+   },
+   {
+    "jp": "はい。二週間借りることができます。",
+    "reading": "はい。にしゅうかん かりる ことが できます",
+    "speaker": "図書館員",
+    "vi": "Vâng. Bạn có thể mượn trong hai tuần."
+   },
+   {
+    "jp": "返す日はいつですか。",
+    "reading": "かえす ひは いつですか",
+    "speaker": "リン",
+    "vi": "Ngày trả là khi nào ạ?"
+   },
+   {
+    "jp": "来週の金曜日です。忘れないでくださいね。",
+    "reading": "らいしゅうの きんようびです。わすれないで くださいね",
+    "speaker": "図書館員",
+    "vi": "Thứ Sáu tuần sau ạ. Đừng quên nhé."
+   },
+   {
+    "jp": "分かりました。ありがとうございました。",
+    "reading": "わかりました。ありがとうございました",
+    "speaker": "リン",
+    "vi": "Tôi hiểu rồi. Cảm ơn bạn nhiều."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Mượn sách ở thư viện",
+  "vocab": [
+   {
+    "meaning_vi": "sách",
+    "reading": "ほん",
+    "word": "本"
+   },
+   {
+    "meaning_vi": "mượn",
+    "reading": "かりる",
+    "word": "借りる"
+   },
+   {
+    "meaning_vi": "thẻ",
+    "reading": "かーど",
+    "word": "カード"
+   },
+   {
+    "meaning_vi": "địa chỉ",
+    "reading": "じゅうしょ",
+    "word": "住所"
+   },
+   {
+    "meaning_vi": "trả lại",
+    "reading": "かえす",
+    "word": "返す"
+   },
+   {
+    "meaning_vi": "quên",
+    "reading": "わすれる",
+    "word": "忘れる"
+   }
+  ]
+ },
+ {
+  "id": "kw-29",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "今週の土曜日に夏祭りがあります。一緒に行きませんか。",
+    "reading": "こんしゅうの どようびに なつまつりが あります。いっしょに いきませんか",
+    "speaker": "ケン",
+    "vi": "Thứ Bảy tuần này có lễ hội mùa hè. Bạn đi cùng mình không?"
+   },
+   {
+    "jp": "いいですね。何時から始まりますか。",
+    "reading": "いいですね。なんじから はじまりますか",
+    "speaker": "アン",
+    "vi": "Hay đấy. Mấy giờ bắt đầu vậy?"
+   },
+   {
+    "jp": "夕方六時からです。花火も上がりますよ。",
+    "reading": "ゆうがた ろくじからです。はなびも あがりますよ",
+    "speaker": "ケン",
+    "vi": "Từ 6 giờ chiều. Còn có pháo hoa nữa đấy."
+   },
+   {
+    "jp": "楽しみです。浴衣を着て行ってもいいですか。",
+    "reading": "たのしみです。ゆかたを きて いっても いいですか",
+    "speaker": "アン",
+    "vi": "Mình mong chờ quá. Mình mặc yukata đi được không?"
+   },
+   {
+    "jp": "もちろん。祭りでは屋台もたくさん出ます。",
+    "reading": "もちろん。まつりでは やたいも たくさん でます",
+    "speaker": "ケン",
+    "vi": "Tất nhiên rồi. Ở lễ hội còn có nhiều quầy hàng nữa."
+   },
+   {
+    "jp": "何が食べられますか。",
+    "reading": "なにが たべられますか",
+    "speaker": "アン",
+    "vi": "Ăn được những món gì vậy?"
+   },
+   {
+    "jp": "たこ焼きや焼きそば、かき氷などがあります。",
+    "reading": "たこやきや やきそば、かきごおりなどが あります",
+    "speaker": "ケン",
+    "vi": "Có takoyaki, mì xào, đá bào..."
+   },
+   {
+    "jp": "かき氷を食べたいです。待ち合わせはどこにしますか。",
+    "reading": "かきごおりを たべたいです。まちあわせは どこに しますか",
+    "speaker": "アン",
+    "vi": "Mình muốn ăn đá bào. Mình hẹn gặp ở đâu?"
+   },
+   {
+    "jp": "駅の改札の前に五時半に集まりましょう。人が多いので気をつけてください。",
+    "reading": "えきの かいさつの まえに ごじはんに あつまりましょう。ひとが おおいので きを つけて ください",
+    "speaker": "ケン",
+    "vi": "Mình tập trung trước cổng soát vé của ga lúc 5 giờ rưỡi nhé. Đông người nên bạn cẩn thận."
+   },
+   {
+    "jp": "分かりました。遅れないようにします。",
+    "reading": "わかりました。おくれないように します",
+    "speaker": "アン",
+    "vi": "Mình hiểu rồi. Mình sẽ cố không đến muộn."
+   },
+   {
+    "jp": "雨が降ったら中止になるので、天気も見ておいてください。",
+    "reading": "あめが ふったら ちゅうしに なるので、てんきも みて おいて ください",
+    "speaker": "ケン",
+    "vi": "Nếu mưa thì sẽ bị hủy nên bạn xem thời tiết trước nhé."
+   },
+   {
+    "jp": "晴れるといいですね。土曜日に会いましょう。",
+    "reading": "はれると いいですね。どようびに あいましょう",
+    "speaker": "アン",
+    "vi": "Mong là trời nắng. Hẹn gặp thứ Bảy nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Đi lễ hội mùa hè",
+  "vocab": [
+   {
+    "meaning_vi": "lễ hội mùa hè",
+    "reading": "なつまつり",
+    "word": "夏祭り"
+   },
+   {
+    "meaning_vi": "pháo hoa",
+    "reading": "はなび",
+    "word": "花火"
+   },
+   {
+    "meaning_vi": "yukata (kimono mùa hè)",
+    "reading": "ゆかた",
+    "word": "浴衣"
+   },
+   {
+    "meaning_vi": "quầy hàng, gian hàng",
+    "reading": "やたい",
+    "word": "屋台"
+   },
+   {
+    "meaning_vi": "đá bào",
+    "reading": "かきごおり",
+    "word": "かき氷"
+   },
+   {
+    "meaning_vi": "hẹn gặp",
+    "reading": "まちあわせ",
+    "word": "待ち合わせ"
+   },
+   {
+    "meaning_vi": "hủy bỏ",
+    "reading": "ちゅうし",
+    "word": "中止"
+   }
+  ]
+ },
+ {
+  "id": "kw-30",
+  "level": "N5",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、このシャツをお願いします。",
+    "reading": "すみません、この しゃつを おねがいします",
+    "speaker": "客",
+    "vi": "Xin lỗi, nhờ bạn giặt chiếc áo sơ mi này ạ."
+   },
+   {
+    "jp": "はい。クリーニングですね。",
+    "reading": "はい。くりーにんぐですね",
+    "speaker": "店員",
+    "vi": "Vâng. Giặt khô phải không ạ?"
+   },
+   {
+    "jp": "はい。いつできますか。",
+    "reading": "はい。いつ できますか",
+    "speaker": "客",
+    "vi": "Vâng. Khi nào xong ạ?"
+   },
+   {
+    "jp": "明日の夕方です。",
+    "reading": "あしたの ゆうがたです",
+    "speaker": "店員",
+    "vi": "Chiều mai ạ."
+   },
+   {
+    "jp": "いくらですか。",
+    "reading": "いくらですか",
+    "speaker": "客",
+    "vi": "Bao nhiêu tiền ạ?"
+   },
+   {
+    "jp": "五百円です。",
+    "reading": "ごひゃくえんです",
+    "speaker": "店員",
+    "vi": "500 yên ạ."
+   },
+   {
+    "jp": "はい。今日払いますか。",
+    "reading": "はい。きょう はらいますか",
+    "speaker": "客",
+    "vi": "Vâng. Tôi trả hôm nay luôn ạ?"
+   },
+   {
+    "jp": "受け取る時に払ってください。",
+    "reading": "うけとる ときに はらって ください",
+    "speaker": "店員",
+    "vi": "Khi nhận đồ bạn trả nhé."
+   },
+   {
+    "jp": "分かりました。ズボンもお願いします。",
+    "reading": "わかりました。ずぼんも おねがいします",
+    "speaker": "客",
+    "vi": "Tôi hiểu rồi. Quần cũng nhờ bạn luôn."
+   },
+   {
+    "jp": "はい。全部で千円です。この紙を持ってきてください。",
+    "reading": "はい。ぜんぶで せんえんです。この かみを もって きて ください",
+    "speaker": "店員",
+    "vi": "Vâng. Tất cả 1.000 yên ạ. Bạn mang tờ giấy này đến nhé."
+   },
+   {
+    "jp": "ありがとうございます。",
+    "reading": "ありがとうございます",
+    "speaker": "客",
+    "vi": "Cảm ơn bạn."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Ở tiệm giặt ủi",
+  "vocab": [
+   {
+    "meaning_vi": "áo sơ mi",
+    "reading": "しゃつ",
+    "word": "シャツ"
+   },
+   {
+    "meaning_vi": "giặt khô, giặt ủi",
+    "reading": "くりーにんぐ",
+    "word": "クリーニング"
+   },
+   {
+    "meaning_vi": "chiều tối",
+    "reading": "ゆうがた",
+    "word": "夕方"
+   },
+   {
+    "meaning_vi": "trả tiền",
+    "reading": "はらう",
+    "word": "払う"
+   },
+   {
+    "meaning_vi": "nhận (đồ)",
+    "reading": "うけとる",
+    "word": "受け取る"
+   },
+   {
+    "meaning_vi": "quần dài",
+    "reading": "ずぼん",
+    "word": "ズボン"
+   }
+  ]
+ },
+ {
+  "id": "kw-31",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、日本語のクラスについて聞きたいんですが。",
+    "reading": "すみません、にほんごの くらすに ついて ききたいんですが",
+    "speaker": "学生",
+    "vi": "Xin lỗi, tôi muốn hỏi về lớp tiếng Nhật ạ."
+   },
+   {
+    "jp": "はい。どのレベルのクラスですか。",
+    "reading": "はい。どの れべるの くらすですか",
+    "speaker": "受付",
+    "vi": "Vâng. Anh/chị hỏi lớp trình độ nào ạ?"
+   },
+   {
+    "jp": "N4のクラスです。来月から始めたいです。",
+    "reading": "えぬよんの くらすです。らいげつから はじめたいです",
+    "speaker": "学生",
+    "vi": "Lớp N4 ạ. Tôi muốn bắt đầu từ tháng sau."
+   },
+   {
+    "jp": "N4は火曜日と木曜日の夜、七時から八時半までです。",
+    "reading": "えぬよんは かようびと もくようびの よる、しちじから はちじはんまでです",
+    "speaker": "受付",
+    "vi": "Lớp N4 học tối thứ Ba và thứ Năm, từ 7 giờ đến 8 giờ rưỡi."
+   },
+   {
+    "jp": "週末のクラスはありませんか。平日は仕事で忙しいんです。",
+    "reading": "しゅうまつの くらすは ありませんか。へいじつは しごとで いそがしいんです",
+    "speaker": "学生",
+    "vi": "Có lớp cuối tuần không ạ? Ngày thường tôi bận công việc."
+   },
+   {
+    "jp": "土曜日の午前中にもあります。九時から十二時までです。",
+    "reading": "どようびの ごぜんちゅうにも あります。くじから じゅうにじまでです",
+    "speaker": "受付",
+    "vi": "Sáng thứ Bảy cũng có ạ. Từ 9 giờ đến 12 giờ."
+   },
+   {
+    "jp": "土曜日がいいです。授業料はいくらですか。",
+    "reading": "どようびが いいです。じゅぎょうりょうは いくらですか",
+    "speaker": "学生",
+    "vi": "Thứ Bảy thì tốt ạ. Học phí bao nhiêu vậy?"
+   },
+   {
+    "jp": "一か月で八千円です。テキスト代は別です。",
+    "reading": "いっかげつで はっせんえんです。てきすとだいは べつです",
+    "speaker": "受付",
+    "vi": "8.000 yên một tháng ạ. Tiền giáo trình tính riêng."
+   },
+   {
+    "jp": "体験授業を受けることはできますか。",
+    "reading": "たいけん じゅぎょうを うける ことは できますか",
+    "speaker": "学生",
+    "vi": "Tôi có thể học thử được không ạ?"
+   },
+   {
+    "jp": "はい、一回無料です。今週の土曜日はいかがですか。",
+    "reading": "はい、いっかい むりょうです。こんしゅうの どようびは いかがですか",
+    "speaker": "受付",
+    "vi": "Vâng, được học thử một buổi miễn phí. Thứ Bảy tuần này được không ạ?"
+   },
+   {
+    "jp": "お願いします。何を持って行けばいいですか。",
+    "reading": "おねがいします。なにを もって いけば いいですか",
+    "speaker": "学生",
+    "vi": "Nhờ bạn đăng ký giúp. Tôi cần mang theo gì ạ?"
+   },
+   {
+    "jp": "筆記用具だけ大丈夫です。申込書は当日書いてください。",
+    "reading": "ひっき ようぐだけ だいじょうぶです。もうしこみしょは とうじつ かいて ください",
+    "speaker": "受付",
+    "vi": "Chỉ cần đồ dùng viết là được ạ. Đơn đăng ký bạn viết vào hôm đó nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Hỏi lịch học lớp tiếng Nhật",
+  "vocab": [
+   {
+    "meaning_vi": "lớp học",
+    "reading": "くらす",
+    "word": "クラス"
+   },
+   {
+    "meaning_vi": "trình độ, cấp độ",
+    "reading": "れべる",
+    "word": "レベル"
+   },
+   {
+    "meaning_vi": "cuối tuần",
+    "reading": "しゅうまつ",
+    "word": "週末"
+   },
+   {
+    "meaning_vi": "ngày thường",
+    "reading": "へいじつ",
+    "word": "平日"
+   },
+   {
+    "meaning_vi": "học phí",
+    "reading": "じゅぎょうりょう",
+    "word": "授業料"
+   },
+   {
+    "meaning_vi": "buổi học thử",
+    "reading": "たいけんじゅぎょう",
+    "word": "体験授業"
+   },
+   {
+    "meaning_vi": "miễn phí",
+    "reading": "むりょう",
+    "word": "無料"
+   },
+   {
+    "meaning_vi": "đơn đăng ký",
+    "reading": "もうしこみしょ",
+    "word": "申込書"
+   }
+  ]
+ },
+ {
+  "id": "kw-32",
+  "level": "N3",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "先生、昨日から右の奥歯がずきずき痛くて、夜も眠れませんでした。",
+    "reading": "せんせい、きのうから みぎの おくばが ずきずき いたくて、よるも ねむれませんでした",
+    "speaker": "患者",
+    "vi": "Bác sĩ ơi, từ hôm qua răng hàm bên phải của em đau nhức nên đêm cũng không ngủ được."
+   },
+   {
+    "jp": "そうですか。冷たいものを飲んだときも痛みますか。",
+    "reading": "そうですか。つめたい ものを のんだ ときも いたみますか",
+    "speaker": "歯医者",
+    "vi": "Vậy à. Khi uống đồ lạnh cũng đau phải không?"
+   },
+   {
+    "jp": "はい、しみるような感じがします。熱いものは大丈夫です。",
+    "reading": "はい、しみるような かんじが します。あつい ものは だいじょうぶです",
+    "speaker": "患者",
+    "vi": "Vâng, có cảm giác ê buốt. Đồ nóng thì không sao."
+   },
+   {
+    "jp": "口を大きく開けてください。ああ、虫歯がかなり進んでいますね。",
+    "reading": "くちを おおきく あけて ください。ああ、むしばが かなり すすんで いますね",
+    "speaker": "歯医者",
+    "vi": "Em mở miệng to ra nhé. À, sâu răng đã khá nặng rồi."
+   },
+   {
+    "jp": "神経まで行ってしまっていますか。",
+    "reading": "しんけいまで いって しまって いますか",
+    "speaker": "患者",
+    "vi": "Nó đã ăn tới tủy chưa ạ?"
+   },
+   {
+    "jp": "レントゲンを撮って確認しましょう。痛みが強いようなので、まず麻酔をします。",
+    "reading": "れんとげんを とって かくにん しましょう。いたみが つよいようなので、まず ますいを します",
+    "speaker": "歯医者",
+    "vi": "Mình chụp X-quang để kiểm tra nhé. Có vẻ đau nhiều nên trước tiên bác sĩ sẽ gây tê."
+   },
+   {
+    "jp": "麻酔の注射は痛いですか。少し怖いです。",
+    "reading": "ますいの ちゅうしゃは いたいですか。すこし こわいです",
+    "speaker": "患者",
+    "vi": "Tiêm gây tê có đau không ạ? Em hơi sợ."
+   },
+   {
+    "jp": "ちくっとする程度です。治療中に痛くなったら、手を上げて知らせてください。",
+    "reading": "ちくっと する ていどです。ちりょうちゅうに いたく なったら、てを あげて しらせて ください",
+    "speaker": "歯医者",
+    "vi": "Chỉ nhói một chút thôi. Nếu trong lúc điều trị bị đau, em giơ tay lên báo nhé."
+   },
+   {
+    "jp": "分かりました。今日で治療は終わりますか。",
+    "reading": "わかりました。きょうで ちりょうは おわりますか",
+    "speaker": "患者",
+    "vi": "Em hiểu rồi. Hôm nay điều trị có xong không ạ?"
+   },
+   {
+    "jp": "今日は虫歯の部分を削って薬を入れます。詰め物は次回にしましょう。",
+    "reading": "きょうは むしばの ぶぶんを けずって くすりを いれます。つめものは じかいに しましょう",
+    "speaker": "歯医者",
+    "vi": "Hôm nay bác sĩ sẽ khoan phần sâu và đặt thuốc. Hàn răng sẽ để lần sau."
+   },
+   {
+    "jp": "次はいつ来ればいいですか。",
+    "reading": "つぎは いつ くれば いいですか",
+    "speaker": "患者",
+    "vi": "Lần sau em đến khi nào thì được ạ?"
+   },
+   {
+    "jp": "一週間後に来てください。それまでは反対側で噛むようにしてください。",
+    "reading": "いっしゅうかんごに きて ください。それまでは はんたいがわで かむように して ください",
+    "speaker": "歯医者",
+    "vi": "Một tuần nữa em đến nhé. Cho đến lúc đó hãy nhai bằng phía bên kia."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Khám răng ở nha khoa",
+  "vocab": [
+   {
+    "meaning_vi": "răng hàm",
+    "reading": "おくば",
+    "word": "奥歯"
+   },
+   {
+    "meaning_vi": "ê buốt, thấm đau",
+    "reading": "しみる",
+    "word": "しみる"
+   },
+   {
+    "meaning_vi": "sâu răng",
+    "reading": "むしば",
+    "word": "虫歯"
+   },
+   {
+    "meaning_vi": "tủy răng, thần kinh",
+    "reading": "しんけい",
+    "word": "神経"
+   },
+   {
+    "meaning_vi": "gây tê, thuốc tê",
+    "reading": "ますい",
+    "word": "麻酔"
+   },
+   {
+    "meaning_vi": "điều trị",
+    "reading": "ちりょう",
+    "word": "治療"
+   },
+   {
+    "meaning_vi": "khoan, mài bỏ",
+    "reading": "けずる",
+    "word": "削る"
+   },
+   {
+    "meaning_vi": "nhai, cắn",
+    "reading": "かむ",
+    "word": "噛む"
+   }
+  ]
+ },
+ {
+  "id": "kw-33",
+  "level": "N4",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、ジムに入会したいんですが、料金を教えてください。",
+    "reading": "すみません、じむに にゅうかい したいんですが、りょうきんを おしえて ください",
+    "speaker": "客",
+    "vi": "Xin lỗi, tôi muốn đăng ký vào phòng gym, bạn cho tôi biết giá với ạ."
+   },
+   {
+    "jp": "はい。月額七千円で、入会金は三千円です。",
+    "reading": "はい。げつがく ななせんえんで、にゅうかいきんは さんぜんえんです",
+    "speaker": "スタッフ",
+    "vi": "Vâng. Phí tháng là 7.000 yên, phí đăng ký là 3.000 yên ạ."
+   },
+   {
+    "jp": "何時から何時まで使えますか。",
+    "reading": "なんじから なんじまで つかえますか",
+    "speaker": "客",
+    "vi": "Dùng được từ mấy giờ đến mấy giờ ạ?"
+   },
+   {
+    "jp": "朝六時から夜十一時までです。年中無休です。",
+    "reading": "あさ ろくじから よる じゅういちじまでです。ねんじゅう むきゅうです",
+    "speaker": "スタッフ",
+    "vi": "Từ 6 giờ sáng đến 11 giờ đêm ạ. Mở cửa quanh năm."
+   },
+   {
+    "jp": "シャワーも使えますか。",
+    "reading": "しゃわーも つかえますか",
+    "speaker": "客",
+    "vi": "Có dùng được phòng tắm không ạ?"
+   },
+   {
+    "jp": "はい、無料で使えます。タオルは持ってきてください。",
+    "reading": "はい、むりょうで つかえます。たおるは もって きて ください",
+    "speaker": "スタッフ",
+    "vi": "Vâng, dùng miễn phí ạ. Bạn mang theo khăn nhé."
+   },
+   {
+    "jp": "初心者なんですが、トレーナーに相談できますか。",
+    "reading": "しょしんしゃなんですが、とれーなーに そうだん できますか",
+    "speaker": "客",
+    "vi": "Tôi là người mới, tôi có thể hỏi huấn luyện viên được không ạ?"
+   },
+   {
+    "jp": "もちろんです。最初の日に体の測り方や機械の使い方を説明します。",
+    "reading": "もちろんです。さいしょの ひに からだの はかりかたや きかいの つかいかたを せつめい します",
+    "speaker": "スタッフ",
+    "vi": "Tất nhiên ạ. Ngày đầu tiên chúng tôi sẽ hướng dẫn cách đo cơ thể và cách dùng máy."
+   },
+   {
+    "jp": "見学はできますか。",
+    "reading": "けんがくは できますか",
+    "speaker": "客",
+    "vi": "Tôi tham quan được không ạ?"
+   },
+   {
+    "jp": "はい、今からご案内します。こちらへどうぞ。",
+    "reading": "はい、いまから ごあんない します。こちらへ どうぞ",
+    "speaker": "スタッフ",
+    "vi": "Vâng, tôi sẽ hướng dẫn ngay bây giờ. Mời anh/chị đi lối này."
+   },
+   {
+    "jp": "ありがとうございます。入会の手続きも今日できますか。",
+    "reading": "ありがとうございます。にゅうかいの てつづきも きょう できますか",
+    "speaker": "客",
+    "vi": "Cảm ơn bạn. Thủ tục đăng ký hôm nay làm luôn được không ạ?"
+   },
+   {
+    "jp": "はい。身分証明書と銀行のカードを持ってきていただければ大丈夫です。",
+    "reading": "はい。みぶん しょうめいしょと ぎんこうの かーどを もって きて いただければ だいじょうぶです",
+    "speaker": "スタッフ",
+    "vi": "Vâng. Nếu anh/chị mang giấy tờ tùy thân và thẻ ngân hàng thì được ạ."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Đăng ký phòng tập gym",
+  "vocab": [
+   {
+    "meaning_vi": "phòng tập gym",
+    "reading": "じむ",
+    "word": "ジム"
+   },
+   {
+    "meaning_vi": "đăng ký thành viên, gia nhập",
+    "reading": "にゅうかい",
+    "word": "入会"
+   },
+   {
+    "meaning_vi": "phí, giá tiền",
+    "reading": "りょうきん",
+    "word": "料金"
+   },
+   {
+    "meaning_vi": "phí tháng",
+    "reading": "げつがく",
+    "word": "月額"
+   },
+   {
+    "meaning_vi": "mở quanh năm không nghỉ",
+    "reading": "ねんじゅうむきゅう",
+    "word": "年中無休"
+   },
+   {
+    "meaning_vi": "người mới bắt đầu",
+    "reading": "しょしんしゃ",
+    "word": "初心者"
+   },
+   {
+    "meaning_vi": "tham quan",
+    "reading": "けんがく",
+    "word": "見学"
+   },
+   {
+    "meaning_vi": "thủ tục",
+    "reading": "てつづき",
+    "word": "手続き"
+   }
+  ]
+ },
+ {
+  "id": "kw-34",
+  "level": "N5",
+  "license": "tự soạn",
+  "lines": [
+   {
+    "jp": "すみません、自転車を借りたいです。",
+    "reading": "すみません、じてんしゃを かりたいです",
+    "speaker": "客",
+    "vi": "Xin lỗi, tôi muốn thuê xe đạp ạ."
+   },
+   {
+    "jp": "はい。何時間借りますか。",
+    "reading": "はい。なんじかん かりますか",
+    "speaker": "店員",
+    "vi": "Vâng. Anh/chị thuê mấy tiếng ạ?"
+   },
+   {
+    "jp": "三時間ぐらいです。",
+    "reading": "さんじかんぐらいです",
+    "speaker": "客",
+    "vi": "Khoảng ba tiếng ạ."
+   },
+   {
+    "jp": "一時間五百円です。三時間で千五百円です。",
+    "reading": "いちじかん ごひゃくえんです。さんじかんで せん ごひゃくえんです",
+    "speaker": "店員",
+    "vi": "Một tiếng 500 yên ạ. Ba tiếng là 1.500 yên."
+   },
+   {
+    "jp": "ヘルメットも借りることができますか。",
+    "reading": "へるめっとも かりる ことが できますか",
+    "speaker": "客",
+    "vi": "Tôi mượn mũ bảo hiểm được không ạ?"
+   },
+   {
+    "jp": "はい、無料です。この自転車はどうですか。",
+    "reading": "はい、むりょうです。この じてんしゃは どうですか",
+    "speaker": "店員",
+    "vi": "Vâng, miễn phí ạ. Chiếc xe này thế nào ạ?"
+   },
+   {
+    "jp": "いいですね。これにします。",
+    "reading": "いいですね。これに します",
+    "speaker": "客",
+    "vi": "Tốt ạ. Tôi lấy chiếc này."
+   },
+   {
+    "jp": "では、ここに名前を書いてください。",
+    "reading": "では、ここに なまえを かいて ください",
+    "speaker": "店員",
+    "vi": "Vậy anh/chị viết tên vào đây nhé."
+   },
+   {
+    "jp": "はい。返す時間は五時ですか。",
+    "reading": "はい。かえす じかんは ごじですか",
+    "speaker": "客",
+    "vi": "Vâng. Giờ trả là 5 giờ phải không ạ?"
+   },
+   {
+    "jp": "はい、五時までに返してください。気をつけて行ってらっしゃい。",
+    "reading": "はい、ごじまでに かえして ください。きを つけて いってらっしゃい",
+    "speaker": "店員",
+    "vi": "Vâng, anh/chị trả trước 5 giờ nhé. Chúc anh/chị đi vui vẻ, cẩn thận nhé."
+   }
+  ],
+  "source": "tự soạn",
+  "title_vi": "Thuê xe đạp đi dạo",
+  "vocab": [
+   {
+    "meaning_vi": "xe đạp",
+    "reading": "じてんしゃ",
+    "word": "自転車"
+   },
+   {
+    "meaning_vi": "thuê, mượn",
+    "reading": "かりる",
+    "word": "借りる"
+   },
+   {
+    "meaning_vi": "giờ, thời gian",
+    "reading": "じかん",
+    "word": "時間"
+   },
+   {
+    "meaning_vi": "mũ bảo hiểm",
+    "reading": "へるめっと",
+    "word": "ヘルメット"
+   },
+   {
+    "meaning_vi": "miễn phí",
+    "reading": "むりょう",
+    "word": "無料"
+   },
+   {
+    "meaning_vi": "trả lại",
+    "reading": "かえす",
+    "word": "返す"
+   }
+  ]
  }
 ]

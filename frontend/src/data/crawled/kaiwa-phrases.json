@@ -1,0 +1,802 @@
+[
+ {
+  "id": "ph-001",
+  "group_vi": "Chào hỏi",
+  "jp": "おはようございます。",
+  "reading": "おはようございます",
+  "vi": "Chào buổi sáng ạ.",
+  "note_vi": "Lịch sự, dùng buổi sáng với người trên/khách."
+ },
+ {
+  "id": "ph-002",
+  "group_vi": "Chào hỏi",
+  "jp": "お疲れ様です。",
+  "reading": "おつかれさまです",
+  "vi": "Anh/chị vất vả rồi ạ.",
+  "note_vi": "Câu chào công sở dùng mọi lúc trong ngày."
+ },
+ {
+  "id": "ph-003",
+  "group_vi": "Chào hỏi",
+  "jp": "久しぶりですね。",
+  "reading": "ひさしぶりですね",
+  "vi": "Lâu rồi không gặp nhỉ.",
+  "note_vi": "Gặp lại người quen sau thời gian dài."
+ },
+ {
+  "id": "ph-004",
+  "group_vi": "Chào hỏi",
+  "jp": "最近どうですか。",
+  "reading": "さいきん どうですか",
+  "vi": "Dạo này thế nào?",
+  "note_vi": "Hỏi thăm tình hình gần đây."
+ },
+ {
+  "id": "ph-005",
+  "group_vi": "Chào hỏi",
+  "jp": "お元気ですか。",
+  "reading": "おげんきですか",
+  "vi": "Anh/chị có khỏe không?",
+  "note_vi": "Hỏi thăm sức khỏe lịch sự."
+ },
+ {
+  "id": "ph-006",
+  "group_vi": "Chào hỏi",
+  "jp": "元気です。",
+  "reading": "げんきです",
+  "vi": "Tôi khỏe.",
+  "note_vi": "Trả lời ngắn gọn, tự nhiên."
+ },
+ {
+  "id": "ph-007",
+  "group_vi": "Chào hỏi",
+  "jp": "おかげさまで元気です。",
+  "reading": "おかげさまで げんきです",
+  "vi": "Nhờ phúc mọi người, tôi khỏe ạ.",
+  "note_vi": "Cách trả lời lịch sự, khiêm nhường."
+ },
+ {
+  "id": "ph-008",
+  "group_vi": "Chào hỏi",
+  "jp": "いらっしゃいませ。",
+  "reading": "いらっしゃいませ",
+  "vi": "Xin chào quý khách.",
+  "note_vi": "Nhân viên chào khách vào cửa hàng."
+ },
+ {
+  "id": "ph-009",
+  "group_vi": "Chào hỏi",
+  "jp": "いってきます。",
+  "reading": "いってきます",
+  "vi": "Tôi đi đây (sẽ về).",
+  "note_vi": "Nói khi rời nhà đi làm/đi học."
+ },
+ {
+  "id": "ph-010",
+  "group_vi": "Chào hỏi",
+  "jp": "いってらっしゃい。",
+  "reading": "いってらっしゃい",
+  "vi": "Đi nhé, đi cẩn thận.",
+  "note_vi": "Đáp lại người sắp ra khỏi nhà."
+ },
+ {
+  "id": "ph-011",
+  "group_vi": "Chào hỏi",
+  "jp": "ただいま。",
+  "reading": "ただいま",
+  "vi": "Tôi về rồi đây.",
+  "note_vi": "Nói khi về đến nhà."
+ },
+ {
+  "id": "ph-012",
+  "group_vi": "Chào hỏi",
+  "jp": "おかえりなさい。",
+  "reading": "おかえりなさい",
+  "vi": "Mừng anh/chị về nhà.",
+  "note_vi": "Đáp lại người vừa về nhà."
+ },
+ {
+  "id": "ph-013",
+  "group_vi": "Chào hỏi",
+  "jp": "おやすみなさい。",
+  "reading": "おやすみなさい",
+  "vi": "Chúc ngủ ngon.",
+  "note_vi": "Chào trước khi đi ngủ."
+ },
+ {
+  "id": "ph-014",
+  "group_vi": "Chào hỏi",
+  "jp": "また明日。",
+  "reading": "また あした",
+  "vi": "Hẹn mai gặp lại.",
+  "note_vi": "Chào tạm biệt thân mật."
+ },
+ {
+  "id": "ph-015",
+  "group_vi": "Cảm ơn",
+  "jp": "ありがとうございます。",
+  "reading": "ありがとうございます",
+  "vi": "Cảm ơn anh/chị ạ.",
+  "note_vi": "Cảm ơn lịch sự cơ bản."
+ },
+ {
+  "id": "ph-016",
+  "group_vi": "Cảm ơn",
+  "jp": "ありがとうございました。",
+  "reading": "ありがとうございました",
+  "vi": "Cảm ơn anh/chị nhiều (việc đã xong).",
+  "note_vi": "Dùng sau khi việc hoàn thành."
+ },
+ {
+  "id": "ph-017",
+  "group_vi": "Cảm ơn",
+  "jp": "助かりました。",
+  "reading": "たすかりました",
+  "vi": "Anh/chị giúp tôi nhiều quá.",
+  "note_vi": "Khi được giúp đỡ cụ thể."
+ },
+ {
+  "id": "ph-018",
+  "group_vi": "Cảm ơn",
+  "jp": "お世話になっております。",
+  "reading": "おせわに なっております",
+  "vi": "Cảm ơn anh/chị đã luôn giúp đỡ.",
+  "note_vi": "Câu mở đầu email/thư công việc."
+ },
+ {
+  "id": "ph-019",
+  "group_vi": "Cảm ơn",
+  "jp": "いつもありがとうございます。",
+  "reading": "いつも ありがとうございます",
+  "vi": "Cảm ơn anh/chị luôn giúp đỡ.",
+  "note_vi": "Cảm ơn người thường xuyên hỗ trợ."
+ },
+ {
+  "id": "ph-020",
+  "group_vi": "Cảm ơn",
+  "jp": "ご親切にありがとうございます。",
+  "reading": "ごしんせつに ありがとうございます",
+  "vi": "Cảm ơn lòng tốt của anh/chị.",
+  "note_vi": "Trang trọng hơn, khi được đối xử tử tế."
+ },
+ {
+  "id": "ph-021",
+  "group_vi": "Cảm ơn",
+  "jp": "お礼を言わせてください。",
+  "reading": "おれいを いわせて ください",
+  "vi": "Cho tôi nói lời cảm ơn.",
+  "note_vi": "Khi muốn cảm ơn một cách trịnh trọng."
+ },
+ {
+  "id": "ph-022",
+  "group_vi": "Cảm ơn",
+  "jp": "本当に助かりました。",
+  "reading": "ほんとうに たすかりました",
+  "vi": "Thật sự cảm ơn, tôi được giúp nhiều.",
+  "note_vi": "Nhấn mạnh sự biết ơn."
+ },
+ {
+  "id": "ph-023",
+  "group_vi": "Cảm ơn",
+  "jp": "おかげでうまくいきました。",
+  "reading": "おかげで うまく いきました",
+  "vi": "Nhờ anh/chị mà mọi việc suôn sẻ.",
+  "note_vi": "Ghi nhận công lao của người giúp."
+ },
+ {
+  "id": "ph-024",
+  "group_vi": "Cảm ơn",
+  "jp": "感謝しています。",
+  "reading": "かんしゃして います",
+  "vi": "Tôi rất biết ơn.",
+  "note_vi": "Trang trọng, văn viết và nói đều dùng."
+ },
+ {
+  "id": "ph-025",
+  "group_vi": "Cảm ơn",
+  "jp": "どうもありがとう。",
+  "reading": "どうも ありがとう",
+  "vi": "Cảm ơn nhiều nhé.",
+  "note_vi": "Thân mật hơn, với bạn bè."
+ },
+ {
+  "id": "ph-026",
+  "group_vi": "Cảm ơn",
+  "jp": "お心遣いありがとうございます。",
+  "reading": "おこころづかい ありがとうございます",
+  "vi": "Cảm ơn sự quan tâm của anh/chị.",
+  "note_vi": "Khi nhận quà hoặc sự chăm sóc tinh tế."
+ },
+ {
+  "id": "ph-027",
+  "group_vi": "Xin lỗi",
+  "jp": "すみません。",
+  "reading": "すみません",
+  "vi": "Xin lỗi / cho hỏi ạ.",
+  "note_vi": "Vừa xin lỗi vừa dùng để gọi người."
+ },
+ {
+  "id": "ph-028",
+  "group_vi": "Xin lỗi",
+  "jp": "申し訳ございません。",
+  "reading": "もうしわけ ございません",
+  "vi": "Tôi thật sự xin lỗi ạ.",
+  "note_vi": "Xin lỗi trang trọng nhất trong công việc."
+ },
+ {
+  "id": "ph-029",
+  "group_vi": "Xin lỗi",
+  "jp": "ごめんなさい。",
+  "reading": "ごめんなさい",
+  "vi": "Xin lỗi nhé.",
+  "note_vi": "Thân mật, với bạn bè/người thân."
+ },
+ {
+  "id": "ph-030",
+  "group_vi": "Xin lỗi",
+  "jp": "遅れてすみません。",
+  "reading": "おくれて すみません",
+  "vi": "Xin lỗi tôi đến muộn.",
+  "note_vi": "Khi đến trễ hẹn."
+ },
+ {
+  "id": "ph-031",
+  "group_vi": "Xin lỗi",
+  "jp": "お待たせしました。",
+  "reading": "おまたせ しました",
+  "vi": "Xin lỗi đã để anh/chị chờ.",
+  "note_vi": "Sau khi bắt người khác chờ."
+ },
+ {
+  "id": "ph-032",
+  "group_vi": "Xin lỗi",
+  "jp": "ご迷惑をおかけしました。",
+  "reading": "ごめいわくを おかけ しました",
+  "vi": "Tôi đã gây phiền phức cho anh/chị.",
+  "note_vi": "Xin lỗi khi gây rắc rối."
+ },
+ {
+  "id": "ph-033",
+  "group_vi": "Xin lỗi",
+  "jp": "気をつけます。",
+  "reading": "きを つけます",
+  "vi": "Tôi sẽ cẩn thận hơn.",
+  "note_vi": "Hứa sửa sai sau khi xin lỗi."
+ },
+ {
+  "id": "ph-034",
+  "group_vi": "Xin lỗi",
+  "jp": "私のミスです。",
+  "reading": "わたしの みすです",
+  "vi": "Là lỗi của tôi.",
+  "note_vi": "Nhận lỗi thẳng thắn."
+ },
+ {
+  "id": "ph-035",
+  "group_vi": "Xin lỗi",
+  "jp": "もう一度お願いできますか。",
+  "reading": "もう いちど おねがい できますか",
+  "vi": "Anh/chị nói lại giúp tôi được không?",
+  "note_vi": "Khi chưa nghe rõ, kèm xin lỗi."
+ },
+ {
+  "id": "ph-036",
+  "group_vi": "Xin lỗi",
+  "jp": "聞き取れませんでした。",
+  "reading": "ききとれませんでした",
+  "vi": "Tôi nghe không rõ ạ.",
+  "note_vi": "Giải thích lý do nhờ nói lại."
+ },
+ {
+  "id": "ph-037",
+  "group_vi": "Xin lỗi",
+  "jp": "お手数をおかけします。",
+  "reading": "おてすうを おかけ します",
+  "vi": "Làm phiền anh/chị quá.",
+  "note_vi": "Xin lỗi trước khi nhờ việc phiền phức."
+ },
+ {
+  "id": "ph-038",
+  "group_vi": "Xin lỗi",
+  "jp": "失礼しました。",
+  "reading": "しつれい しました",
+  "vi": "Tôi xin lỗi vì thất lễ.",
+  "note_vi": "Khi lỡ lời hoặc hành động không phải phép."
+ },
+ {
+  "id": "ph-039",
+  "group_vi": "Nhờ vả",
+  "jp": "お願いします。",
+  "reading": "おねがい します",
+  "vi": "Nhờ anh/chị ạ.",
+  "note_vi": "Câu nhờ vả cơ bản nhất."
+ },
+ {
+  "id": "ph-040",
+  "group_vi": "Nhờ vả",
+  "jp": "手伝ってもらえますか。",
+  "reading": "てつだって もらえますか",
+  "vi": "Anh/chị giúp tôi được không?",
+  "note_vi": "Nhờ giúp việc cụ thể."
+ },
+ {
+  "id": "ph-041",
+  "group_vi": "Nhờ vả",
+  "jp": "ちょっと聞いてもいいですか。",
+  "reading": "ちょっと きいても いいですか",
+  "vi": "Tôi hỏi một chút được không?",
+  "note_vi": "Mở đầu khi muốn hỏi."
+ },
+ {
+  "id": "ph-042",
+  "group_vi": "Nhờ vả",
+  "jp": "教えてください。",
+  "reading": "おしえて ください",
+  "vi": "Xin chỉ cho tôi.",
+  "note_vi": "Nhờ hướng dẫn, giải thích."
+ },
+ {
+  "id": "ph-043",
+  "group_vi": "Nhờ vả",
+  "jp": "見せてください。",
+  "reading": "みせて ください",
+  "vi": "Cho tôi xem với.",
+  "note_vi": "Nhờ cho xem đồ vật/tài liệu."
+ },
+ {
+  "id": "ph-044",
+  "group_vi": "Nhờ vả",
+  "jp": "貸してもらえますか。",
+  "reading": "かして もらえますか",
+  "vi": "Anh/chị cho tôi mượn được không?",
+  "note_vi": "Mượn đồ lịch sự."
+ },
+ {
+  "id": "ph-045",
+  "group_vi": "Nhờ vả",
+  "jp": "写真を撮ってもらえますか。",
+  "reading": "しゃしんを とって もらえますか",
+  "vi": "Anh/chị chụp ảnh giúp tôi được không?",
+  "note_vi": "Nhờ chụp ảnh hộ."
+ },
+ {
+  "id": "ph-046",
+  "group_vi": "Nhờ vả",
+  "jp": "もう少しゆっくり話してください。",
+  "reading": "もう すこし ゆっくり はなして ください",
+  "vi": "Anh/chị nói chậm hơn một chút giúp tôi.",
+  "note_vi": "Khi nghe không kịp."
+ },
+ {
+  "id": "ph-047",
+  "group_vi": "Nhờ vả",
+  "jp": "日本語で書いてください。",
+  "reading": "にほんごで かいて ください",
+  "vi": "Anh/chị viết bằng tiếng Nhật giúp tôi.",
+  "note_vi": "Nhờ viết ra để đọc."
+ },
+ {
+  "id": "ph-048",
+  "group_vi": "Nhờ vả",
+  "jp": "確認してもらえますか。",
+  "reading": "かくにんして もらえますか",
+  "vi": "Anh/chị kiểm tra giúp tôi được không?",
+  "note_vi": "Nhờ xác nhận trong công việc."
+ },
+ {
+  "id": "ph-049",
+  "group_vi": "Nhờ vả",
+  "jp": "予約をお願いしたいんですが。",
+  "reading": "よやくを おねがい したいんですが",
+  "vi": "Tôi muốn đặt chỗ ạ.",
+  "note_vi": "Mở đầu đặt bàn/đặt lịch."
+ },
+ {
+  "id": "ph-050",
+  "group_vi": "Nhờ vả",
+  "jp": "お時間ありますか。",
+  "reading": "おじかん ありますか",
+  "vi": "Anh/chị có thời gian không ạ?",
+  "note_vi": "Hỏi trước khi trao đổi việc."
+ },
+ {
+  "id": "ph-051",
+  "group_vi": "Nhờ vả",
+  "jp": "相談してもいいですか。",
+  "reading": "そうだんしても いいですか",
+  "vi": "Tôi trao đổi một việc được không?",
+  "note_vi": "Nhờ tư vấn, bàn bạc."
+ },
+ {
+  "id": "ph-052",
+  "group_vi": "Nhờ vả",
+  "jp": "よろしくお願いします。",
+  "reading": "よろしく おねがい します",
+  "vi": "Mong anh/chị giúp đỡ ạ.",
+  "note_vi": "Câu kết khi nhờ vả/giới thiệu."
+ },
+ {
+  "id": "ph-053",
+  "group_vi": "Hỏi đường",
+  "jp": "駅はどこですか。",
+  "reading": "えきは どこですか",
+  "vi": "Ga ở đâu ạ?",
+  "note_vi": "Hỏi địa điểm cơ bản."
+ },
+ {
+  "id": "ph-054",
+  "group_vi": "Hỏi đường",
+  "jp": "ここから駅までどう行きますか。",
+  "reading": "ここから えきまで どう いきますか",
+  "vi": "Từ đây đến ga đi thế nào ạ?",
+  "note_vi": "Hỏi cách đi."
+ },
+ {
+  "id": "ph-055",
+  "group_vi": "Hỏi đường",
+  "jp": "まっすぐ行ってください。",
+  "reading": "まっすぐ いって ください",
+  "vi": "Anh/chị cứ đi thẳng.",
+  "note_vi": "Chỉ đường đi thẳng."
+ },
+ {
+  "id": "ph-056",
+  "group_vi": "Hỏi đường",
+  "jp": "次の角を右に曲がってください。",
+  "reading": "つぎの かどを みぎに まがって ください",
+  "vi": "Đến góc tiếp theo rẽ phải ạ.",
+  "note_vi": "Chỉ đường rẽ phải."
+ },
+ {
+  "id": "ph-057",
+  "group_vi": "Hỏi đường",
+  "jp": "左手に見えます。",
+  "reading": "ひだりてに みえます",
+  "vi": "Anh/chị sẽ thấy ở phía tay trái.",
+  "note_vi": "Mô tả vị trí đích đến."
+ },
+ {
+  "id": "ph-058",
+  "group_vi": "Hỏi đường",
+  "jp": "歩いて何分かかりますか。",
+  "reading": "あるいて なんぷん かかりますか",
+  "vi": "Đi bộ mất bao nhiêu phút ạ?",
+  "note_vi": "Hỏi thời gian đi bộ."
+ },
+ {
+  "id": "ph-059",
+  "group_vi": "Hỏi đường",
+  "jp": "バスで行けますか。",
+  "reading": "ばすで いけますか",
+  "vi": "Đi xe buýt được không ạ?",
+  "note_vi": "Hỏi phương tiện."
+ },
+ {
+  "id": "ph-060",
+  "group_vi": "Hỏi đường",
+  "jp": "このバスは駅に行きますか。",
+  "reading": "この ばすは えきに いきますか",
+  "vi": "Xe buýt này có đến ga không ạ?",
+  "note_vi": "Xác nhận tuyến xe."
+ },
+ {
+  "id": "ph-061",
+  "group_vi": "Hỏi đường",
+  "jp": "降りる駅を教えてください。",
+  "reading": "おりる えきを おしえて ください",
+  "vi": "Xin cho tôi biết ga cần xuống.",
+  "note_vi": "Nhờ chỉ ga xuống."
+ },
+ {
+  "id": "ph-062",
+  "group_vi": "Hỏi đường",
+  "jp": "地図を見せてください。",
+  "reading": "ちずを みせて ください",
+  "vi": "Cho tôi xem bản đồ với.",
+  "note_vi": "Nhờ xem bản đồ."
+ },
+ {
+  "id": "ph-063",
+  "group_vi": "Hỏi đường",
+  "jp": "近くにコンビニはありますか。",
+  "reading": "ちかくに こんびには ありますか",
+  "vi": "Gần đây có cửa hàng tiện lợi không ạ?",
+  "note_vi": "Hỏi tiện ích gần đó."
+ },
+ {
+  "id": "ph-064",
+  "group_vi": "Hỏi đường",
+  "jp": "道に迷ってしまいました。",
+  "reading": "みちに まよって しまいました",
+  "vi": "Tôi bị lạc đường mất rồi.",
+  "note_vi": "Khi cần giúp đỡ vì lạc đường."
+ },
+ {
+  "id": "ph-065",
+  "group_vi": "Mua sắm",
+  "jp": "いくらですか。",
+  "reading": "いくらですか",
+  "vi": "Cái này bao nhiêu tiền ạ?",
+  "note_vi": "Hỏi giá cơ bản."
+ },
+ {
+  "id": "ph-066",
+  "group_vi": "Mua sắm",
+  "jp": "これをください。",
+  "reading": "これを ください",
+  "vi": "Cho tôi cái này.",
+  "note_vi": "Mua món đã chọn."
+ },
+ {
+  "id": "ph-067",
+  "group_vi": "Mua sắm",
+  "jp": "試着してもいいですか。",
+  "reading": "しちゃくしても いいですか",
+  "vi": "Tôi mặc thử được không ạ?",
+  "note_vi": "Ở cửa hàng quần áo."
+ },
+ {
+  "id": "ph-068",
+  "group_vi": "Mua sắm",
+  "jp": "もっと大きいサイズはありますか。",
+  "reading": "もっと おおきい さいずは ありますか",
+  "vi": "Có size lớn hơn không ạ?",
+  "note_vi": "Hỏi size khác."
+ },
+ {
+  "id": "ph-069",
+  "group_vi": "Mua sắm",
+  "jp": "別の色はありますか。",
+  "reading": "べつの いろは ありますか",
+  "vi": "Có màu khác không ạ?",
+  "note_vi": "Hỏi màu khác."
+ },
+ {
+  "id": "ph-070",
+  "group_vi": "Mua sắm",
+  "jp": "セールはいつまでですか。",
+  "reading": "せーるは いつまでですか",
+  "vi": "Đợt giảm giá đến khi nào ạ?",
+  "note_vi": "Hỏi thời gian khuyến mãi."
+ },
+ {
+  "id": "ph-071",
+  "group_vi": "Mua sắm",
+  "jp": "カードで払えますか。",
+  "reading": "かーどで はらえますか",
+  "vi": "Trả bằng thẻ được không ạ?",
+  "note_vi": "Hỏi phương thức thanh toán."
+ },
+ {
+  "id": "ph-072",
+  "group_vi": "Mua sắm",
+  "jp": "領収書をください。",
+  "reading": "りょうしゅうしょを ください",
+  "vi": "Cho tôi hóa đơn/biên nhận.",
+  "note_vi": "Xin biên nhận khi mua hàng."
+ },
+ {
+  "id": "ph-073",
+  "group_vi": "Mua sắm",
+  "jp": "袋はいりません。",
+  "reading": "ふくろは いりません",
+  "vi": "Tôi không cần túi ạ.",
+  "note_vi": "Từ chối túi đựng."
+ },
+ {
+  "id": "ph-074",
+  "group_vi": "Mua sắm",
+  "jp": "温めてください。",
+  "reading": "あたためて ください",
+  "vi": "Hâm nóng giúp tôi ạ.",
+  "note_vi": "Ở cửa hàng tiện lợi."
+ },
+ {
+  "id": "ph-075",
+  "group_vi": "Mua sắm",
+  "jp": "返品できますか。",
+  "reading": "へんぴん できますか",
+  "vi": "Tôi trả hàng được không ạ?",
+  "note_vi": "Hỏi chính sách trả hàng."
+ },
+ {
+  "id": "ph-076",
+  "group_vi": "Mua sắm",
+  "jp": "ちょっと考えます。",
+  "reading": "ちょっと かんがえます",
+  "vi": "Tôi suy nghĩ thêm một chút.",
+  "note_vi": "Từ chối khéo khi chưa muốn mua."
+ },
+ {
+  "id": "ph-077",
+  "group_vi": "Nhà hàng",
+  "jp": "予約した者です。",
+  "reading": "よやくした ものです",
+  "vi": "Tôi là người đã đặt chỗ ạ.",
+  "note_vi": "Khi đến nhà hàng đã đặt trước."
+ },
+ {
+  "id": "ph-078",
+  "group_vi": "Nhà hàng",
+  "jp": "二人です。",
+  "reading": "ふたりです",
+  "vi": "Chúng tôi đi hai người ạ.",
+  "note_vi": "Báo số người khi vào quán."
+ },
+ {
+  "id": "ph-079",
+  "group_vi": "Nhà hàng",
+  "jp": "メニューをください。",
+  "reading": "めにゅーを ください",
+  "vi": "Cho tôi xem thực đơn ạ.",
+  "note_vi": "Xin thực đơn."
+ },
+ {
+  "id": "ph-080",
+  "group_vi": "Nhà hàng",
+  "jp": "おすすめは何ですか。",
+  "reading": "おすすめは なんですか",
+  "vi": "Món gợi ý là gì ạ?",
+  "note_vi": "Hỏi món ngon của quán."
+ },
+ {
+  "id": "ph-081",
+  "group_vi": "Nhà hàng",
+  "jp": "これとこれをお願いします。",
+  "reading": "これと これを おねがい します",
+  "vi": "Cho tôi món này và món này ạ.",
+  "note_vi": "Gọi món bằng cách chỉ thực đơn."
+ },
+ {
+  "id": "ph-082",
+  "group_vi": "Nhà hàng",
+  "jp": "辛くしないでください。",
+  "reading": "からく しないで ください",
+  "vi": "Đừng làm cay giúp tôi ạ.",
+  "note_vi": "Yêu cầu độ cay."
+ },
+ {
+  "id": "ph-083",
+  "group_vi": "Nhà hàng",
+  "jp": "アレルギーがあります。",
+  "reading": "あれるぎーが あります",
+  "vi": "Tôi bị dị ứng ạ.",
+  "note_vi": "Báo dị ứng thực phẩm."
+ },
+ {
+  "id": "ph-084",
+  "group_vi": "Nhà hàng",
+  "jp": "お水をください。",
+  "reading": "おみずを ください",
+  "vi": "Cho tôi nước lọc ạ.",
+  "note_vi": "Xin thêm nước."
+ },
+ {
+  "id": "ph-085",
+  "group_vi": "Nhà hàng",
+  "jp": "お会計をお願いします。",
+  "reading": "おかいけいを おねがい します",
+  "vi": "Tính tiền giúp tôi ạ.",
+  "note_vi": "Khi muốn thanh toán."
+ },
+ {
+  "id": "ph-086",
+  "group_vi": "Nhà hàng",
+  "jp": "別々に払えますか。",
+  "reading": "べつべつに はらえますか",
+  "vi": "Trả riêng từng người được không ạ?",
+  "note_vi": "Hỏi chia hóa đơn."
+ },
+ {
+  "id": "ph-087",
+  "group_vi": "Nhà hàng",
+  "jp": "とてもおいしかったです。",
+  "reading": "とても おいしかったです",
+  "vi": "Món ăn rất ngon ạ.",
+  "note_vi": "Khen sau bữa ăn."
+ },
+ {
+  "id": "ph-088",
+  "group_vi": "Nhà hàng",
+  "jp": "持ち帰りできますか。",
+  "reading": "もちかえり できますか",
+  "vi": "Mang về được không ạ?",
+  "note_vi": "Hỏi đóng gói mang về."
+ },
+ {
+  "id": "ph-089",
+  "group_vi": "Điện thoại",
+  "jp": "もしもし。",
+  "reading": "もしもし",
+  "vi": "A lô.",
+  "note_vi": "Mở đầu cuộc gọi điện thoại."
+ },
+ {
+  "id": "ph-090",
+  "group_vi": "Điện thoại",
+  "jp": "○○さんをお願いします。",
+  "reading": "○○さんを おねがい します",
+  "vi": "Cho tôi gặp anh/chị ○○ ạ.",
+  "note_vi": "Nhờ chuyển máy cho người cần gặp."
+ },
+ {
+  "id": "ph-091",
+  "group_vi": "Điện thoại",
+  "jp": "今、お電話大丈夫ですか。",
+  "reading": "いま、おでんわ だいじょうぶですか",
+  "vi": "Bây giờ anh/chị nghe máy tiện không ạ?",
+  "note_vi": "Hỏi trước khi nói chuyện."
+ },
+ {
+  "id": "ph-092",
+  "group_vi": "Điện thoại",
+  "jp": "折り返しお電話します。",
+  "reading": "おりかえし おでんわ します",
+  "vi": "Tôi sẽ gọi lại ngay ạ.",
+  "note_vi": "Hứa gọi lại khi bận."
+ },
+ {
+  "id": "ph-093",
+  "group_vi": "Điện thoại",
+  "jp": "番号を間違えました。",
+  "reading": "ばんごうを まちがえました",
+  "vi": "Tôi nhầm số rồi ạ.",
+  "note_vi": "Khi gọi nhầm số."
+ },
+ {
+  "id": "ph-094",
+  "group_vi": "Điện thoại",
+  "jp": "声が聞き取りにくいです。",
+  "reading": "こえが ききとりにくいです",
+  "vi": "Tôi nghe giọng không rõ ạ.",
+  "note_vi": "Khi tín hiệu kém."
+ },
+ {
+  "id": "ph-095",
+  "group_vi": "Điện thoại",
+  "jp": "もう一度言ってください。",
+  "reading": "もう いちど いって ください",
+  "vi": "Anh/chị nói lại giúp tôi ạ.",
+  "note_vi": "Nhờ lặp lại qua điện thoại."
+ },
+ {
+  "id": "ph-096",
+  "group_vi": "Điện thoại",
+  "jp": "伝言をお願いできますか。",
+  "reading": "でんごんを おねがい できますか",
+  "vi": "Tôi nhờ chuyển lời được không ạ?",
+  "note_vi": "Nhờ nhắn lại cho người vắng mặt."
+ },
+ {
+  "id": "ph-097",
+  "group_vi": "Điện thoại",
+  "jp": "後でかけ直します。",
+  "reading": "あとで かけなおします",
+  "vi": "Tôi sẽ gọi lại sau ạ.",
+  "note_vi": "Kết thúc cuộc gọi hẹn gọi lại."
+ },
+ {
+  "id": "ph-098",
+  "group_vi": "Điện thoại",
+  "jp": "予約の変更をお願いします。",
+  "reading": "よやくの へんこうを おねがい します",
+  "vi": "Tôi muốn đổi lịch hẹn ạ.",
+  "note_vi": "Đổi đặt chỗ qua điện thoại."
+ },
+ {
+  "id": "ph-099",
+  "group_vi": "Điện thoại",
+  "jp": "お名前をうかがえますか。",
+  "reading": "おなまえを うかがえますか",
+  "vi": "Cho tôi hỏi tên anh/chị ạ?",
+  "note_vi": "Hỏi tên lịch sự qua điện thoại."
+ },
+ {
+  "id": "ph-100",
+  "group_vi": "Điện thoại",
+  "jp": "失礼いたします。",
+  "reading": "しつれい いたします",
+  "vi": "Tôi xin phép kết thúc ạ.",
+  "note_vi": "Chào kết thúc cuộc gọi trang trọng."
+ }
+]

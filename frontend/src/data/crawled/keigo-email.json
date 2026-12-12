@@ -1,0 +1,82 @@
+[
+ {
+  "id": "kge-01",
+  "title_vi": "Thư chào hỏi lần đầu",
+  "situation_vi": "Liên lạc lần đầu với đối tác mới",
+  "body_jp": "件名：ご挨拶（○○株式会社 グエン）\n\n○○株式会社\n営業部 田中様\n\n初めてご連絡いたします。\n△△株式会社のグエンと申します。\n\n貴社のホームページを拝見し、弊社のサービスがお役に立てるのではないかと思い、ご連絡いたしました。\n一度ご挨拶に伺いたく存じますが、ご都合のよい日時をお聞かせいただけますでしょうか。\n\nお忙しいところ恐れ入りますが、よろしくお願いいたします。\n\n△△株式会社 営業部\nグエン・ゴ・カオ・クオン\n電話：090-0000-0000",
+  "body_vi": "Tiêu đề: Thư chào hỏi (Công ty ○○ – Nguyen)\n\nKính gửi anh Tanaka, Phòng Kinh doanh, Công ty ○○\n\nTôi liên lạc lần đầu. Tôi là Nguyen thuộc Công ty △△.\n\nTôi đã xem trang web của quý công ty và nghĩ dịch vụ của chúng tôi có thể hữu ích nên liên lạc.\nTôi muốn đến chào hỏi một lần, anh cho tôi biết thời gian thuận tiện được không ạ?\n\nPhiền anh lúc bận rộn, mong anh hỗ trợ.\n\nPhòng Kinh doanh, Công ty △△\nNguyen Ngo Cao Quan\nĐiện thoại: 090-0000-0000",
+  "notes_vi": "拝見し là khiêm nhường của 見る khi xem trang web đối tác. 伺いたく存じます là cách nói nhã nhặn 'muốn đến thăm'. Kết thư bằng よろしくお願いいたします.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-02",
+  "title_vi": "Thư gửi báo giá",
+  "situation_vi": "Gửi kèm báo giá và đề xuất họp giải thích",
+  "body_jp": "件名：お見積もりのご送付\n\n○○株式会社\n田中様\n\nいつもお世話になっております。\n△△株式会社のグエンです。\n\nご依頼いただきましたお見積もりを添付いたしました。\n内容についてご不明な点がございましたら、お気軽にお申し付けください。\nまた、詳細をご説明する機会をいただけますと幸いです。\n\nご確認のほど、よろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Gửi báo giá\n\nKính gửi anh Tanaka, Công ty ○○\n\nCảm ơn anh luôn hỗ trợ. Tôi là Nguyen, Công ty △△.\n\nTôi đính kèm báo giá anh đã yêu cầu.\nNếu có điểm chưa rõ, anh cứ cho tôi biết.\nNgoài ra, nếu có cơ hội giải thích chi tiết thì tôi rất cảm kích.\n\nMong anh xác nhận giúp.",
+  "notes_vi": "ご依頼いただきました dùng khiêm nhường nhận yêu cầu. いただけますと幸いです là mẫu nhờ vả lịch sự bậc cao. Tránh dùng ください đơn độc với đối tác.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-03",
+  "title_vi": "Thư xin lỗi giao hàng trễ",
+  "situation_vi": "Xin lỗi và thông báo ngày giao mới",
+  "body_jp": "件名：納期遅延のお詫び\n\n○○株式会社\n田中様\n\nいつもお世話になっております。\n\nこのたび、納期に遅れてしまい、大変申し訳ございません。\n原因は部品の入荷遅れでございます。\n新しい納期は来週金曜日を予定しております。\n\nご迷惑をおかけし、心よりお詫び申し上げます。\n引き続きよろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Xin lỗi về việc giao hàng trễ\n\nKính gửi anh Tanaka\n\nCảm ơn anh luôn hỗ trợ.\n\nLần này chúng tôi giao hàng trễ, thành thật xin lỗi.\nNguyên nhân là linh kiện nhập về chậm.\nNgày giao mới dự kiến thứ Sáu tuần tới.\n\nĐã gây phiền hà, chúng tôi chân thành xin lỗi. Mong tiếp tục được hỗ trợ.",
+  "notes_vi": "Thư xin lỗi cần 3 phần: xin lỗi (申し訳ございません), nguyên nhân ngắn gọn, biện pháp/ngày mới. 心よりお詫び申し上げます là mức xin lỗi cao.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-04",
+  "title_vi": "Thư xin đổi lịch họp",
+  "situation_vi": "Đề xuất đổi lịch họp kèm phương án thay thế",
+  "body_jp": "件名：会議日程変更のお願い\n\n○○株式会社\n田中様\n\nいつもお世話になっております。\n\n大変恐縮ですが、明日の会議の日程を変更させていただけないでしょうか。\n代替案として、明後日の午前10時、または午後2時はいかがでしょうか。\n\nご迷惑をおかけし申し訳ございません。\nご検討いただけますと幸いです。",
+  "body_vi": "Tiêu đề: Xin đổi lịch họp\n\nKính gửi anh Tanaka\n\nCảm ơn anh luôn hỗ trợ.\n\nRất ngại nhưng anh cho tôi đổi lịch họp ngày mai được không ạ?\nPhương án thay thế: 10 giờ sáng hoặc 2 giờ chiều ngày kia có được không ạ?\n\nĐã gây phiền hà, xin lỗi anh. Mong anh cân nhắc giúp.",
+  "notes_vi": "Khi xin đổi lịch phải kèm phương án thay thế cụ thể. 大変恐縮ですが mở đầu cho yêu cầu gây phiền hà.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-05",
+  "title_vi": "Thư cảm ơn sau buổi họp",
+  "situation_vi": "Cảm ơn và tóm tắt việc đã thống nhất",
+  "body_jp": "件名：本日のお礼\n\n○○株式会社\n田中様\n\n本日はお忙しい中、お時間をいただき誠にありがとうございました。\n\n本日の決定事項は下記の通りです。\n・納期：来月15日\n・次回会議：来週月曜日10時\n\n議事録を添付いたしましたので、ご確認いただけますと幸いです。\n今後ともよろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Cảm ơn buổi hôm nay\n\nKính gửi anh Tanaka\n\nCảm ơn anh đã dành thời gian bận rộn hôm nay.\n\nCác quyết định hôm nay như sau:\n・Hạn giao: ngày 15 tháng tới\n・Họp lần tới: 10 giờ thứ Hai tuần tới\n\nTôi đính kèm biên bản họp, mong anh xác nhận.\nMong tiếp tục được hỗ trợ.",
+  "notes_vi": "Thư cảm ơn sau họp nên gửi trong ngày, kèm tóm tắt quyết định dạng gạch đầu dòng và biên bản đính kèm.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-06",
+  "title_vi": "Thư nhắc thanh toán",
+  "situation_vi": "Nhắc khéo về hóa đơn chưa thanh toán",
+  "body_jp": "件名：お支払い確認のお願い\n\n○○株式会社\n経理部 ご担当者様\n\nいつもお世話になっております。\n\n先月末にお送りした請求書につきまして、お支払い状況をご確認いただけますでしょうか。\n行き違いでしたら、ご容赦ください。\n\nお手数ですが、よろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Xin xác nhận thanh toán\n\nKính gửi người phụ trách Phòng Kế toán, Công ty ○○\n\nCảm ơn anh/chị luôn hỗ trợ.\n\nVề hóa đơn tôi gửi cuối tháng trước, anh/chị xác nhận tình hình thanh toán giúp được không ạ?\nNếu đã thanh toán rồi thì mong anh/chị bỏ qua.\n\nPhiền anh/chị, mong được hỗ trợ.",
+  "notes_vi": "Nhắc thanh toán phải mềm: 行き違いでしたらご容赦ください nghĩa 'nếu đã trả rồi xin bỏ qua', tránh làm đối tác mất mặt.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-07",
+  "title_vi": "Thư thông báo nghỉ phép và bàn giao",
+  "situation_vi": "Thông báo vắng mặt, người thay thế",
+  "body_jp": "件名：休暇取得のお知らせ\n\n○○株式会社\n田中様\n\nいつもお世話になっております。\n\n来週月曜日から水曜日まで、休暇をいただく予定でございます。\n不在の間、緊急のご連絡は同僚の佐藤（sato@example.com）までお願いいたします。\n\nご不便をおかけいたしますが、よろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Thông báo nghỉ phép\n\nKính gửi anh Tanaka\n\nCảm ơn anh luôn hỗ trợ.\n\nTừ thứ Hai đến thứ Tư tuần tới tôi dự định nghỉ phép.\nTrong thời gian vắng mặt, liên lạc khẩn cấp xin gửi cho đồng nghiệp Sato (sato@example.com).\n\nĐã gây bất tiện, mong anh thông cảm.",
+  "notes_vi": "休暇をいただく dùng khiêm nhường 'xin nghỉ'. Luôn nêu người thay thế và cách liên lạc khẩn cấp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "kge-08",
+  "title_vi": "Thư mời dự sự kiện",
+  "situation_vi": "Mời đối tác dự buổi giới thiệu sản phẩm",
+  "body_jp": "件名：新製品発表会のご案内\n\n○○株式会社\n田中様\n\nいつもお世話になっております。\n\nこのたび、新製品発表会を開催することになりました。\nつきましては、ぜひご参加いただけますと幸いです。\n\n日時：来月10日 14時〜16時\n場所：弊社本社 会議室A\n\nご多忙のところ恐れ入りますが、ご検討のほどよろしくお願いいたします。",
+  "body_vi": "Tiêu đề: Thư mời dự buổi ra mắt sản phẩm mới\n\nKính gửi anh Tanaka\n\nCảm ơn anh luôn hỗ trợ.\n\nLần này chúng tôi tổ chức buổi ra mắt sản phẩm mới.\nRất mong anh tham dự.\n\nThời gian: 14h–16h ngày 10 tháng tới\nĐịa điểm: Phòng họp A, trụ sở công ty chúng tôi\n\nPhiền anh lúc bận rộn, mong anh cân nhắc.",
+  "notes_vi": "ご案内 là danh từ khiêm nhường 'thư mời/thông báo'. Nêu rõ thời gian, địa điểm dạng gạch đầu dòng dễ đọc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ }
+]

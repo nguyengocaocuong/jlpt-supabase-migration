@@ -8,7 +8,16 @@ const BJT_LEVELS = ['J5', 'J4', 'J3', 'J2', 'J1', 'J1+'];
 export function BjtHome({ openCatalog, setScreen }) {
   const [level, setLevel] = useState('J3');
   const [count, setCount] = useState(null);
+  const [reading, setReading] = useState([]);
+  const [quizBank, setQuizBank] = useState([]);
+  const [quiz, setQuiz] = useState(null);
+  const [openRead, setOpenRead] = useState(null);
   useEffect(() => { loadBjt().then((b) => setCount(b.length)).catch(() => {}); }, []);
+  useEffect(() => {
+    fetch('/data/crawled/bjt-reading.json').then((r) => r.json()).then(setReading).catch(() => {});
+    fetch('/data/crawled/bjt-quiz.json').then((r) => r.json()).then(setQuizBank).catch(() => {});
+  }, []);
+  const read = reading.find((r) => r.id === openRead);
   return (
     <main className="dash">
       <h1>BJT · Tiếng Nhật thương mại</h1>
@@ -41,9 +50,60 @@ export function BjtHome({ openCatalog, setScreen }) {
           <p>Ôn các mục business đã đánh dấu chưa biết theo lịch lặp lại ngắt quãng.</p>
         </button>
       </div>
+      <h2 className="dash-section">Đọc hiểu business ({reading.length} bài)</h2>
+      {!read && (
+        <div className="track-grid">
+          {reading.map((r) => (
+            <button key={r.id} className="track-card" onClick={() => setOpenRead(r.id)}>
+              <span className="tag" style={{ background: '#efe9ff', color: '#7c5cff' }}>{r.level}</span>
+              <h3>{r.title_vi}</h3>
+              <p>{r.questions?.length} câu hỏi kèm giải thích</p>
+            </button>
+          ))}
+        </div>
+      )}
+      {read && (
+        <section className="dash-card continue">
+          <h2>{read.title_vi} · {read.level}</h2>
+          <p style={{ whiteSpace: 'pre-line', fontSize: 16 }}>{read.passage_jp}</p>
+          {!!read.vocab?.length && (
+            <div className="catalog-detail" style={{ marginTop: 12 }}>
+              <strong>Từ chính</strong>
+              {read.vocab.map((v, i) => <p key={i}>{v.word} ({v.reading}) — {v.meaning_vi}</p>)}
+            </div>
+          )}
+          {read.questions.map((q, qi) => (
+            <div key={qi} className="catalog-detail" style={{ marginTop: 12 }}>
+              <strong>Câu {qi + 1}. {q.q}</strong>
+              {q.options.map((o, oi) => <p key={oi}>{oi + 1}. {o}{oi === q.answer ? ' ✓' : ''}</p>)}
+              <p className="subtitle">{q.explain_vi}</p>
+            </div>
+          ))}
+          <button className="btn" onClick={() => setOpenRead(null)}>Chọn bài khác</button>
+        </section>
+      )}
+      <h2 className="dash-section">Trắc nghiệm tình huống công sở ({quizBank.length} câu)</h2>
+      {!quiz && <button className="btn primary" onClick={() => setQuiz({ q: quizBank[Math.floor(Math.random() * quizBank.length)], picked: null })}>Làm một câu tình huống</button>}
+      {quiz?.q && (
+        <section className="dash-card continue">
+          <span className="tag" style={{ background: '#efe9ff', color: '#7c5cff' }}>{quiz.q.level}</span>
+          <h2>{quiz.q.question_jp}</h2>
+          <div className="dash-actions" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
+            {quiz.q.options.map((o, oi) => (
+              <button key={oi} className="btn" onClick={() => setQuiz({ ...quiz, picked: oi })}>{o}</button>
+            ))}
+          </div>
+          {quiz.picked != null && (
+            <p className="subtitle feedback-pop" style={{ marginTop: 12 }}>
+              {quiz.picked === quiz.q.answer ? 'Đúng rồi! ' : `Chưa đúng, đáp án là ${quiz.q.options[quiz.q.answer]}. `}{quiz.q.explain_vi}
+            </p>
+          )}
+          <button className="btn primary teal" onClick={() => setQuiz({ q: quizBank[Math.floor(Math.random() * quizBank.length)], picked: null })}>Câu tiếp theo</button>
+        </section>
+      )}
       <section className="dash-card continue" style={{ marginTop: 18 }}>
         <h2>Thi BJT {level} gồm gì?</h2>
-        <p className="subtitle">Nghe hiểu, đọc hiểu và tổng hợp nghe–đọc trong bối cảnh công sở. Web đang bổ sung đề mô phỏng BJT tự soạn; trước mắt học chắc từ vựng và kính ngữ ở trên.</p>
+        <p className="subtitle">Nghe hiểu, đọc hiểu và tổng hợp nghe–đọc trong bối cảnh công sở, thang 0–800.</p>
       </section>
     </main>
   );
@@ -56,6 +116,12 @@ export function KeigoHome({ openCatalog }) {
     loadKeigo().then((k) => setData(Array.isArray(k) ? { verbs: k, sentences: [] } : k)).catch(() => {});
   }, []);
   function startQuiz() {
+    const bank = data.quiz || [];
+    if (bank.length) {
+      const q = bank[Math.floor(Math.random() * bank.length)];
+      setQuiz({ bank: q, options: q.options, picked: null });
+      return;
+    }
     const v = data.verbs[Math.floor(Math.random() * data.verbs.length)];
     if (!v) return;
     const others = data.verbs.filter((x) => x.id !== v.id).sort(() => 0.5 - Math.random()).slice(0, 3);
@@ -100,7 +166,7 @@ export function KeigoHome({ openCatalog }) {
       {!quiz && <button className="btn primary" onClick={startQuiz}>Bắt đầu luyện chuyển đổi</button>}
       {quiz && (
         <section className="dash-card continue">
-          <h2>「{quiz.v.plain}」({quiz.v.meaning_vi}) — dạng 尊敬語 là gì?</h2>
+          <h2>{quiz.bank ? `${quiz.bank.situation_vi}: ${quiz.bank.question_jp}` : `「${quiz.v.plain}」(${quiz.v.meaning_vi}) — dạng 尊敬語 là gì?`}</h2>
           <div className="dash-actions">
             {quiz.options.map((o) => (
               <button key={o} className="btn" onClick={() => setQuiz({ ...quiz, picked: o })}>{o}</button>
@@ -108,8 +174,9 @@ export function KeigoHome({ openCatalog }) {
           </div>
           {quiz.picked && (
             <p className="subtitle" style={{ marginTop: 12 }}>
-              {quiz.picked === quiz.v.sonkeigo ? 'Đúng rồi! ' : `Chưa đúng, đáp án là ${quiz.v.sonkeigo}. `}
-              {quiz.v.note_vi}
+              {quiz.bank
+                ? (quiz.options.indexOf(quiz.picked) === quiz.bank.answer ? 'Đúng rồi! ' : `Chưa đúng, đáp án là ${quiz.options[quiz.bank.answer]}. `) + quiz.bank.explain_vi
+                : (quiz.picked === quiz.v.sonkeigo ? 'Đúng rồi! ' : `Chưa đúng, đáp án là ${quiz.v.sonkeigo}. `) + quiz.v.note_vi}
             </p>
           )}
           <button className="btn primary teal" onClick={startQuiz}>Câu tiếp theo</button>
@@ -121,8 +188,14 @@ export function KeigoHome({ openCatalog }) {
 
 export function KaiwaHome({ openCatalog }) {
   const [list, setList] = useState([]);
+  const [phrases, setPhrases] = useState([]);
+  const [group, setGroup] = useState(null);
   const [open, setOpen] = useState(null);
   useEffect(() => { loadKaiwa().then(setList).catch(() => {}); }, []);
+  useEffect(() => {
+    fetch('/data/crawled/kaiwa-phrases.json').then((r) => r.json()).then(setPhrases).catch(() => {});
+  }, []);
+  const groups = [...new Set(phrases.map((p) => p.group_vi))];
   const current = list.find((c) => c.id === open);
   return (
     <main className="dash">
@@ -139,6 +212,26 @@ export function KaiwaHome({ openCatalog }) {
           ))}
         </div>
       )}
+      {!current && !!phrases.length && (
+        <>
+          <h2 className="dash-section">100 câu giao tiếp hằng ngày</h2>
+          <div className="list-row">
+            {groups.map((g) => (
+              <button key={g} className={`level-chip ${group === g ? 'current' : ''}`} onClick={() => setGroup(group === g ? null : g)}>{g}</button>
+            ))}
+          </div>
+          {group && (
+            <div className="catalog-table">
+              {phrases.filter((p) => p.group_vi === group).map((p) => (
+                <div key={p.id} className="catalog-row">
+                  <div className="catalog-word">{p.jp}</div>
+                  <div className="catalog-meaning"><div>{p.vi}</div><div className="catalog-example">{p.reading} · {p.note_vi}</div></div>
+                </div>
+              ))}
+            </div>
+          )}
+        </>
+      )}
       {current && (
         <section className="dash-card continue">
           <h2>{current.title_vi} · {current.level}</h2>
@@ -153,6 +246,12 @@ export function KaiwaHome({ openCatalog }) {
               </div>
             ))}
           </div>
+          {!!current.vocab?.length && (
+            <div className="catalog-detail" style={{ marginTop: 12 }}>
+              <strong>Từ chính trong hội thoại</strong>
+              {current.vocab.map((v, i) => <p key={i}>{v.word} ({v.reading}) — {v.meaning_vi}</p>)}
+            </div>
+          )}
           <p className="subtitle">Luyện nói: đọc to từng câu theo cách đọc, che phần dịch rồi tự nói lại ý tiếng Việt bằng tiếng Nhật.</p>
           <div className="dash-actions">
             <button className="btn" onClick={() => setOpen(null)}>Chọn tình huống khác</button>

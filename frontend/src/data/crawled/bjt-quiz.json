@@ -1,0 +1,522 @@
+[
+ {
+  "id": "bjt-q01",
+  "level": "J3",
+  "question_jp": "上司に仕事の進み具合を伝えるとき、最も適切な言い方はどれですか。",
+  "options": [
+   "終わりました。",
+   "進捗をご報告いたします。",
+   "やっています。",
+   "たぶん大丈夫です。"
+  ],
+  "answer": 1,
+  "explain_vi": "Báo cáo tiến độ cho cấp trên dùng cách nói trang trọng 進捗をご報告いたします。"
+ },
+ {
+  "id": "bjt-q02",
+  "level": "J3",
+  "question_jp": "電話で相手の名前が聞き取れなかったとき、どう言いますか。",
+  "options": [
+   "もう一度言って。",
+   "恐れ入りますが、お名前をもう一度お願いできますか。",
+   "聞こえません。",
+   "名前は？"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi không nghe rõ tên qua điện thoại, dùng 恐れ入りますが để nhờ nhắc lại lịch sự."
+ },
+ {
+  "id": "bjt-q03",
+  "level": "J3",
+  "question_jp": "会議に遅れそうなとき、まず何をしますか。",
+  "options": [
+   "黙って遅れて入る",
+   "事前に連絡する",
+   "会議を欠席する",
+   "何もしない"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi có nguy cơ đến muộn cuộc họp, cần liên lạc trước."
+ },
+ {
+  "id": "bjt-q04",
+  "level": "J3",
+  "question_jp": "メールで資料を送るときの適切な表現はどれですか。",
+  "options": [
+   "資料を送る。",
+   "資料を添付いたします。",
+   "資料です。",
+   "見てください。"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi gửi tài liệu đính kèm dùng 資料を添付いたします。"
+ },
+ {
+  "id": "bjt-q05",
+  "level": "J3",
+  "question_jp": "取引先に初めて会うとき、まず何をしますか。",
+  "options": [
+   "名刺交換をする",
+   "価格交渉をする",
+   "契約書に署名する",
+   "請求書を渡す"
+  ],
+  "answer": 0,
+  "explain_vi": "Lần đầu gặp đối tác, trao đổi danh thiếp trước khi vào việc."
+ },
+ {
+  "id": "bjt-q06",
+  "level": "J3",
+  "question_jp": "上司が不在のとき、電話の相手にはどう伝えますか。",
+  "options": [
+   "いません。",
+   "担当者はただいま不在にしております。",
+   "分かりません。",
+   "帰りました。"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi người phụ trách vắng mặt, nói ただいま不在にしております và nhận lời nhắn hoặc hẹn gọi lại."
+ },
+ {
+  "id": "bjt-q07",
+  "level": "J3",
+  "question_jp": "仕事を頼まれたが期限に間に合わないとき、どうしますか。",
+  "options": [
+   "黙って遅らせる",
+   "早めに相談する",
+   "断る",
+   "他の人に任せる"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi không kịp hạn, cần trao đổi sớm với cấp trên theo tinh thần Horenso."
+ },
+ {
+  "id": "bjt-q08",
+  "level": "J3",
+  "question_jp": "会議で意見を述べるときの適切な前置きはどれですか。",
+  "options": [
+   "言いますが、",
+   "私の意見を申し上げます。",
+   "聞いてください。",
+   "思うんですけど、"
+  ],
+  "answer": 1,
+  "explain_vi": "Phát biểu ý kiến trong họp dùng cách nói trang trọng 私の意見を申し上げます。"
+ },
+ {
+  "id": "bjt-q09",
+  "level": "J3",
+  "question_jp": "お客様を会議室に案内するとき、席はどこに案内しますか。",
+  "options": [
+   "下座",
+   "上座",
+   "入口の近く",
+   "自由に選んでもらう"
+  ],
+  "answer": 1,
+  "explain_vi": "Khách được mời ngồi ở vị trí danh dự 上座, xa cửa ra vào."
+ },
+ {
+  "id": "bjt-q10",
+  "level": "J3",
+  "question_jp": "領収書をもらう目的は何ですか。",
+  "options": [
+   "記念のため",
+   "経費精算のため",
+   "税金を払うため",
+   "割引のため"
+  ],
+  "answer": 1,
+  "explain_vi": "Biên lai dùng để thanh toán chi phí công tác."
+ },
+ {
+  "id": "bjt-q11",
+  "level": "J3",
+  "question_jp": "メールの件名はどう書くのがよいですか。",
+  "options": [
+   "長く詳しく書く",
+   "内容が分かるように簡潔に書く",
+   "書かない",
+   "挨拶だけ書く"
+  ],
+  "answer": 1,
+  "explain_vi": "Tiêu đề email cần ngắn gọn và thể hiện rõ nội dung."
+ },
+ {
+  "id": "bjt-q12",
+  "level": "J3",
+  "question_jp": "電話を切るとき、どちらが先に切りますか。",
+  "options": [
+   "自分が先に切る",
+   "相手が切ったのを確認してから切る",
+   "同時に切る",
+   "決まっていない"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi gọi cho khách hoặc cấp trên, chờ đối phương cúp máy trước."
+ },
+ {
+  "id": "bjt-q13",
+  "level": "J3",
+  "question_jp": "資料の数字が間違っていたとき、まず何をしますか。",
+  "options": [
+   "隠す",
+   "すぐに報告し、修正する",
+   "次の会議で言う",
+   "そのまま使う"
+  ],
+  "answer": 1,
+  "explain_vi": "Phát hiện sai số liệu cần báo cáo ngay và sửa."
+ },
+ {
+  "id": "bjt-q14",
+  "level": "J3",
+  "question_jp": "「お世話になっております」はどんなときに使いますか。",
+  "options": [
+   "友達への挨拶",
+   "取引先へのメールの冒頭",
+   "家族への手紙",
+   "謝罪のとき"
+  ],
+  "answer": 1,
+  "explain_vi": "Câu này là lời chào mở đầu email gửi đối tác kinh doanh."
+ },
+ {
+  "id": "bjt-q15",
+  "level": "J2",
+  "question_jp": "納期に間に合わない可能性が出たとき、最も適切な対応はどれですか。",
+  "options": [
+   "納期当日に伝える",
+   "早い段階で状況と対策を報告する",
+   "黙って残業する",
+   "相手に謝るだけにする"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi có nguy cơ trễ hạn, báo cáo sớm tình hình kèm biện pháp xử lý."
+ },
+ {
+  "id": "bjt-q16",
+  "level": "J2",
+  "question_jp": "価格交渉で相手が値引きを求めたとき、どう対応しますか。",
+  "options": [
+   "すぐに応じる",
+   "条件を確認し、社内で検討して回答する",
+   "断る",
+   "上司に任せる"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi đối tác đòi giảm giá, xác nhận điều kiện và cân nhắc nội bộ trước khi trả lời."
+ },
+ {
+  "id": "bjt-q17",
+  "level": "J2",
+  "question_jp": "会議で結論が出なかったとき、どうしますか。",
+  "options": [
+   "そのまま終わる",
+   "検討事項と期限を決めて次回に持ち越す",
+   "多数決で決める",
+   "司会が決める"
+  ],
+  "answer": 1,
+  "explain_vi": "Chưa có kết luận thì xác định hạng mục cần xem xét và hạn, chuyển sang lần sau."
+ },
+ {
+  "id": "bjt-q18",
+  "level": "J2",
+  "question_jp": "契約書の条項が理解できないとき、どうしますか。",
+  "options": [
+   "そのまま署名する",
+   "相手に確認し、必要なら専門家に相談する",
+   "無視する",
+   "破棄する"
+  ],
+  "answer": 1,
+  "explain_vi": "Không hiểu điều khoản thì xác nhận với đối tác và tham khảo chuyên gia trước khi ký."
+ },
+ {
+  "id": "bjt-q19",
+  "level": "J2",
+  "question_jp": "部下のミスでお客様に迷惑をかけたとき、最初にすべきことは何ですか。",
+  "options": [
+   "部下を叱る",
+   "お客様に謝罪し、対応策を示す",
+   "報告書を書く",
+   "原因を調べる"
+  ],
+  "answer": 1,
+  "explain_vi": "Ưu tiên xin lỗi khách hàng và đưa biện pháp xử lý trước."
+ },
+ {
+  "id": "bjt-q20",
+  "level": "J2",
+  "question_jp": "上司に提案を承認してもらうには、どう説明しますか。",
+  "options": [
+   "結論だけ言う",
+   "目的、内容、効果、費用を整理して説明する",
+   "長く話す",
+   "資料なしで話す"
+  ],
+  "answer": 1,
+  "explain_vi": "Để được phê duyệt, trình bày có hệ thống mục đích, nội dung, hiệu quả và chi phí."
+ },
+ {
+  "id": "bjt-q21",
+  "level": "J2",
+  "question_jp": "メールで重要な依頼をするとき、件名はどうしますか。",
+  "options": [
+   "「お願い」とだけ書く",
+   "内容と期限が分かる件名にする",
+   "長文にする",
+   "空白にする"
+  ],
+  "answer": 1,
+  "explain_vi": "Tiêu đề cần thể hiện nội dung và hạn xử lý để người nhận ưu tiên."
+ },
+ {
+  "id": "bjt-q22",
+  "level": "J2",
+  "question_jp": "取引先との会食で席次を決めるとき、正しいのはどれですか。",
+  "options": [
+   "年下が上座",
+   "お客様が上座",
+   "主催者が上座",
+   "入口に近い席が上座"
+  ],
+  "answer": 1,
+  "explain_vi": "Khách ngồi vị trí danh dự 上座, xa cửa."
+ },
+ {
+  "id": "bjt-q23",
+  "level": "J2",
+  "question_jp": "プロジェクトの遅れを報告するとき、含めるべき内容はどれですか。",
+  "options": [
+   "遅れの事実だけ",
+   "原因、影響、対策、見通し",
+   "謝罪だけ",
+   "担当者の名前"
+  ],
+  "answer": 1,
+  "explain_vi": "Báo cáo chậm tiến độ cần nguyên nhân, ảnh hưởng, biện pháp và dự báo."
+ },
+ {
+  "id": "bjt-q24",
+  "level": "J2",
+  "question_jp": "新しい制度を社内に知らせるとき、効果的な方法はどれですか。",
+  "options": [
+   "口頭で伝える",
+   "目的と変更点を文書で通知し、質問を受け付ける",
+   "掲示板に貼るだけ",
+   "上司だけに伝える"
+  ],
+  "answer": 1,
+  "explain_vi": "Thông báo chế độ mới bằng văn bản nêu mục đích và điểm thay đổi, kèm kênh hỏi đáp."
+ },
+ {
+  "id": "bjt-q25",
+  "level": "J2",
+  "question_jp": "見積もりを提示した後、相手から返事がないとき、どうしますか。",
+  "options": [
+   "何もしない",
+   "頃合いを見て丁寧に確認の連絡をする",
+   "毎日電話する",
+   "値引きを提示する"
+  ],
+  "answer": 1,
+  "explain_vi": "Sau thời gian hợp lý, liên lạc xác nhận một cách lịch sự."
+ },
+ {
+  "id": "bjt-q26",
+  "level": "J2",
+  "question_jp": "会議の議事録で最も重要なことは何ですか。",
+  "options": [
+   "発言をすべて書く",
+   "決定事項と担当、期限を明確にする",
+   "長く書く",
+   "感想を書く"
+  ],
+  "answer": 1,
+  "explain_vi": "Biên bản họp quan trọng nhất là ghi rõ việc đã quyết, người phụ trách và hạn."
+ },
+ {
+  "id": "bjt-q27",
+  "level": "J2",
+  "question_jp": "個人情報を含むメールを送るとき、注意すべきことは何ですか。",
+  "options": [
+   "そのまま送る",
+   "宛先を確認し、必要なら暗号化する",
+   "全員に送る",
+   "件名に書く"
+  ],
+  "answer": 1,
+  "explain_vi": "Gửi email chứa thông tin cá nhân phải kiểm tra địa chỉ nhận và mã hóa khi cần."
+ },
+ {
+  "id": "bjt-q28",
+  "level": "J1",
+  "question_jp": "業績悪化の要因を経営会議で説明するとき、最も適切な構成はどれですか。",
+  "options": [
+   "謝罪から始める",
+   "数値、要因分析、対策、見通しの順で説明する",
+   "部下の責任を述べる",
+   "将来の夢を語る"
+  ],
+  "answer": 1,
+  "explain_vi": "Giải thích kết quả kinh doanh xấu cần số liệu, phân tích nguyên nhân, biện pháp và triển vọng."
+ },
+ {
+  "id": "bjt-q29",
+  "level": "J1",
+  "question_jp": "長期契約の更新交渉で、相手が大幅な値上げを求めたときの対応はどれですか。",
+  "options": [
+   "すぐに応じる",
+   "根拠を確認し、代替案を含めて協議する",
+   "契約を打ち切る",
+   "無視する"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi đối tác đòi tăng giá mạnh, yêu cầu căn cứ và thương lượng kèm phương án thay thế."
+ },
+ {
+  "id": "bjt-q30",
+  "level": "J1",
+  "question_jp": "新規事業の提案で、経営層を説得するために必要なものはどれですか。",
+  "options": [
+   "熱意だけ",
+   "市場分析、収益見通し、リスクと対策",
+   "他社の成功例だけ",
+   "低価格の提示"
+  ],
+  "answer": 1,
+  "explain_vi": "Thuyết phục ban lãnh đạo cần phân tích thị trường, dự báo doanh thu, rủi ro và biện pháp."
+ },
+ {
+  "id": "bjt-q31",
+  "level": "J1",
+  "question_jp": "取引先との間で契約解釈に相違が出たとき、まず何をしますか。",
+  "options": [
+   "裁判に訴える",
+   "契約書の条項を確認し、協議する",
+   "一方的に解約する",
+   "支払いを止める"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi khác biệt cách hiểu hợp đồng, kiểm tra điều khoản và thương lượng trước."
+ },
+ {
+  "id": "bjt-q32",
+  "level": "J1",
+  "question_jp": "組織改編を発表するとき、社員への説明で重視すべきことは何ですか。",
+  "options": [
+   "結論だけ伝える",
+   "目的、変更内容、社員への影響を丁寧に説明する",
+   "噂を先に流す",
+   "上司だけに伝える"
+  ],
+  "answer": 1,
+  "explain_vi": "Công bố tái cơ cấu cần giải thích mục đích, nội dung thay đổi và ảnh hưởng đến nhân viên."
+ },
+ {
+  "id": "bjt-q33",
+  "level": "J1",
+  "question_jp": "海外の取引先との会議で、意見の相違を伝える適切な表現はどれですか。",
+  "options": [
+   "それは違います。",
+   "ご意見は理解できますが、別の観点もございます。",
+   "反対です。",
+   "無理です。"
+  ],
+  "answer": 1,
+  "explain_vi": "Bày tỏ bất đồng với đối tác nước ngoài bằng cách thừa nhận ý kiến rồi đưa góc nhìn khác."
+ },
+ {
+  "id": "bjt-q34",
+  "level": "J1",
+  "question_jp": "予算超過が見込まれるとき、報告の仕方として正しいのはどれですか。",
+  "options": [
+   "年度末に報告する",
+   "超過の見込み、原因、削減案を早めに報告する",
+   "隠す",
+   "他部署の責任にする"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi dự báo vượt ngân sách, báo cáo sớm mức vượt, nguyên nhân và phương án cắt giảm."
+ },
+ {
+  "id": "bjt-q35",
+  "level": "J1",
+  "question_jp": "重要な商談で相手の意思決定者が不在のとき、どうしますか。",
+  "options": [
+   "その場で決めさせる",
+   "資料を残し、次回の日程を調整する",
+   "帰る",
+   "値引きを約束する"
+  ],
+  "answer": 1,
+  "explain_vi": "Khi người quyết định vắng mặt, để lại tài liệu và hẹn lịch lần sau."
+ },
+ {
+  "id": "bjt-q36",
+  "level": "J1",
+  "question_jp": "製品の不具合が判明したとき、対外発表で重視すべきことは何ですか。",
+  "options": [
+   "問題を小さく見せる",
+   "事実、影響範囲、対応策を正確に伝える",
+   "発表しない",
+   "他社のせいにする"
+  ],
+  "answer": 1,
+  "explain_vi": "Công bố lỗi sản phẩm cần truyền đạt chính xác sự thật, phạm vi ảnh hưởng và biện pháp."
+ },
+ {
+  "id": "bjt-q37",
+  "level": "J1",
+  "question_jp": "部下の評価面談で、改善点を伝えるときの方法はどれですか。",
+  "options": [
+   "人格を批判する",
+   "具体的な事実と期待する行動を示す",
+   "他の社員と比較する",
+   "評価だけ伝える"
+  ],
+  "answer": 1,
+  "explain_vi": "Phản hồi đánh giá cần nêu sự thật cụ thể và hành vi kỳ vọng, không phê phán nhân cách."
+ },
+ {
+  "id": "bjt-q38",
+  "level": "J1",
+  "question_jp": "新規顧客への提案で、競合との差別化を示す方法はどれですか。",
+  "options": [
+   "価格だけを強調する",
+   "顧客の課題に対する自社の強みと実績を示す",
+   "競合を批判する",
+   "機能を多く並べる"
+  ],
+  "answer": 1,
+  "explain_vi": "Khác biệt hóa bằng cách gắn điểm mạnh và thành tích của mình với vấn đề của khách hàng."
+ },
+ {
+  "id": "bjt-q39",
+  "level": "J1",
+  "question_jp": "経営会議で反対意見を述べるとき、適切な態度はどれですか。",
+  "options": [
+   "感情的に反論する",
+   "根拠を示し、代替案を添えて述べる",
+   "黙っている",
+   "会議の後で批判する"
+  ],
+  "answer": 1,
+  "explain_vi": "Nêu ý kiến phản đối kèm căn cứ và phương án thay thế."
+ },
+ {
+  "id": "bjt-q40",
+  "level": "J1",
+  "question_jp": "長期的な取引関係を築くために最も重要なことは何ですか。",
+  "options": [
+   "安い価格",
+   "約束を守り、誠実に対応すること",
+   "頻繁な接待",
+   "大きな値引き"
+  ],
+  "answer": 1,
+  "explain_vi": "Quan hệ lâu dài dựa trên giữ lời hứa và ứng xử trung thực."
+ }
+]

@@ -121,7 +121,7 @@ check('danh mục: tab ngữ pháp lọc N1 205 mẫu', t.includes('205 mục') 
 await page.click('.list-pill:text-is("BJT")');
 await page.waitForTimeout(600);
 t = await text();
-check('danh mục: tab BJT 160 mục', t.includes('160 mục') && t.includes('議事録'));
+check('danh mục: tab BJT 360 mục', t.includes('360 mục') && t.includes('議事録'));
 await page.click('.list-pill:text-is("Kính ngữ")');
 await page.waitForTimeout(600);
 t = await text();
@@ -129,7 +129,7 @@ check('danh mục: tab kính ngữ chuyển đổi', t.includes('いらっしゃ
 await page.click('.side-program:has-text("Kaiwa")');
 await page.waitForTimeout(900);
 t = await text();
-check('sidebar Kaiwa: màn kaiwa riêng 14 tình huống', t.includes('Hội thoại đời thường') && t.includes('14 tình huống'));
+check('sidebar Kaiwa: màn kaiwa riêng 34 tình huống', t.includes('Hội thoại đời thường') && t.includes('34 tình huống'));
 await page.click('text=Mua sắm ở cửa hàng tiện lợi');
 await page.waitForTimeout(500);
 t = await text();
@@ -137,7 +137,7 @@ check('kaiwa: mở hội thoại có dịch Việt', t.includes('いらっしゃ
 await page.click('.side-program:has-text("BJT")');
 await page.waitForTimeout(800);
 t = await text();
-check('sidebar BJT: màn BJT riêng có cấp J', t.includes('Tiếng Nhật thương mại') && t.includes('J1+') && t.includes('160 mục'));
+check('sidebar BJT: màn BJT riêng có cấp J', t.includes('Tiếng Nhật thương mại') && t.includes('J1+') && t.includes('360 mục') && t.includes('Đọc hiểu business'));
 await page.click('.side-program:has-text("Tôn kính ngữ")');
 await page.waitForTimeout(800);
 t = await text();
