@@ -507,3 +507,49 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-
   .grammar-pattern { font-size: 24px; }
   .grammar-item { padding: 12px; gap: 10px; flex-wrap: wrap; }
 }
+
+/* ---------- Liên kết qua lại: từ vựng gạch chân, popup nghĩa, cài đặt hiển thị ---------- */
+.display-toolbar {
+  display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+  font-size: 13.5px; color: var(--ink-2); font-weight: 600;
+}
+.display-modes { display: flex; gap: 6px; }
+.lesson-body a.vocab-link {
+  color: inherit; text-decoration: underline dotted var(--accent) 2px;
+  text-underline-offset: 4px; cursor: pointer;
+}
+.lesson-body a.vocab-link:hover { color: var(--accent); background: var(--accent-soft); }
+.lesson-body ruby rt { font-size: 0.55em; color: var(--muted); }
+.vocab-popup-backdrop {
+  position: fixed; inset: 0; z-index: 60; background: rgba(29, 27, 24, 0.25);
+}
+.vocab-popup {
+  position: fixed; z-index: 61; left: 50%; bottom: 18px; transform: translateX(-50%);
+  width: min(440px, calc(100vw - 24px));
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(29, 27, 24, 0.25); padding: 18px 20px;
+  font-family: 'Be Vietnam Pro', 'Noto Serif JP', system-ui, sans-serif;
+}
+.vocab-popup-close {
+  position: absolute; top: 8px; right: 10px; border: none; background: transparent;
+  font-size: 16px; color: var(--muted); padding: 4px 8px;
+}
+.vocab-popup-word { font-family: var(--font-jp); font-size: 26px; font-weight: 800; line-height: 1.3; }
+.vocab-popup-reading { font-size: 15px; font-weight: 400; color: var(--muted); margin-left: 10px; }
+.vocab-popup-meaning { font-size: 16.5px; font-weight: 700; color: var(--accent); margin-top: 6px; }
+.vocab-popup-note { color: var(--ink-2); font-size: 14.5px; margin-top: 4px; line-height: 1.6; }
+.detail-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.vocab-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.vocab-chip {
+  display: inline-flex; flex-direction: column; align-items: center; gap: 1px;
+  border: 1.5px solid var(--line); background: var(--surface); border-radius: 10px;
+  padding: 8px 14px; color: var(--ink);
+}
+.vocab-chip:hover { border-color: var(--accent); background: var(--accent-soft); }
+.vocab-chip-word { font-family: var(--font-jp); font-size: 17px; font-weight: 700; line-height: 1.3; }
+.vocab-chip-reading { font-size: 12px; color: var(--muted); }
+.review-card { border-color: var(--warn); }
+
+/* Đoạn văn có furigana cần line-height rộng để rt không đè dòng trên. */
+.lesson-body blockquote { line-height: 2; font-size: 15.5px; }
+.lesson-body ruby { ruby-align: center; }

@@ -36,14 +36,14 @@ Trước hết nhìn một lượt các dạng đọc hiểu N1 để biết mì
 
 ## 2. Đoạn văn + từ khóa quyết định ý
 
-Đọc đoạn văn dưới đây và để ý các **từ khóa in đậm** — đó là những chữ quyết định hướng lập luận, không phải mọi chữ đều quan trọng như nhau:
+Đọc đoạn văn dưới đây và để ý các **từ khóa in đậm** — đó là những chữ quyết định hướng lập luận, không phải mọi chữ đều quan trọng như nhau. Từ có **gạch chân** là từ vựng hệ thống có giải thích: chạm vào để xem cách đọc và nghĩa. Muốn hiện furigana hoặc chuyển hẳn sang hiragana thì đổi ở thanh **Hiển thị chữ Nhật** phía trên bài học:
 
-> 無駄なものを早めに見極め、優先度をつけ、いかにスピーディーに仕事をこなしていくか。
-> それが賢く成果を出す方法だ。目の前の先輩たちも、そうやって働いている人も多いのではないかと思います。
+> [無駄](#vocab/muda)なものを早めに[見極め](#vocab/mikiwameru)、[優先度](#vocab/yuusendo)をつけ、いかにスピーディーに仕事を[こなして](#vocab/konasu)いくか。
+> それが[賢く](#vocab/kashikoi)[成果](#vocab/seika)を出す方法だ。[目の前](#vocab/me-no-mae)の先輩たちも、[そうやって](#vocab/sou-yatte)働いている人も多いのではないかと思います。
 >
-> **でも**、そうした人たちの**問題点**は、仕事の**判断軸が自分になる**ということです。
-> **結局**自分が効率的に働けるか、自分が求められている仕事量を時間内にこなせるかが**最大の判断軸**になっていくのです。
-> **すると**、**できる範囲のこと、無理のないこと**に**収まっていってしまう**のです。
+> **でも**、そうした人たちの**問題点**は、仕事の<strong>[判断軸](#vocab/handan-jiku)が自分になる</strong>ということです。
+> **結局**自分が[効率的](#vocab/kouritsu-teki)に働けるか、自分が[求められている](#vocab/motomerareru)[仕事量](#vocab/shigoto-ryou)を[時間内](#vocab/jikan-nai)に[こなせる](#vocab/konasu)かが<strong>[最大](#vocab/saidai)の[判断軸](#vocab/handan-jiku)</strong>になっていくのです。
+> **すると**、<strong>できる[範囲](#vocab/han-i)のこと、[無理のない](#vocab/muri-no-nai)こと</strong>に<strong>[収まって](#vocab/osamaru)いってしまう</strong>のです。
 >
 > （高橋克牧『「上司がさっぱりわかってくれない」と思っているあなたへ』による）
 
