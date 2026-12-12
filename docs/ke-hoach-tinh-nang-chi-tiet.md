@@ -222,7 +222,10 @@ theo giờ kiểm chứng/tuần, không theo số câu AI sinh được.
 
 1. **Nền:** DB schema mở rộng + Supabase thật + tài khoản + thanh toán VietQR/MoMo.
 2. **Vòng lặp MVP:** luyện đề + giải thích + liên kết điểm kiến thức + sổ ôn +
-   SRS + dashboard + bài đọc hiểu khuôn mới + trang chi tiết từ/mẫu + tìm kiếm.
+   SRS + dashboard + trang chi tiết từ/mẫu + tìm kiếm, **ngang hàng với hệ thống
+   học** (`docs/ke-hoach-he-thong-hoc.md`): track Từ vựng, Ngữ pháp, Đọc hiểu
+   theo cấp độ/chủ đề, chia khóa–chương–bài, mỗi bài học mới → luyện tập →
+   kiểm tra chốt → vào SRS; giáo trình là metadata đối chiếu.
 3. **Ra mắt bán:** landing, gói cước, paywall đúng điểm, báo lỗi/chất lượng,
    pháp lý tối thiểu (hộ kinh doanh/công ty, thông báo TMĐT, điều khoản, thuế).
 4. **V1:** so sánh dễ nhầm, nghe hiểu, thi thử mô phỏng, lộ trình ngày thi,
