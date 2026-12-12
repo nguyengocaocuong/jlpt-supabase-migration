@@ -318,6 +318,7 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
         <button class="btn small coral axis-btn" data-axis="level" onclick="showAxis('level')">Theo cấp độ</button>
         <button class="btn small axis-btn" data-axis="topic" onclick="showAxis('topic')" style="box-shadow:none">Theo chủ đề</button>
         <button class="btn small axis-btn" data-axis="book" onclick="showAxis('book')" style="box-shadow:none">Theo giáo trình</button>
+        <button class="btn small axis-btn" data-axis="mixed" onclick="showAxis('mixed')" style="box-shadow:none">Học lẫn lộn</button>
       </span>
     </div>
 
@@ -347,14 +348,14 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
     <!-- Trục: theo chủ đề -->
     <div class="axis-view" id="axis-topic" style="margin-top:22px;display:none">
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">Công việc</span><div class="display" style="font-size:22px;margin:11px 0 2px">128 bài</div><p class="ink2 small">Từ vựng · ngữ pháp · kính ngữ</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sakura">Y tế &amp; sức khỏe</span><div class="display" style="font-size:22px;margin:11px 0 2px">42 bài</div><p class="ink2 small">Từ vựng · kaiwa bệnh viện</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip amber">Cảm xúc &amp; tính cách</span><div class="display" style="font-size:22px;margin:11px 0 2px">38 bài</div><p class="ink2 small">Từ vựng nâng cao N2–N1</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip teal">Xã hội &amp; thời sự</span><div class="display" style="font-size:22px;margin:11px 0 2px">56 bài</div><p class="ink2 small">Đọc hiểu · từ vựng N1</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip grape">Khoa học &amp; công nghệ</span><div class="display" style="font-size:22px;margin:11px 0 2px">44 bài</div><p class="ink2 small">Đọc hiểu · thuật ngữ IT</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip coral">Văn hóa &amp; lịch sử</span><div class="display" style="font-size:22px;margin:11px 0 2px">36 bài</div><p class="ink2 small">Đọc hiểu · kaiwa</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">Du lịch &amp; đời sống</span><div class="display" style="font-size:22px;margin:11px 0 2px">40 bài</div><p class="ink2 small">Kaiwa · từ vựng N5–N3</p></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip amber">Ẩm thực</span><div class="display" style="font-size:22px;margin:11px 0 2px">28 bài</div><p class="ink2 small">Từ vựng · kaiwa nhà hàng</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">Công việc</span><div class="display" style="font-size:22px;margin:11px 0 2px">128 bài</div><p class="ink2 small">Từ vựng · ngữ pháp · kính ngữ</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sakura">Y tế &amp; sức khỏe</span><div class="display" style="font-size:22px;margin:11px 0 2px">42 bài</div><p class="ink2 small">Từ vựng · kaiwa bệnh viện</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip amber">Cảm xúc &amp; tính cách</span><div class="display" style="font-size:22px;margin:11px 0 2px">38 bài</div><p class="ink2 small">Từ vựng nâng cao N2–N1</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">Xã hội &amp; thời sự</span><div class="display" style="font-size:22px;margin:11px 0 2px">56 bài</div><p class="ink2 small">Đọc hiểu · từ vựng N1</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip grape">Khoa học &amp; công nghệ</span><div class="display" style="font-size:22px;margin:11px 0 2px">44 bài</div><p class="ink2 small">Đọc hiểu · thuật ngữ IT</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip coral">Văn hóa &amp; lịch sử</span><div class="display" style="font-size:22px;margin:11px 0 2px">36 bài</div><p class="ink2 small">Đọc hiểu · kaiwa</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">Du lịch &amp; đời sống</span><div class="display" style="font-size:22px;margin:11px 0 2px">40 bài</div><p class="ink2 small">Kaiwa · từ vựng N5–N3</p></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip amber">Ẩm thực</span><div class="display" style="font-size:22px;margin:11px 0 2px">28 bài</div><p class="ink2 small">Từ vựng · kaiwa nhà hàng</p></div>
       </div>
       <p class="small muted" style="margin-top:16px">Học theo chủ đề vẫn tính vào tiến độ cấp độ và lịch ôn SRS chung.</p>
     </div>
@@ -362,20 +363,46 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
     <!-- Trục: theo giáo trình -->
     <div class="axis-view" id="axis-book" style="margin-top:22px;display:none">
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">N5</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 I</h3><p class="ink2 small">Bài 1–25 · đối chiếu từng bài học của sách</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">N4</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 II</h3><p class="ink2 small">Bài 26–50 · gồm mẫu 〜てしまう bài 29</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip teal">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">できる日本語</h3><p class="ink2 small">Theo tình huống giao tiếp thực tế</p><div class="progress" style="margin-top:13px"><i style="width:64%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sakura">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">まるごと</h3><p class="ink2 small">Ngôn ngữ + văn hóa theo chủ đề</p><div class="progress" style="margin-top:13px"><i style="width:41%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div></div>
-        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('grammar')"><span class="chip coral">N3–N1</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">新完全マスター</h3><p class="ink2 small">文法・語彙・読解・聴解 theo tuần</p><div class="progress" style="margin-top:13px"><i style="width:47%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
-        <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip amber">N3–N1</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">日本語総まとめ</h3><p class="ink2 small">Ôn cấp tốc 6–8 tuần trước kỳ thi</p><div class="progress" style="margin-top:13px"><i style="width:33%;background:linear-gradient(90deg,var(--amber),#FFC95E)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">N5</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 I</h3><p class="ink2 small">Bài 1–25 · đối chiếu từng bài học của sách</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">N4</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 II</h3><p class="ink2 small">Bài 26–50 · gồm mẫu 〜てしまう bài 29</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">できる日本語</h3><p class="ink2 small">Theo tình huống giao tiếp thực tế</p><div class="progress" style="margin-top:13px"><i style="width:64%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sakura">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">まるごと</h3><p class="ink2 small">Ngôn ngữ + văn hóa theo chủ đề</p><div class="progress" style="margin-top:13px"><i style="width:41%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip coral">N3–N1</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">新完全マスター</h3><p class="ink2 small">文法・語彙・読解・聴解 theo tuần</p><div class="progress" style="margin-top:13px"><i style="width:47%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip amber">N3–N1</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">日本語総まとめ</h3><p class="ink2 small">Ôn cấp tốc 6–8 tuần trước kỳ thi</p><div class="progress" style="margin-top:13px"><i style="width:33%;background:linear-gradient(90deg,var(--amber),#FFC95E)"></i></div></div>
       </div>
-      <p class="small muted" style="margin-top:16px">Giáo trình là đường đối chiếu: bài học gắn vị trí trong sách, nội dung giải thích do Mochi biên soạn.
+      <p class="small muted" style="margin-top:16px">Mỗi bộ giáo trình chia chương, mỗi chương nhiều bài; bấm vào một bộ để xem cấu trúc. Giáo trình là đường đối chiếu: bài học gắn vị trí trong sách, nội dung giải thích do Mochi biên soạn.
       Đổi sách không học lại — tiến độ dùng chung.</p>
+    </div>
+
+    <!-- Trục: học lẫn lộn -->
+    <div class="axis-view" id="axis-mixed" style="margin-top:22px;display:none">
+      <div class="card" style="border-top:9px solid var(--amber);display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+        <img data-img="mascot-main" alt="" style="width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:top">
+        <div style="flex:1;min-width:260px">
+          <h3 style="font-size:21px">Phiên học lẫn lộn hôm nay · 15 phút</h3>
+          <p class="ink2 small" style="margin-top:5px">Mochi trộn từ vựng, ngữ pháp, kanji, đọc và nghe theo đúng điểm yếu của bạn —
+          không theo sách, không theo thứ tự cố định. Học xong vẫn tính vào tiến độ chung.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+            <span class="chip sky">6 từ vựng</span><span class="chip coral">4 mẫu ngữ pháp</span>
+            <span class="chip sakura">3 kanji</span><span class="chip teal">1 đoạn đọc</span><span class="chip grape">2 câu nghe</span>
+          </div>
+        </div>
+        <button class="btn coral" onclick="go('lesson')">Bắt đầu phiên</button>
+      </div>
     </div>
   </div>
 
   <!-- ===== Panel BJT ===== -->
   <div class="program-panel" id="panel-bjt" style="margin-top:26px;display:none">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px">
+      <strong class="display" style="font-size:18px;margin-right:4px">Hạng:</strong>
+      <button class="btn small level-pill" onclick="pickLevel(this)">J5 · 0–200</button>
+      <button class="btn small level-pill" onclick="pickLevel(this)">J4 · 200–320</button>
+      <button class="btn small level-pill" onclick="pickLevel(this)">J3 · 320–420</button>
+      <button class="btn small coral level-pill" onclick="pickLevel(this)">J2 · 420–530 · mục tiêu</button>
+      <button class="btn small level-pill" onclick="pickLevel(this)">J1 · 530–600</button>
+      <button class="btn small level-pill" onclick="pickLevel(this)">J1+ · 600–800</button>
+    </div>
     <div class="card" style="border-top:9px solid var(--grape);display:flex;gap:20px;align-items:center">
       <img data-img="mascot-reading" alt="" style="width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:top;flex:0 0 auto">
       <div style="flex:1">
@@ -413,11 +440,11 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
     </div>
     <h3 style="font-size:21px;margin:28px 0 15px">Kính ngữ theo tình huống công sở</h3>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">Email công sở</span><div class="display" style="font-size:22px;margin:11px 0 2px">16 bài</div><p class="ink2 small">Mẫu email dùng ngay: nhờ vả, báo cáo, xin lỗi, nhắc việc</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip amber">Điện thoại</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Nhận cuộc gọi, chuyển máy, hẹn gọi lại 折り返し</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip teal">Họp &amp; báo cáo</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">朝会, báo cáo tiến độ, Horenso 報連相</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sakura">Tiếp khách</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Đón khách, giới thiệu, tiễn khách, danh thiếp</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip coral">Xin lỗi &amp; nhờ vả</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Mức độ xin lỗi theo lỗi, từ chối khéo</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">Email công sở</span><div class="display" style="font-size:22px;margin:11px 0 2px">16 bài</div><p class="ink2 small">Mẫu email dùng ngay: nhờ vả, báo cáo, xin lỗi, nhắc việc</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip amber">Điện thoại</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Nhận cuộc gọi, chuyển máy, hẹn gọi lại 折り返し</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">Họp &amp; báo cáo</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">朝会, báo cáo tiến độ, Horenso 報連相</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sakura">Tiếp khách</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Đón khách, giới thiệu, tiễn khách, danh thiếp</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip coral">Xin lỗi &amp; nhờ vả</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Mức độ xin lỗi theo lỗi, từ chối khéo</p></div>
       <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('grammar')"><span class="chip grape">Lỗi người Việt hay mắc</span><div class="display" style="font-size:22px;margin:11px 0 2px">15 bài</div><p class="ink2 small">Dùng ngược tôn kính/khiêm nhường, 内・外 nhầm lẫn</p></div>
     </div>
   </div>
@@ -425,14 +452,14 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
   <!-- ===== Panel Kaiwa ===== -->
   <div class="program-panel" id="panel-kaiwa" style="margin-top:26px;display:none">
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">Mua sắm</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">Siêu thị, konbini, đổi trả hàng</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sakura">Bệnh viện</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Mô tả triệu chứng, đặt hẹn khám</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip teal">Nhà ở</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Thuê nhà, thủ tục, hàng xóm</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip amber">Trường học</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Lớp học, giáo viên, bạn bè</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip grape">Công sở thường ngày</span><div class="display" style="font-size:22px;margin:11px 0 2px">16 bài</div><p class="ink2 small">Chào hỏi đồng nghiệp, giờ nghỉ, tiệc công ty</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip coral">Du lịch</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">Tàu xe, khách sạn, hỏi đường</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip sky">Nhà hàng</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Đặt bàn, gọi món, thanh toán</p></div>
-      <div class="card hover" style="cursor:pointer;padding:20px"><span class="chip teal">Thủ tục hành chính</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Shiyakusho, ngân hàng, bưu điện</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">Mua sắm</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">Siêu thị, konbini, đổi trả hàng</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sakura">Bệnh viện</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Mô tả triệu chứng, đặt hẹn khám</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">Nhà ở</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Thuê nhà, thủ tục, hàng xóm</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip amber">Trường học</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Lớp học, giáo viên, bạn bè</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip grape">Công sở thường ngày</span><div class="display" style="font-size:22px;margin:11px 0 2px">16 bài</div><p class="ink2 small">Chào hỏi đồng nghiệp, giờ nghỉ, tiệc công ty</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip coral">Du lịch</span><div class="display" style="font-size:22px;margin:11px 0 2px">14 bài</div><p class="ink2 small">Tàu xe, khách sạn, hỏi đường</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">Nhà hàng</span><div class="display" style="font-size:22px;margin:11px 0 2px">10 bài</div><p class="ink2 small">Đặt bàn, gọi món, thanh toán</p></div>
+      <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">Thủ tục hành chính</span><div class="display" style="font-size:22px;margin:11px 0 2px">12 bài</div><p class="ink2 small">Shiyakusho, ngân hàng, bưu điện</p></div>
     </div>
     <p class="small muted" style="margin-top:16px">Mỗi bài kaiwa: hội thoại mẫu có audio từng lượt → phân tích mẫu câu → điền lượt thoại → đóng vai theo kịch bản.</p>
   </div>
@@ -1100,10 +1127,10 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
       <p class="ink2" style="margin-top:9px;font-size:16.5px">Chọn mục tiêu chính, Mochi xếp lộ trình và lịch ôn theo đúng đích đến.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px" id="goal-grid">
-      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;border:3px solid var(--coral);padding:22px"><span class="chip coral">JLPT</span><h3 style="font-size:20px;margin:12px 0 4px">Thi JLPT N1</h3><p class="ink2 small">Kỳ thi tháng 12 · còn 142 ngày</p></div>
-      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip grape">BJT</span><h3 style="font-size:20px;margin:12px 0 4px">Nâng hạng BJT lên J2</h3><p class="ink2 small">Tiếng Nhật công sở cho công việc</p></div>
-      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip amber">Tôn kính ngữ</span><h3 style="font-size:20px;margin:12px 0 4px">Kính ngữ đi làm</h3><p class="ink2 small">Email, họp, báo cáo với cấp trên</p></div>
-      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip teal">Kaiwa</span><h3 style="font-size:20px;margin:12px 0 4px">Sống ở Nhật tự tin</h3><p class="ink2 small">Hội thoại hằng ngày theo tình huống</p></div>
+      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;border:3px solid var(--coral);padding:22px"><span class="chip coral">JLPT</span><h3 style="font-size:20px;margin:12px 0 4px">Luyện thi JLPT</h3><p class="ink2 small">N5 đến N1 · chọn cấp độ ở bước sau</p></div>
+      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip grape">BJT</span><h3 style="font-size:20px;margin:12px 0 4px">Tiếng Nhật công sở BJT</h3><p class="ink2 small">Hạng J5 đến J1+ · chọn mục tiêu ở bước sau</p></div>
+      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip amber">Tôn kính ngữ</span><h3 style="font-size:20px;margin:12px 0 4px">Tôn kính ngữ</h3><p class="ink2 small">Ba hệ kính ngữ · học theo tình huống</p></div>
+      <div class="card hover goal-card" onclick="pickGoal(this)" style="cursor:pointer;padding:22px"><span class="chip teal">Kaiwa</span><h3 style="font-size:20px;margin:12px 0 4px">Kaiwa hội thoại</h3><p class="ink2 small">Đời sống, công việc, du lịch theo tình huống</p></div>
     </div>
     <div style="display:flex;gap:13px;justify-content:center;margin-top:32px">
       <button class="btn big" onclick="showLanding()">Quay lại</button>
