@@ -363,7 +363,7 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
     <!-- Trục: theo giáo trình -->
     <div class="axis-view" id="axis-book" style="margin-top:22px;display:none">
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">N5</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 I</h3><p class="ink2 small">Bài 1–25 · đối chiếu từng bài học của sách</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+        <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('book-detail')"><span class="chip sky">N5</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 I</h3><p class="ink2 small">Bài 1–25 · đối chiếu từng bài học của sách</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
         <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sky">N4</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">みんなの日本語 II</h3><p class="ink2 small">Bài 26–50 · gồm mẫu 〜てしまう bài 29</p><div class="progress" style="margin-top:13px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
         <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip teal">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">できる日本語</h3><p class="ink2 small">Theo tình huống giao tiếp thực tế</p><div class="progress" style="margin-top:13px"><i style="width:64%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div></div>
         <div class="card hover" style="cursor:pointer;padding:20px" onclick="go('course')"><span class="chip sakura">N5–N3</span><h3 class="jp" style="font-size:20px;margin:11px 0 3px">まるごと</h3><p class="ink2 small">Ngôn ngữ + văn hóa theo chủ đề</p><div class="progress" style="margin-top:13px"><i style="width:41%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div></div>
@@ -1586,6 +1586,284 @@ h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
   </div>
 </section>
 
+
+<!-- ===== Danh sách giáo trình ===== -->
+<section class="screen" id="screen-books">
+  <div class="small muted">Học › JLPT › Theo giáo trình › <strong style="color:var(--ink)">Tất cả bộ giáo trình</strong></div>
+  <h2 style="font-size:34px;margin-top:10px">Học theo bộ giáo trình bạn đang dùng</h2>
+  <p class="ink2" style="margin:7px 0 22px;font-size:16px">Mỗi bộ chia chương và bài đúng cấu trúc sách. Bài học giải thích bằng tiếng Việt, tiến độ dùng chung với mọi đường học khác.</p>
+  <div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px">
+    <button class="btn small coral">Tất cả</button><button class="btn small">Sơ cấp N5–N4</button>
+    <button class="btn small">Trung cấp N3–N2</button><button class="btn small">Cao cấp N1</button>
+    <button class="btn small">Luyện thi</button><button class="btn small">Công sở</button>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+    <div class="card hover" style="cursor:pointer" onclick="go('book-detail')"><span class="chip sky">N5</span> <span class="chip teal">25 bài</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">みんなの日本語 I</h3>
+      <p class="ink2 small" style="line-height:1.75">Bộ kinh điển cho người mới. Đối chiếu từng bài, kèm hội thoại và bài tập của sách.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:100%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div>
+      <span class="small muted">Hoàn thành 25/25 bài</span></div>
+    <div class="card hover" style="cursor:pointer;border:3px solid var(--coral)" onclick="go('book-detail')"><span class="chip sky">N4</span> <span class="chip teal">25 bài</span> <span class="chip coral">Đang học</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">みんなの日本語 II</h3>
+      <p class="ink2 small" style="line-height:1.75">Bài 26–50. Bạn đang ở bài 29: 〜てしまう, 〜ておく, 〜てみる.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:16%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div>
+      <span class="small muted">4/25 bài · học tiếp bài 29</span></div>
+    <div class="card hover" style="cursor:pointer" onclick="go('book-detail')"><span class="chip teal">N5–N3</span> <span class="chip amber">3 tập</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">できる日本語</h3>
+      <p class="ink2 small" style="line-height:1.75">Học theo tình huống giao tiếp thật: mua sắm, bệnh viện, nơi làm việc.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:64%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div>
+      <span class="small muted">Tập sơ cấp · bài 9/15</span></div>
+    <div class="card hover" style="cursor:pointer" onclick="go('book-detail')"><span class="chip sakura">N5–N3</span> <span class="chip amber">Ngôn ngữ + văn hóa</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">まるごと</h3>
+      <p class="ink2 small" style="line-height:1.75">Giáo trình của Japan Foundation, mạnh về hội thoại và hiểu văn hóa Nhật.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:41%;background:linear-gradient(90deg,var(--sakura),#FFB3C9)"></i></div>
+      <span class="small muted">A2 · chủ đề 5/9</span></div>
+    <div class="card hover" style="cursor:pointer" onclick="go('book-detail')"><span class="chip coral">N3–N1</span> <span class="chip grape">Luyện thi</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">新完全マスター</h3>
+      <p class="ink2 small" style="line-height:1.75">文法・語彙・読解・聴解 chia theo tuần, bám sát cấu trúc đề JLPT.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:47%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div>
+      <span class="small muted">N2 文法 · tuần 4/8</span></div>
+    <div class="card hover" style="cursor:pointer" onclick="go('book-detail')"><span class="chip amber">N3–N1</span> <span class="chip grape">Ôn cấp tốc</span>
+      <h3 class="jp" style="font-size:22px;margin:13px 0 5px">日本語総まとめ</h3>
+      <p class="ink2 small" style="line-height:1.75">Tổng ôn 6–8 tuần trước kỳ thi: mỗi ngày một phần nhỏ, đủ mọi kỹ năng.</p>
+      <div class="progress" style="margin:14px 0 8px"><i style="width:33%;background:linear-gradient(90deg,var(--amber),#FFC95E)"></i></div>
+      <span class="small muted">N2 · tuần 2/6</span></div>
+  </div>
+  <p class="small muted" style="margin-top:18px">Giáo trình là đường đối chiếu vị trí bài học; phần giải thích, ví dụ và bài tập do Mochi biên soạn bằng tiếng Việt, không sao chép sách.</p>
+</section>
+
+<!-- ===== Chi tiết một bộ giáo trình ===== -->
+<section class="screen" id="screen-book-detail">
+  <div class="small muted">Học › JLPT › Theo giáo trình › <strong style="color:var(--ink)">みんなの日本語 II</strong></div>
+  <div class="card" style="margin-top:16px;border-top:9px solid var(--sky);display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+    <img data-img="mascot-reading" alt="" style="width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:top">
+    <div style="flex:1;min-width:280px">
+      <span class="chip sky">N4</span> <span class="chip teal">25 bài · bài 26–50</span>
+      <h2 class="jp" style="font-size:30px;margin:10px 0 5px">みんなの日本語 II</h2>
+      <p class="ink2">Mỗi bài gồm từ vựng, ngữ pháp, hội thoại, đọc và luyện tập. Học bài nào cũng tính vào tiến độ N4 chung.</p>
+      <div class="progress" style="margin:14px 0 8px;max-width:520px"><i style="width:16%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div>
+      <span class="small muted">4/25 bài hoàn thành · 186/640 từ đã vững</span>
+    </div>
+    <button class="btn coral big" onclick="go('book-lesson')">Học tiếp bài 29 →</button>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;align-items:start">
+    <div class="card">
+      <h3 style="font-size:20px">Chương 1 · Bài 26–30</h3>
+      <div style="display:flex;flex-direction:column;gap:11px;margin-top:16px">
+        <div class="lesson-row done" onclick="go('book-lesson')"><span class="num">26</span><div style="flex:1"><strong class="jp">〜んです</strong><p class="ink2 small">Giải thích lý do, hỏi han quan tâm</p></div><span class="chip teal">xong</span></div>
+        <div class="lesson-row done" onclick="go('book-lesson')"><span class="num">27</span><div style="flex:1"><strong class="jp">可能形</strong><p class="ink2 small">Thể khả năng: 食べられる、見える、聞こえる</p></div><span class="chip teal">xong</span></div>
+        <div class="lesson-row done" onclick="go('book-lesson')"><span class="num">28</span><div style="flex:1"><strong class="jp">〜ながら</strong><p class="ink2 small">Vừa làm việc này vừa làm việc kia</p></div><span class="chip teal">xong</span></div>
+        <div class="lesson-row current" onclick="go('book-lesson')"><span class="num">29</span><div style="flex:1"><strong class="jp">〜てしまう・〜ておく・〜てみる</strong><p class="ink2 small">Hoàn tất, chuẩn bị trước, thử làm</p></div><span class="chip coral">đang học</span></div>
+        <div class="lesson-row" onclick="go('book-lesson')"><span class="num">30</span><div style="flex:1"><strong class="jp">〜てあります</strong><p class="ink2 small">Trạng thái do ai đó cố ý tạo ra</p></div><span class="chip sky">chưa học</span></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="card">
+        <h3 style="font-size:20px">Chương 2 · Bài 31–35</h3>
+        <div style="display:flex;flex-direction:column;gap:11px;margin-top:16px">
+          <div class="lesson-row" onclick="go('book-lesson')"><span class="num">31</span><div style="flex:1"><strong class="jp">意向形</strong><p class="ink2 small">Thể ý chí, rủ rê và dự định</p></div></div>
+          <div class="lesson-row" onclick="go('book-lesson')"><span class="num">32</span><div style="flex:1"><strong class="jp">〜たほうがいい</strong><p class="ink2 small">Khuyên nên và không nên</p></div></div>
+          <div class="lesson-row" onclick="go('book-lesson')"><span class="num">33</span><div style="flex:1"><strong class="jp">命令形・禁止形</strong><p class="ink2 small">Mệnh lệnh và cấm đoán</p></div></div>
+          <div class="lesson-row" onclick="go('book-lesson')"><span class="num">34</span><div style="flex:1"><strong class="jp">〜とおりに</strong><p class="ink2 small">Làm đúng như hướng dẫn</p></div></div>
+          <div class="lesson-row" onclick="go('book-lesson')"><span class="num">35</span><div style="flex:1"><strong class="jp">条件形 〜ば</strong><p class="ink2 small">Câu điều kiện, so sánh với 〜たら</p></div></div>
+        </div>
+      </div>
+      <div class="card" style="border-top:9px solid var(--amber)">
+        <h3 style="font-size:19px">Đổi sách không học lại</h3>
+        <p class="ink2 small" style="margin-top:9px;line-height:1.8">Từ và mẫu bạn học ở bộ này được đánh dấu đã biết ở mọi bộ khác. Chuyển sang できる日本語, bài trùng nội dung tự rút gọn.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Một bài trong giáo trình ===== -->
+<section class="screen" id="screen-book-lesson">
+  <div class="small muted">みんなの日本語 II › <strong style="color:var(--ink)">Bài 29</strong></div>
+  <h2 style="font-size:32px;margin-top:10px">Bài 29 · <span class="jp">〜てしまう・〜ておく・〜てみる</span></h2>
+  <p class="ink2" style="margin:7px 0 24px;font-size:16px">Một bài học trọn vẹn trong khoảng 25 phút, chia 5 phần. Làm dở phần nào, lần sau vào đúng chỗ đó.</p>
+  <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card hover" style="display:flex;gap:17px;align-items:center;cursor:pointer" onclick="go('lesson-vocab')">
+        <span class="num" style="background:var(--sky-soft);color:#1D6FD1;width:50px;height:50px;font-size:19px">1</span>
+        <div style="flex:1"><h3 style="font-size:19px">Từ vựng mới · 24 từ</h3><p class="ink2 small" style="margin-top:4px">壊れる、落とす、忘れる、片付ける… học qua cụm cố định, vào SRS ngay</p></div>
+        <span class="chip teal">xong</span></div>
+      <div class="card hover" style="display:flex;gap:17px;align-items:center;cursor:pointer;border:3px solid var(--coral)" onclick="go('grammar')">
+        <span class="num" style="background:var(--coral-soft);color:var(--coral-d);width:50px;height:50px;font-size:19px">2</span>
+        <div style="flex:1"><h3 style="font-size:19px">Ngữ pháp · 3 mẫu</h3><p class="ink2 small" style="margin-top:4px">〜てしまう (xong hẳn / lỡ), 〜ておく (chuẩn bị trước), 〜てみる (thử)</p></div>
+        <span class="chip coral">đang học</span></div>
+      <div class="card hover" style="display:flex;gap:17px;align-items:center;cursor:pointer" onclick="go('lesson-dialogue')">
+        <span class="num" style="background:var(--amber-soft);color:#B97A00;width:50px;height:50px;font-size:19px">3</span>
+        <div style="flex:1"><h3 style="font-size:19px">Hội thoại của bài</h3><p class="ink2 small" style="margin-top:4px">Nghe, đọc theo, rồi đóng vai nhân vật trong sách</p></div>
+        <span class="chip sky">chưa học</span></div>
+      <div class="card hover" style="display:flex;gap:17px;align-items:center;cursor:pointer" onclick="go('reading')">
+        <span class="num" style="background:var(--teal-soft);color:#009183;width:50px;height:50px;font-size:19px">4</span>
+        <div style="flex:1"><h3 style="font-size:19px">Đọc hiểu ngắn</h3><p class="ink2 small" style="margin-top:4px">Đoạn văn dùng đúng 3 mẫu của bài, từ khó chạm xem nghĩa</p></div>
+        <span class="chip sky">chưa học</span></div>
+      <div class="card hover" style="display:flex;gap:17px;align-items:center;cursor:pointer" onclick="go('lesson-exercise')">
+        <span class="num" style="background:var(--grape-soft);color:#5B3DF0;width:50px;height:50px;font-size:19px">5</span>
+        <div style="flex:1"><h3 style="font-size:19px">Luyện tập và kiểm tra chốt</h3><p class="ink2 small" style="margin-top:4px">16 câu, giải thích từng câu; đạt 80% là xong bài 29</p></div>
+        <span class="chip sky">chưa học</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="card">
+        <h3 style="font-size:19px">Bài này nối với</h3>
+        <div style="display:flex;flex-direction:column;gap:11px;margin-top:14px">
+          <button class="btn" style="justify-content:flex-start" onclick="go('compare')">So sánh 〜てしまう và 〜ておく</button>
+          <button class="btn" style="justify-content:flex-start" onclick="go('keigo')">Dạng kính ngữ của 3 mẫu này</button>
+          <button class="btn" style="justify-content:flex-start" onclick="go('exam-list')">Câu đề thật từng hỏi mẫu này</button>
+        </div>
+      </div>
+      <div class="card" style="border-top:9px solid var(--teal)">
+        <h3 style="font-size:19px">Sau bài 29 bạn nói được</h3>
+        <p class="jp" style="line-height:1.95;margin-top:11px">資料はもう送ってしまいました。<br>会議の前に読んでおきます。<br>新しい方法を試してみます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Học từ vựng của bài ===== -->
+<section class="screen" id="screen-lesson-vocab">
+  <div class="small muted">Bài 29 › <strong style="color:var(--ink)">Từ vựng mới</strong></div>
+  <h2 style="font-size:32px;margin-top:10px">24 từ của bài 29, học theo cụm</h2>
+  <p class="ink2" style="margin:7px 0 24px;font-size:16px">Không học từ rời: mỗi từ đi với cụm cố định và một câu dùng thật. Học xong tự vào hàng đợi ôn.</p>
+  <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start">
+    <div class="card" style="text-align:center;padding:38px 30px;border-top:9px solid var(--sky)">
+      <span class="chip sky">Thẻ 9/24</span>
+      <div class="jp" style="font-size:56px;margin:22px 0 6px">片付ける</div>
+      <p class="ink2">かたづける · động từ nhóm 2</p>
+      <div style="background:var(--cream);border:2px solid var(--line);border-radius:17px;padding:17px;margin-top:22px;text-align:left">
+        <p class="jp" style="font-size:18px;line-height:1.85">会議の前に、机の上を<span class="word-link">片付けておきます</span>。</p>
+        <p class="ink2 small" style="margin-top:7px">Trước cuộc họp, tôi dọn dẹp mặt bàn sẵn. · cụm: 机を片付ける</p>
+      </div>
+      <div style="display:flex;gap:11px;justify-content:center;margin-top:24px;flex-wrap:wrap">
+        <button class="btn">Nghe phát âm</button>
+        <button class="btn coral" onclick="go('book-lesson')">Đã nhớ, thẻ tiếp →</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="font-size:20px">Danh sách từ của bài</h3>
+      <div style="display:flex;flex-direction:column;gap:13px;margin-top:16px">
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">壊れる（こわれる）</span><span class="ink2">bị hỏng</span><span class="chip teal">đã vững</span></div>
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">落とす（おとす）</span><span class="ink2">làm rơi</span><span class="chip teal">đã vững</span></div>
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">忘れる（わすれる）</span><span class="ink2">quên</span><span class="chip amber">đang ôn</span></div>
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">片付ける（かたづける）</span><span class="ink2">dọn dẹp</span><span class="chip coral">đang học</span></div>
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">汚れる（よごれる）</span><span class="ink2">bị bẩn</span><span class="chip sky">chưa học</span></div>
+        <div style="display:flex;justify-content:space-between;gap:12px"><span class="jp">直す（なおす）</span><span class="ink2">sửa chữa</span><span class="chip sky">chưa học</span></div>
+      </div>
+      <button class="btn sky" style="margin-top:19px" onclick="go('flashcards')">Thêm tất cả vào bộ thẻ</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Hội thoại của bài ===== -->
+<section class="screen" id="screen-lesson-dialogue">
+  <div class="small muted">Bài 29 › <strong style="color:var(--ink)">Hội thoại</strong></div>
+  <h2 style="font-size:32px;margin-top:10px">Hội thoại bài 29: quên tài liệu</h2>
+  <p class="ink2" style="margin:7px 0 24px;font-size:16px">Nghe toàn bài, đọc theo từng câu, rồi đóng vai một nhân vật. Từ gạch chân chạm xem nghĩa.</p>
+  <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start">
+    <div class="card">
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <button class="btn amber big">▶ Nghe toàn bài</button>
+        <button class="btn">0.75×</button><button class="btn amber">1.0×</button>
+        <span class="small muted" style="margin-left:auto">Hiển thị: 漢字 + ふりがな</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:17px;margin-top:24px">
+        <div style="display:flex;gap:13px"><span class="num" style="background:var(--sky-soft);color:#1D6FD1">A</span>
+          <div><p class="jp" style="font-size:19px;line-height:1.85">あ、<span class="word-link">資料</span>を家に<span class="word-link">忘れてしまいました</span>。</p>
+          <p class="ink2 small">Ôi, tôi lỡ quên tài liệu ở nhà mất rồi.</p></div></div>
+        <div style="display:flex;gap:13px"><span class="num" style="background:var(--sakura-soft);color:#C24A73">B</span>
+          <div><p class="jp" style="font-size:19px;line-height:1.85">大丈夫ですよ。コピーを<span class="word-link">取っておきました</span>から。</p>
+          <p class="ink2 small">Không sao đâu. Tôi đã photo sẵn một bản rồi.</p></div></div>
+        <div style="display:flex;gap:13px"><span class="num" style="background:var(--sky-soft);color:#1D6FD1">A</span>
+          <div><p class="jp" style="font-size:19px;line-height:1.85">助かりました。今度から前日に<span class="word-link">準備しておきます</span>。</p>
+          <p class="ink2 small">May quá. Lần sau tôi sẽ chuẩn bị từ hôm trước.</p></div></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="card" style="border-top:9px solid var(--amber)">
+        <h3 style="font-size:19px">Đóng vai nhân vật A</h3>
+        <p class="ink2 small" style="margin:10px 0 15px;line-height:1.8">Mochi đọc vai B, bạn nói vai A. Chấm phát âm từng câu, sai mẫu 〜てしまう sẽ nhắc ngay.</p>
+        <button class="btn amber" onclick="go('kaiwa')">Bắt đầu đóng vai</button>
+      </div>
+      <div class="card">
+        <h3 style="font-size:19px">Mẫu trong hội thoại</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
+          <button class="btn" style="justify-content:flex-start" onclick="go('grammar')">忘れてしまいました — lỡ quên</button>
+          <button class="btn" style="justify-content:flex-start" onclick="go('grammar')">取っておきました — đã chuẩn bị sẵn</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Luyện tập của bài ===== -->
+<section class="screen" id="screen-lesson-exercise">
+  <div class="small muted">Bài 29 › <strong style="color:var(--ink)">Luyện tập</strong></div>
+  <h2 style="font-size:32px;margin-top:10px">Luyện tập bài 29</h2>
+  <p class="ink2" style="margin:7px 0 24px;font-size:16px">16 câu trộn 4 dạng: chọn mẫu, điền dạng đúng, dịch câu, nghe chọn. Sai câu nào giải thích ngay câu đó.</p>
+  <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center"><span class="chip grape">Câu 6/16 · Chọn mẫu đúng</span><span class="small muted">Đúng 5/5</span></div>
+      <div class="progress" style="margin:16px 0 20px"><i style="width:38%;background:linear-gradient(90deg,var(--grape),#9D85FF)"></i></div>
+      <p class="jp" style="font-size:21px;line-height:1.9">明日の会議のために、資料を（　　）。</p>
+      <p class="ink2 small" style="margin-top:6px">Ý muốn nói: chuẩn bị sẵn tài liệu cho cuộc họp ngày mai.</p>
+      <div style="display:flex;flex-direction:column;gap:11px;margin-top:18px">
+        <button class="opt" onclick="pick(this,false)">1　読んでしまいました</button>
+        <button class="opt" onclick="pick(this,true)">2　読んでおきました</button>
+        <button class="opt" onclick="pick(this,false)">3　読んでみました</button>
+        <button class="opt" onclick="pick(this,false)">4　読んでいました</button>
+      </div>
+      <div class="feedback" style="display:none;margin-top:16px"></div>
+    </div>
+    <div class="card">
+      <h3 style="font-size:20px">Tiến độ bài 29</h3>
+      <div style="display:flex;flex-direction:column;gap:13px;margin-top:16px">
+        <div style="display:flex;justify-content:space-between"><span class="ink2">Từ vựng</span><span class="chip teal">xong</span></div>
+        <div style="display:flex;justify-content:space-between"><span class="ink2">Ngữ pháp</span><span class="chip coral">đang học</span></div>
+        <div style="display:flex;justify-content:space-between"><span class="ink2">Hội thoại</span><span class="chip sky">chưa học</span></div>
+        <div style="display:flex;justify-content:space-between"><span class="ink2">Luyện tập</span><span class="chip amber">6/16 câu</span></div>
+      </div>
+      <button class="btn coral" style="margin-top:19px" onclick="go('checkpoint')">Tới kiểm tra chốt bài</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Điểm khác biệt ===== -->
+<section class="screen" id="screen-diff">
+  <div class="small muted">Giới thiệu › <strong style="color:var(--ink)">Điểm khác biệt</strong></div>
+  <h2 style="font-size:34px;margin-top:10px">Vì sao học ở Mochi khác các web khác</h2>
+  <p class="ink2" style="margin:7px 0 24px;font-size:16px">Web khác cho bạn đáp án. Mochi cho bạn hiểu vì sao mình sai, rồi dẫn đúng bài học để không sai lại.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+    <div class="card hover" style="border-top:9px solid var(--coral)"><span class="chip coral">Khác biệt 1</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Giải thích từng phương án sai</h3>
+      <p class="ink2 small" style="line-height:1.8">Không chỉ đáp án đúng: từng lựa chọn sai sai ở đâu, vì sao không hợp ngữ cảnh — bằng tiếng Việt tự nhiên.</p></div>
+    <div class="card hover" style="border-top:9px solid var(--teal)"><span class="chip teal">Khác biệt 2</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Vòng lặp sai → học → ôn</h3>
+      <p class="ink2 small" style="line-height:1.8">Làm đề sai câu nào, hệ thống chỉ đúng điểm yếu, mở bài học khắc phục, rồi đưa vào SRS. Một hệ thống, không rời rạc.</p></div>
+    <div class="card hover" style="border-top:9px solid var(--sky)"><span class="chip sky">Khác biệt 3</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Mọi thứ liên kết nhau</h3>
+      <p class="ink2 small" style="line-height:1.8">Từ gạch chân chạm xem nghĩa, một mẫu tra được biến thể kính ngữ và hội thoại thường, bài học nối thẳng tới câu đề thật.</p></div>
+    <div class="card hover" style="border-top:9px solid var(--amber)"><span class="chip amber">Khác biệt 4</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Nhiều đường, một tiến độ</h3>
+      <p class="ink2 small" style="line-height:1.8">Theo cấp độ, chủ đề, giáo trình hay học lẫn lộn — đổi đường không học lại, vì tiến độ tính trên kiến thức, không tính trên sách.</p></div>
+    <div class="card hover" style="border-top:9px solid var(--grape)"><span class="chip grape">Khác biệt 5</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Trung thực về đáp án</h3>
+      <p class="ink2 small" style="line-height:1.8">JEES không công bố đáp án chính thức. Câu tranh cãi gắn cờ công khai, giải thích cả hai phía, không mạo danh đáp án chuẩn.</p></div>
+    <div class="card hover" style="border-top:9px solid var(--sakura)"><span class="chip sakura">Khác biệt 6</span>
+      <h3 style="font-size:20px;margin:12px 0 7px">Không quảng cáo, không phạt sai</h3>
+      <p class="ink2 small" style="line-height:1.8">Không hearts, không trừ điểm vì sai, không khóa bài đang học dở. Giá minh bạch, tính năng đã mua không bị cắt.</p></div>
+  </div>
+  <div class="card" style="margin-top:20px;padding:0;overflow:hidden">
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;font-weight:800;background:var(--cream);padding:16px 20px">
+      <span>Tiêu chí</span><span style="color:var(--coral-d)">Mochi</span><span>Web luyện đề</span><span>App học từ vựng</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;padding:15px 20px;border-top:2px solid var(--line)"><span class="ink2">Giải thích vì sao từng phương án sai</span><strong>Có, tiếng Việt</strong><span class="ink2">Thường chỉ đáp án</span><span class="ink2">Không có đề</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;padding:15px 20px;border-top:2px solid var(--line)"><span class="ink2">Sai → bài học khắc phục → SRS</span><strong>Một vòng lặp</strong><span class="ink2">Rời rạc</span><span class="ink2">Chỉ SRS</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;padding:15px 20px;border-top:2px solid var(--line)"><span class="ink2">Giáo trình + chủ đề + cấp độ chung tiến độ</span><strong>Có</strong><span class="ink2">Không</span><span class="ink2">Một đường cố định</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;padding:15px 20px;border-top:2px solid var(--line)"><span class="ink2">Kính ngữ, BJT, kaiwa cho người đi làm</span><strong>Có</strong><span class="ink2">Hiếm</span><span class="ink2">Hiếm</span></div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;padding:15px 20px;border-top:2px solid var(--line)"><span class="ink2">Quảng cáo trong bản miễn phí</span><strong>Không</strong><span class="ink2">Thường có</span><span class="ink2">Thường có</span></div>
+  </div>
+</section>
+
     </div>
   </div>
 </div>
@@ -1829,7 +2107,11 @@ function setAccent(i){
     ['Thư viện đọc','library','truyện phân cấp'],['Thành tích','achievements','streak + cột mốc'],
     ['Thông báo','notifications','nhắc ôn + điểm yếu'],['Thanh toán','checkout','VietQR / MoMo / thẻ'],
     ['Chạm giới hạn Free','paywall','nâng cấp Pro'],['Báo lỗi nội dung','report','kiểm chứng công khai'],
-    ['Trợ giúp & FAQ','help','hỏi đáp + liên hệ'],['Quên mật khẩu','forgot','link đặt lại']
+    ['Trợ giúp & FAQ','help','hỏi đáp + liên hệ'],['Quên mật khẩu','forgot','link đặt lại'],
+    ['Danh sách giáo trình','books','mọi bộ sách'],['Chi tiết bộ giáo trình','book-detail','chương & bài của sách'],
+    ['Một bài trong giáo trình','book-lesson','5 phần của bài'],['Học từ vựng của bài','lesson-vocab','thẻ + cụm cố định'],
+    ['Hội thoại của bài','lesson-dialogue','nghe + đóng vai'],['Luyện tập của bài','lesson-exercise','4 dạng câu'],
+    ['Điểm khác biệt','diff','so với web khác']
   ];
   var grid=document.getElementById('index-grid');
   if(grid) grid.innerHTML=screens.map(function(s,i){
