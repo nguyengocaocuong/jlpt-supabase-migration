@@ -17,6 +17,8 @@ import Catalog from './components/Catalog.jsx';
 import Auth from './components/Auth.jsx';
 import Srs from './components/Srs.jsx';
 import Shell from './components/Shell.jsx';
+import Dashboard from './components/Dashboard.jsx';
+import LearnHome from './components/LearnHome.jsx';
 import { getSessionUser, onAuthChange, signOut } from './lib/learning.js';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
@@ -429,8 +431,17 @@ export default function App() {
     onLogout: () => signOut(),
   };
 
-  // ---------- HOME ----------
+  // ---------- HOME (dashboard mockup) ----------
   if (screen === 'home') {
+    return (
+      <Shell {...shellProps}>
+        <Dashboard setScreen={setScreen} />
+      </Shell>
+    );
+  }
+
+  // ---------- LUYỆN ĐỀ ----------
+  if (screen === 'exams') {
     return (
       <Shell {...shellProps}>
       <div className="app">
@@ -594,8 +605,15 @@ export default function App() {
   if (screen === 'learn') {
     return (
       <Shell {...shellProps}>
+        <LearnHome setScreen={setScreen} openLessons={() => setScreen('lessons')} />
+      </Shell>
+    );
+  }
+  if (screen === 'lessons') {
+    return (
+      <Shell {...shellProps}>
         <div className="app">
-          <Learn onBack={() => setScreen('home')} />
+          <Learn onBack={() => setScreen('learn')} />
         </div>
       </Shell>
     );

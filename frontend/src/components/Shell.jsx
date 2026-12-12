@@ -1,22 +1,25 @@
 import { useState } from 'react';
+import { SEED } from '../lib/seed.js';
 
-// Khung giao diện Mochi theo mockup: sidebar trái thu gọn được,
-// drawer avatar đổi theme sáng/tối + màu chủ đạo.
+// Khung giao diện Mochi đúng mockup: sidebar phân mục + thanh trên
+// (tìm kiếm, streak, đếm ngược kỳ thi, avatar mở drawer cài đặt).
 const NAV = [
   { key: 'home', label: 'Trang chủ', icon: '⌂' },
-  { key: 'learn', label: 'Học', icon: '📚' },
-  { key: 'catalog', label: 'Danh mục học', icon: '🗂' },
-  { key: 'srs', label: 'Ôn SRS', icon: '🔁' },
-  { key: 'book', label: 'Sổ ôn tập', icon: '📒' },
+  { key: 'learn', label: 'Học', icon: '▤' },
+  { key: 'srs', label: 'Ôn tập', icon: '↻', badge: SEED.due.total },
+  { key: 'exams', label: 'Luyện đề', icon: '✎' },
+  { key: 'book', label: 'Sổ ôn tập', icon: '⚑' },
+  { key: 'catalog', label: 'Danh mục học', icon: '▦' },
 ];
 
-const ACCENTS = [
-  { name: 'San hô', value: '#ff5347' },
-  { name: 'Vàng nắng', value: '#ffb020' },
-  { name: 'Teal', value: '#00b8a9' },
-  { name: 'Tím nho', value: '#7c5cff' },
-  { name: 'Xanh trời', value: '#3e9bff' },
+const PROGRAM_PILLS = [
+  { label: 'JLPT', sub: 'N5–N1', color: '#ff5347', soft: '#ffe9e6' },
+  { label: 'BJT', sub: 'J5–J1+', color: '#7c5cff', soft: '#efe9ff' },
+  { label: 'Tôn kính ngữ', sub: '', color: '#b97d00', soft: '#fff3d6' },
+  { label: 'Kaiwa', sub: '', color: '#00897b', soft: '#e0f7f4' },
 ];
+
+const ACCENTS = ['#ff5347', '#ffb020', '#00b8a9', '#7c5cff', '#3e9bff'];
 
 export default function Shell({ screen, setScreen, user, onLogin, onLogout, children }) {
   const [collapsed, setCollapsed] = useState(false);
@@ -29,18 +32,12 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
     document.documentElement.dataset.theme = next ? 'dark' : 'light';
   }
 
-  function setAccent(v) {
-    document.documentElement.style.setProperty('--accent', v);
-  }
-
   return (
     <div className={`shell ${collapsed ? 'collapsed' : ''}`}>
       <aside className="sidebar">
         <div className="side-logo">
-          <span className="logo-mark">も</span>
-          {!collapsed && <strong>Mochi.</strong>}
-          <button className="side-toggle" onClick={() => setCollapsed((v) => !v)}
-            aria-label="Thu gọn menu">{collapsed ? '›' : '‹'}</button>
+          <img className="logo-img" src="/assets/mascot-main.webp" alt="Mochi" />
+          {!collapsed && <strong>Mochi<span className="logo-dot">.</span></strong>}
         </div>
         <nav className="side-nav">
           {NAV.map((n) => (
@@ -49,24 +46,58 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
               onClick={() => setScreen(n.key)}>
               <span className="side-icon">{n.icon}</span>
               {!collapsed && <span>{n.label}</span>}
+              {!collapsed && n.badge && <span className="side-badge">{n.badge}</span>}
             </button>
           ))}
         </nav>
-        <div className="side-foot">
-          <button className="side-user" onClick={() => setDrawer(true)}>
-            <span className="avatar">{user ? user.email[0].toUpperCase() : '?'}</span>
-            {!collapsed && <span>{user ? user.email : 'Khách'}</span>}
-          </button>
-        </div>
+
+        {!collapsed && (
+          <>
+            <div className="side-section">CHƯƠNG TRÌNH</div>
+            <div className="side-programs">
+              {PROGRAM_PILLS.map((p) => (
+                <button key={p.label} className="side-program" onClick={() => setScreen('learn')}>
+                  <span className="program-pill" style={{ background: p.soft, color: p.color }}>{p.label}</span>
+                  <span className="program-sub">{p.sub}</span>
+                </button>
+              ))}
+            </div>
+            <div className="side-section">CÁ NHÂN</div>
+            <nav className="side-nav">
+              <button className="side-item" onClick={() => setScreen('catalog')}>
+                <span className="side-icon">☆</span><span>Gói Pro</span>
+              </button>
+              <button className="side-item" onClick={() => setDrawer(true)}>
+                <span className="side-icon">⚙</span><span>Cài đặt</span>
+              </button>
+            </nav>
+          </>
+        )}
       </aside>
 
-      <div className="shell-main">{children}</div>
+      <div className="shell-main">
+        <div className="topbar">
+          <button className="topbar-toggle" onClick={() => setCollapsed((v) => !v)}
+            aria-label="Thu gọn menu">▭</button>
+          <label className="topbar-search">
+            <span>⌕</span>
+            <input placeholder="Tìm từ vựng, ngữ pháp, bài học…" />
+            <kbd>Ctrl K</kbd>
+          </label>
+          <span className="topbar-chip streak">🔥 {SEED.streak} ngày</span>
+          <span className="topbar-chip countdown">{SEED.daysToExam} ngày tới kỳ thi</span>
+          <button className="topbar-avatar" onClick={() => setDrawer(true)}>
+            <img src="/assets/mascot-main.webp" alt="Tài khoản" />
+          </button>
+        </div>
+        {children}
+      </div>
 
       {drawer && (
         <div className="drawer-backdrop" onClick={() => setDrawer(false)}>
           <div className="drawer" onClick={(e) => e.stopPropagation()}>
             <div className="drawer-head">
-              <span className="avatar big">{user ? user.email[0].toUpperCase() : '?'}</span>
+              <img className="drawer-avatar" src="/assets/mascot-main.webp" alt="" />
               <div>
                 <strong>{user ? user.email : 'Chưa đăng nhập'}</strong>
                 <div className="subtitle">Gói Free</div>
@@ -80,9 +111,9 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
             <div className="drawer-row">
               <span>Màu chủ đạo</span>
               <span className="accent-row">
-                {ACCENTS.map((a) => (
-                  <button key={a.value} title={a.name} className="accent-dot"
-                    style={{ background: a.value }} onClick={() => setAccent(a.value)} />
+                {ACCENTS.map((v) => (
+                  <button key={v} className="accent-dot" style={{ background: v }}
+                    onClick={() => document.documentElement.style.setProperty('--accent', v)} />
                 ))}
               </span>
             </div>
