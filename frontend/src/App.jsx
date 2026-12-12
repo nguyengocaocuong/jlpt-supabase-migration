@@ -13,6 +13,7 @@ import { DATA_MODE, listExams, getExam, getQuestionsByIds } from './lib/data.js'
 import QuestionView from './components/QuestionView.jsx';
 import { ReviewBookList, ReviewQuiz } from './components/ReviewBook.jsx';
 import Learn from './components/Learn.jsx';
+import Catalog from './components/Catalog.jsx';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
 
@@ -427,6 +428,9 @@ export default function App() {
             <button className="btn" onClick={() => setScreen('learn')}>
               📚 Học (từ vựng · ngữ pháp · 読解)
             </button>
+            <button className="btn" onClick={() => setScreen('catalog')}>
+              🗂️ Danh mục học (DB)
+            </button>
             <button className="btn" onClick={() => setScreen('book')}>
               📒 Sổ ôn tập ({book.length} câu)
             </button>
@@ -556,6 +560,11 @@ export default function App() {
         <Learn onBack={() => setScreen('home')} />
       </div>
     );
+  }
+
+  // ---------- DANH MỤC HỌC (DB) ----------
+  if (screen === 'catalog') {
+    return <Catalog onBack={() => setScreen('home')} />;
   }
 
   // ---------- SỔ ÔN TẬP ----------
