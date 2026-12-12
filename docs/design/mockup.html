@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi — Học tiếng Nhật · Mockup tương tác</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF9F2; --surface:#fff; --ink:#26224A; --ink2:#5B5680; --muted:#9B96B8; --line:#F0E4D8;
+  --coral:#FF5347; --coral-d:#D93A2F; --coral-soft:#FFE9E6;
+  --amber:#FFB020; --amber-d:#D98E00; --amber-soft:#FFF3D9;
+  --teal:#00B8A9; --teal-d:#009183; --teal-soft:#DFF7F4;
+  --grape:#7C5CFF; --grape-d:#5F3FE0; --grape-soft:#EEE9FF;
+  --sky:#3E9BFF; --sky-d:#2478D6; --sky-soft:#E4F1FF;
+  --sakura:#FF8FB1; --sakura-soft:#FFE9F0;
+  --ok:#22B573; --ok-d:#178A55; --ok-soft:#E2F7EC;
+  --font:'Be Vietnam Pro',system-ui,sans-serif;
+  --display:'Baloo 2','Be Vietnam Pro',system-ui,sans-serif;
+  --jp:'Noto Serif JP','Hiragino Mincho ProN',serif;
+  --shadow:0 2px 0 rgba(38,34,74,.04),0 18px 40px rgba(38,34,74,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.jp{font-family:var(--jp)} .muted{color:var(--muted)} .ink2{color:var(--ink2)} .small{font-size:13px}
+h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.22}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:16px;padding:13px 24px;font-family:var(--display);font-size:16px;font-weight:800;cursor:pointer;background:#fff;color:var(--ink);box-shadow:0 4px 0 #E5D9C8;transition:transform .08s,box-shadow .08s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.02)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #E5D9C8}
+.btn.coral{background:linear-gradient(180deg,#FF6B5E,var(--coral));color:#fff;box-shadow:0 4px 0 var(--coral-d)}
+.btn.teal{background:linear-gradient(180deg,#14C9B8,var(--teal));color:#fff;box-shadow:0 4px 0 var(--teal-d)}
+.btn.grape{background:linear-gradient(180deg,#8F73FF,var(--grape));color:#fff;box-shadow:0 4px 0 var(--grape-d)}
+.btn.amber{background:linear-gradient(180deg,#FFBE45,var(--amber));color:#5C3D00;box-shadow:0 4px 0 var(--amber-d)}
+.btn.sky{background:linear-gradient(180deg,#5DAEFF,var(--sky));color:#fff;box-shadow:0 4px 0 var(--sky-d)}
+.btn.small{padding:9px 16px;font-size:14px;border-radius:13px}
+.btn.big{padding:16px 32px;font-size:18px;border-radius:18px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:24px;transition:transform .16s,box-shadow .16s}
+.card.hover:hover{transform:translateY(-4px);box-shadow:0 4px 0 rgba(38,34,74,.04),0 26px 50px rgba(38,34,74,.13)}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.chip.coral{background:var(--coral-soft);color:var(--coral-d)} .chip.teal{background:var(--teal-soft);color:var(--teal-d)}
+.chip.grape{background:var(--grape-soft);color:var(--grape-d)} .chip.sky{background:var(--sky-soft);color:var(--sky-d)}
+.chip.amber{background:var(--amber-soft);color:#9A6500} .chip.sakura{background:var(--sakura-soft);color:#D14D7E}
+.chip.ink{background:var(--ink);color:var(--cream)} .chip.line{background:#fff;border:2px solid var(--line);color:var(--ink2)}
+.progress{height:14px;background:#F3E9DA;border-radius:999px;overflow:hidden}
+.progress i{display:block;height:100%;border-radius:999px;position:relative;overflow:hidden;transition:width .6s cubic-bezier(.22,1,.36,1)}
+.progress i::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);animation:shine 2.4s infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.dots{background-image:radial-gradient(#F3D9C8 2.2px,transparent 2.2px);background-size:22px 22px}
+.tile{width:52px;height:52px;border-radius:17px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.tile svg{width:27px;height:27px}
+/* ===== App shell ===== */
+.shell{display:flex;min-height:100vh}
+.sidebar{width:262px;flex:0 0 auto;background:#fff;border-right:2px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh;overflow:auto}
+.logo{font-family:var(--display);font-weight:800;font-size:26px;padding:0 10px 20px;display:flex;gap:10px;align-items:center;cursor:pointer}
+.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--coral-soft)}
+.logo span{color:var(--coral)}
+.nav-item{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:15px;font-size:15px;font-weight:700;color:var(--ink2);cursor:pointer;transition:background .13s,color .13s}
+.nav-item svg{width:22px;height:22px;flex:0 0 auto}
+.nav-item:hover{background:var(--cream);color:var(--ink)}
+.nav-item.active{background:var(--coral-soft);color:var(--coral-d)}
+.nav-item .badge{margin-left:auto;background:var(--coral);color:#fff;border-radius:999px;font-size:11.5px;font-weight:800;padding:2px 9px;box-shadow:0 2px 0 var(--coral-d)}
+.nav-sec{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:20px 14px 7px}
+.main{flex:1;min-width:0}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(255,249,242,.88);backdrop-filter:blur(10px);border-bottom:2px solid var(--line);padding:14px 36px;display:flex;gap:14px;align-items:center}
+.search{flex:1;max-width:520px;display:flex;gap:10px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:15px;padding:10px 16px;color:var(--muted);font-size:14.5px;cursor:text}
+.search kbd{margin-left:auto;background:var(--cream);border:2px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:1px 8px;font-family:inherit;font-size:12px;font-weight:700}
+.content{max-width:1180px;margin:0 auto;padding:34px 36px 70px}
+.screen{display:none;animation:fade .28s ease}
+.screen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* ===== Landing ===== */
+.landing-nav{max-width:1240px;margin:0 auto;padding:22px 36px;display:flex;align-items:center;gap:30px}
+.hero{max-width:1240px;margin:0 auto;padding:36px 36px 70px;display:grid;grid-template-columns:1.02fr 1fr;gap:52px;align-items:center;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}
+.kana-float{position:absolute;font-family:var(--jp);font-weight:700;color:#fff;border-radius:16px;padding:8px 14px;box-shadow:var(--shadow);animation:floaty 4.5s ease-in-out infinite}
+.stat-num{font-family:var(--display);font-size:26px;font-weight:800}
+.track-card{position:relative;overflow:hidden}
+.track-card::before{content:"";position:absolute;inset:0 0 auto 0;height:9px;background:var(--tc)}
+.opt{width:100%;text-align:left;justify-content:flex-start;font-family:var(--jp);font-size:19px;padding:18px 22px;background:#fff}
+.opt.correct{background:var(--ok-soft);box-shadow:0 4px 0 var(--ok);border:2px solid var(--ok)}
+.opt.wrong{background:var(--coral-soft);box-shadow:0 4px 0 var(--coral);border:2px solid var(--coral)}
+.feedback{display:flex;gap:16px;align-items:center;border-radius:20px;padding:17px 20px;text-align:left}
+.feedback.ok{background:var(--ok-soft);border:2px solid #B9EAD2}
+.feedback img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:top;flex:0 0 auto}
+.ring{transform:rotate(-90deg)} .ring circle{fill:none;stroke-width:11;stroke-linecap:round}
+.lesson-row{display:flex;gap:15px;align-items:center;border:2px solid var(--line);border-radius:19px;padding:15px 19px;background:#fff;transition:transform .14s,border-color .14s;cursor:pointer}
+.lesson-row:hover{transform:translateX(4px);border-color:#E8D5BE}
+.lesson-row.current{border:3px solid var(--sky);background:var(--sky-soft)}
+.num{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;flex:0 0 auto;font-size:17px}
+.sheet{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.sheet span{border:2px solid var(--line);background:#fff;color:var(--ink2);border-radius:11px;height:40px;display:inline-flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:800;cursor:pointer;transition:transform .1s}
+.sheet span:hover{transform:scale(1.08)}
+.sheet span.done{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.sheet span.cur{border-color:var(--coral);color:var(--coral-d);background:var(--coral-soft)}
+.sheet span.unknown{background:var(--amber-soft);border-color:var(--amber);color:#9A6500}
+.popup{position:absolute;width:372px;background:#fff;border:2px solid var(--line);border-radius:24px;box-shadow:0 26px 60px rgba(38,34,74,.24);padding:20px 22px;animation:fade .22s ease;z-index:5}
+.word-link{text-decoration:underline dotted var(--coral) 3px;text-underline-offset:6px;cursor:pointer;border-radius:6px;padding:0 2px}
+.word-link:hover{background:var(--coral-soft)}
+.price-card{display:flex;flex-direction:column}
+.price-card ul{margin:16px 0 24px 19px;display:flex;flex-direction:column;gap:10px;color:var(--ink2)}
+@media (max-width:980px){.sidebar{display:none}.hero{grid-template-columns:1fr}.content{padding:24px 18px 60px}}
+</style>
+</head>
+<body>
+
+<!-- ================= LANDING ================= -->
+<div id="landing" class="dots">
+  <nav class="landing-nav">
+    <div class="logo" style="padding:0"><img src="assets/mascot-main.webp" alt="">Mochi<span>.</span></div>
+    <a href="#" onclick="go('learn');return false" style="font-weight:700" class="ink2">Học</a>
+    <a href="#" onclick="go('exam');return false" style="font-weight:700" class="ink2">Luyện đề</a>
+    <a href="#" onclick="go('grammar');return false" style="font-weight:700" class="ink2">Kính ngữ</a>
+    <a href="#" onclick="go('pricing');return false" style="font-weight:700" class="ink2">Bảng giá</a>
+    <span style="margin-left:auto;display:flex;gap:10px">
+      <button class="btn small" onclick="enterApp()">Đăng nhập</button>
+      <button class="btn coral small" onclick="enterApp()">Học miễn phí</button>
+    </span>
+  </nav>
+  <section class="hero">
+    <span class="blob" style="width:340px;height:340px;background:#FFE3C2;top:-60px;left:-120px"></span>
+    <span class="blob" style="width:260px;height:260px;background:#FFD9E4;bottom:-40px;right:38%"></span>
+    <div style="position:relative">
+      <span class="chip coral">JLPT N3–N1 · Kính ngữ · Business</span>
+      <h1 style="font-size:58px;line-height:1.14;margin:20px 0 18px">Sai câu nào,<br>hiểu <span style="color:var(--coral)">vì sao sai</span> câu đó.</h1>
+      <p class="ink2" style="font-size:18px;max-width:54ch">Học từ vựng, ngữ pháp, đọc hiểu theo bài; làm đề, xem giải thích tiếng Việt
+      từng lựa chọn, học đúng điểm yếu, ôn theo lịch SRS. Một vòng lặp khép kín thay cho 4–5 app rời rạc. Không quảng cáo.</p>
+      <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap">
+        <button class="btn coral big" onclick="enterApp()">Bắt đầu học miễn phí →</button>
+        <button class="btn big" onclick="go('exam')">Xem giải thích mẫu</button>
+      </div>
+      <div style="display:flex;gap:36px;margin-top:38px">
+        <div><div class="stat-num">3.649</div><div class="small muted">câu luyện tập</div></div>
+        <div><div class="stat-num">2.494</div><div class="small muted">giải thích chi tiết</div></div>
+        <div><div class="stat-num" style="color:var(--teal-d)">0</div><div class="small muted">quảng cáo</div></div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <img src="assets/hero-learners.webp" alt="Mochi và các bạn học tiếng Nhật" style="width:100%;border-radius:32px;border:4px solid #fff;box-shadow:0 30px 70px rgba(38,34,74,.18)">
+      <span class="kana-float" style="top:-18px;left:26px;background:var(--sky);animation-delay:.2s">あ</span>
+      <span class="kana-float" style="top:44px;right:-12px;background:var(--grape);animation-delay:1.1s">語</span>
+      <span class="kana-float" style="bottom:52px;left:-20px;background:var(--teal);animation-delay:.7s">読</span>
+      <span class="kana-float" style="bottom:-16px;right:60px;background:var(--amber);color:#5C3D00;animation-delay:1.6s">敬語</span>
+    </div>
+  </section>
+  <section style="max-width:1240px;margin:0 auto;padding:0 36px 84px">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+      <div class="card hover track-card" style="--tc:var(--sky)"><span class="tile" style="background:var(--sky-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="#2478D6" stroke-width="2.2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+        <h3 style="font-size:20px;margin:15px 0 6px">Từ vựng</h3><p class="ink2 small">Theo chủ đề, cấp độ, giáo trình; cụm cố định và ví dụ thật, luyện theo thang nhớ.</p></div>
+      <div class="card hover track-card" style="--tc:var(--coral)"><span class="tile" style="background:var(--coral-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="#D93A2F" stroke-width="2.2" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+        <h3 style="font-size:20px;margin:15px 0 6px">Ngữ pháp</h3><p class="ink2 small">Mẫu dễ nhầm đặt cạnh nhau, biến thể kính ngữ tra chéo, luyện chuyển đổi câu.</p></div>
+      <div class="card hover track-card" style="--tc:var(--teal)"><span class="tile" style="background:var(--teal-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="#009183" stroke-width="2.2" stroke-linecap="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <h3 style="font-size:20px;margin:15px 0 6px">Đọc hiểu</h3><p class="ink2 small">Dạy cách đọc: đọc đề trước, từ khóa, ngắt câu, định vị chứng cứ, loại trừ.</p></div>
+      <div class="card hover track-card" style="--tc:var(--grape)"><span class="tile" style="background:var(--grape-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="#5F3FE0" stroke-width="2.2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3 style="font-size:20px;margin:15px 0 6px">Kính ngữ · Business</h3><p class="ink2 small">Email, điện thoại, báo cáo Horenso cho người đi làm ở Nhật.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= APP SHELL ================= -->
+<div id="app" class="shell" style="display:none">
+  <aside class="sidebar">
+    <div class="logo" onclick="showLanding()"><img src="assets/mascot-main.webp" alt="">Mochi<span>.</span></div>
+    <div class="nav-item" data-nav="dashboard" onclick="go('dashboard')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>Trang chủ</div>
+    <div class="nav-item" data-nav="learn" onclick="go('learn')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Học</div>
+    <div class="nav-item" data-nav="srs" onclick="go('srs')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>Ôn tập<span class="badge">23</span></div>
+    <div class="nav-item" data-nav="exam" onclick="go('exam')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>Luyện đề</div>
+    <div class="nav-item" data-nav="reading" onclick="go('reading')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Đọc hiểu</div>
+    <div class="nav-sec">Track của bạn</div>
+    <div class="nav-item" onclick="go('lesson')"><span class="chip sky">Từ vựng</span>N2</div>
+    <div class="nav-item" onclick="go('grammar')"><span class="chip coral">Ngữ pháp</span>N2</div>
+    <div class="nav-item" onclick="go('reading')"><span class="chip teal">Đọc hiểu</span>N1</div>
+    <div class="nav-item" onclick="go('grammar')"><span class="chip grape">Kính ngữ</span></div>
+    <div class="nav-sec">Cá nhân</div>
+    <div class="nav-item" onclick="go('pricing')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>Gói Pro</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5h0a1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Cài đặt</div>
+    <div style="margin-top:auto;background:linear-gradient(140deg,#FFF3D9,#FFE9E6);border:2px solid #FFE1A8;border-radius:20px;padding:17px;text-align:center">
+      <img src="assets/mascot-celebrate.webp" alt="" style="width:82px;height:82px;border-radius:50%;object-fit:cover;object-position:top">
+      <div class="display" style="font-size:16px;margin-top:8px">Mở toàn bộ vòng lặp</div>
+      <p class="small ink2" style="margin:3px 0 12px">Giải thích từng lựa chọn, SRS không giới hạn</p>
+      <button class="btn coral small" style="width:100%" onclick="go('pricing')">Nâng cấp Pro</button>
+    </div>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Tìm từ vựng, ngữ pháp, bài học…<kbd>Ctrl K</kbd></div>
+      <span style="margin-left:auto;display:flex;gap:10px;align-items:center">
+        <span class="chip amber" style="font-size:14px;padding:8px 16px">🔥 12 ngày</span>
+        <span class="chip coral" style="font-size:14px;padding:8px 16px">142 ngày tới kỳ thi</span>
+        <img src="assets/mascot-main.webp" alt="" style="width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--line)">
+      </span>
+    </div>
+    <div class="content">
+
+<!-- ===== DASHBOARD ===== -->
+<section class="screen" id="screen-dashboard">
+  <div style="display:flex;gap:20px;align-items:center">
+    <img src="assets/mascot-main.webp" alt="" class="bob" style="width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:var(--shadow)">
+    <div>
+      <h2 style="font-size:34px">Chào クオン! Hôm nay mình học tiếp nhé</h2>
+      <p class="ink2" style="margin-top:5px;font-size:16px">Còn <strong style="color:var(--coral)">142 ngày</strong> tới kỳ thi N1 · 23 mục đến hạn ôn · bài đọc hiểu đang dở ở Bài 3</p>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin-top:28px">
+    <div class="card hover" style="border-top:9px solid var(--teal)">
+      <span class="chip teal">読解 — Đọc hiểu · đang học</span>
+      <h3 style="font-size:23px;margin:13px 0 5px">Bài 3: 問題9 中文 — 「勝負を諦めてはいけない」</h3>
+      <p class="ink2 small">押井守 · đề 2015-12 · đang ở phần làm Q51 theo quy trình loại trừ</p>
+      <div class="progress" style="margin:17px 0"><i style="width:62%;background:linear-gradient(90deg,var(--teal),#35D0BA)"></i></div>
+      <button class="btn teal" onclick="go('reading')">▶ Tiếp tục học</button>
+      <button class="btn" onclick="go('learn')">Xem lộ trình</button>
+    </div>
+    <div class="card hover" style="border-top:9px solid var(--coral)">
+      <span class="chip coral">Ôn tập đến hạn</span>
+      <div class="display" style="font-size:48px;line-height:1.12;margin-top:9px">23 mục</div>
+      <p class="ink2 small">14 từ vựng · 6 mẫu ngữ pháp · 3 câu sai</p>
+      <button class="btn coral" style="margin-top:17px" onclick="go('srs')">🔁 Ôn ngay · khoảng 8 phút</button>
+    </div>
+  </div>
+  <h3 style="font-size:22px;margin:34px 0 15px">Track của bạn</h3>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <div class="card hover" onclick="go('lesson')" style="cursor:pointer"><span class="chip sky">Từ vựng N2</span><p class="ink2 small" style="margin:11px 0 13px">Chủ đề Công việc · bài 7/12 · 1.284 từ đã vững</p><div class="progress"><i style="width:58%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div></div>
+    <div class="card hover" onclick="go('grammar')" style="cursor:pointer"><span class="chip coral">Ngữ pháp N2</span><p class="ink2 small" style="margin:11px 0 13px">Nhóm dễ nhầm · 〜わけだ / 〜はずだ đang yếu</p><div class="progress"><i style="width:44%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div></div>
+    <div class="card hover" onclick="go('grammar')" style="cursor:pointer"><span class="chip grape">Kính ngữ</span><p class="ink2 small" style="margin:11px 0 13px">Báo cáo trong 朝会 · bài 4/10</p><div class="progress"><i style="width:35%;background:linear-gradient(90deg,var(--grape),#A58BFF)"></i></div></div>
+  </div>
+  <div class="card" style="margin-top:20px;background:linear-gradient(120deg,#FFF3D9,#FFE9E6);border-color:#FFE1A8;display:flex;gap:18px;align-items:center">
+    <img src="assets/mascot-reading.webp" alt="" style="width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:top;flex:0 0 auto">
+    <div style="flex:1"><strong class="display" style="font-size:19px">Điểm yếu cần bổ tuần này</strong>
+    <p class="ink2 small" style="margin-top:3px">Bạn sai 4/5 câu phân biệt 〜わけだ / 〜はずだ. Học bài so sánh 12 phút rồi luyện 12 câu là gỡ được.</p></div>
+    <button class="btn amber" onclick="go('grammar')">Học bài so sánh →</button>
+  </div>
+</section>
+
+<!-- ===== HỌC / LỘ TRÌNH ===== -->
+<section class="screen" id="screen-learn">
+  <h2 style="font-size:34px">Học tiếng Nhật theo bài</h2>
+  <p class="ink2" style="margin:7px 0 20px;font-size:16px">Mỗi bài 5–15 phút, một mục tiêu: học mới → luyện tập → kiểm tra chốt → vào lịch ôn.
+  Học theo cấp độ, chủ đề hay giáo trình đều vào cùng một kho tri thức.</p>
+  <div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px">
+    <span class="chip ink">Tất cả</span><span class="chip sky">Từ vựng</span><span class="chip coral">Ngữ pháp</span>
+    <span class="chip teal">Đọc hiểu</span><span class="chip sakura">Kanji</span><span class="chip grape">Nghe · Kính ngữ</span>
+    <span class="chip line">Theo chủ đề ▾</span><span class="chip line">Theo giáo trình ▾</span><span class="chip line">Cấp độ N2 ▾</span>
+  </div>
+  <div class="card" style="border-top:9px solid var(--sky)">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <h3 style="font-size:23px;flex:1">Từ vựng N2 — Chủ đề Công việc</h3>
+      <span class="chip sky">Chương 2 · Họp hành</span><span class="chip amber">Bài 7/12</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:19px">
+      <div class="lesson-row"><span class="num" style="background:var(--ok);color:#fff;box-shadow:0 3px 0 var(--ok-d)">✓</span><div style="flex:1"><strong>Bài 5: Cuộc họp và lịch trình</strong><div class="small muted">会議・日程・調整… · 10 từ · đã thành thạo</div></div><span class="chip sky">Ôn lại</span></div>
+      <div class="lesson-row"><span class="num" style="background:var(--ok);color:#fff;box-shadow:0 3px 0 var(--ok-d)">✓</span><div style="flex:1"><strong>Bài 6: Đề xuất và phê duyệt</strong><div class="small muted">提案・承認・検討… · 10 từ · đã học</div></div><span class="chip sky">Ôn lại</span></div>
+      <div class="lesson-row current" onclick="go('lesson')"><span class="num" style="background:var(--sky);color:#fff;box-shadow:0 3px 0 var(--sky-d)">7</span><div style="flex:1"><strong>Bài 7: Biên bản và báo cáo</strong><div class="small muted">議事録・報告・共有… · 10 từ · đang học 40%</div></div><button class="btn small sky">Học tiếp →</button></div>
+      <div class="lesson-row"><span class="num" style="background:var(--ink);color:var(--cream)">8</span><div style="flex:1"><strong>Bài 8: Tiến độ và hạn chót</strong><div class="small muted">進捗・締切・遅延… · 10 từ</div></div><span class="chip amber">Học vượt</span></div>
+      <div class="lesson-row"><span class="num" style="background:#EFE6D8;color:var(--ink2)">9</span><div style="flex:1"><strong>Bài 9: Kiểm tra chốt chương</strong><div class="small muted">40 câu trộn bài 5–8 · ngưỡng đạt 80%</div></div><span class="chip line">Chưa mở</span></div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px">
+    <div class="card hover" style="border-top:9px solid var(--coral);cursor:pointer" onclick="go('grammar')"><h3 style="font-size:20px">Ngữ pháp — nhóm dễ nhầm</h3><p class="ink2 small" style="margin:8px 0 14px">Cặp mẫu đặt cạnh nhau, luyện phân biệt tới khi hết nhầm.</p><div style="display:flex;gap:7px;flex-wrap:wrap"><span class="chip coral">〜わけだ / 〜はずだ</span><span class="chip coral">〜ために / 〜ように</span><span class="chip amber">+28 cặp</span></div></div>
+    <div class="card hover" style="border-top:9px solid var(--teal);cursor:pointer" onclick="go('reading')"><h3 style="font-size:20px">Đọc hiểu N1</h3><p class="ink2 small" style="margin:8px 0 14px">Theo dạng bài 問題7–13, dạy cách đọc chứ không chỉ dịch.</p><div style="display:flex;gap:7px;flex-wrap:wrap"><span class="chip teal">問題8 短文</span><span class="chip teal">問題9 中文</span><span class="chip amber">4/30 bài</span></div></div>
+  </div>
+</section>
+
+<!-- ===== TRÌNH PHÁT BÀI HỌC ===== -->
+<section class="screen" id="screen-lesson">
+  <div style="max-width:860px;margin:0 auto">
+    <div style="display:flex;gap:14px;align-items:center">
+      <button class="btn small" onclick="go('learn')">✕ Thoát</button>
+      <div class="progress" style="flex:1"><i id="lesson-bar" style="width:45%;background:linear-gradient(90deg,var(--sky),#7CC0FF)"></i></div>
+      <span class="chip sky">Bước 5/11 · Luyện tập</span>
+      <span style="font-weight:800;color:#9A6500">🔥 12</span>
+    </div>
+    <p class="ink2" style="text-align:center;margin-top:28px;font-weight:700;font-size:17px">Chọn từ đúng để hoàn thành câu</p>
+    <div class="card" style="text-align:center;padding:42px 38px;margin-top:16px;border-top:9px solid var(--sky)">
+      <div class="jp" style="font-size:29px;line-height:1.9">会議の内容を<span style="border-bottom:4px solid var(--sky);padding:0 30px;color:var(--sky-d);font-weight:800">？</span>にまとめて、チームに共有しました。</div>
+      <p class="ink2" style="margin-top:14px;font-size:16px">Tôi đã tổng hợp nội dung cuộc họp vào <strong>biên bản</strong> rồi chia sẻ cho cả nhóm.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px" id="lesson-opts">
+        <button class="btn opt" onclick="pick(this,false)">1．日程（にってい）</button>
+        <button class="btn opt" onclick="pick(this,true)">2．議事録（ぎじろく）</button>
+        <button class="btn opt" onclick="pick(this,false)">3．締切（しめきり）</button>
+        <button class="btn opt" onclick="pick(this,false)">4．承認（しょうにん）</button>
+      </div>
+      <div class="feedback ok" id="lesson-feedback" style="margin-top:26px;display:none">
+        <img src="assets/mascot-main.webp" alt="">
+        <div style="flex:1"><strong style="color:var(--ok-d);font-size:18px">Đúng rồi!</strong>
+        <div class="ink2 small" style="margin-top:2px"><span class="jp"><strong>議事録</strong>（ぎじろく）</span> = biên bản cuộc họp. Cụm cố định:
+        <span class="jp">議事録にまとめる</span> (tổng hợp vào biên bản), <span class="jp">議事録を共有する</span> (chia sẻ biên bản). Từ này đã vào lịch ôn của bạn.</div></div>
+        <button class="btn teal">Tiếp tục →</button>
+      </div>
+    </div>
+    <p class="small muted" style="text-align:center;margin-top:18px">Mục tiêu bài: dùng được 10 từ về biên bản và báo cáo · kiểm tra chốt cuối bài ngưỡng 80%</p>
+  </div>
+</section>
+
+<!-- ===== BÀI ĐỌC HIỂU ===== -->
+<section class="screen" id="screen-reading">
+  <div style="max-width:920px;margin:0 auto;position:relative">
+    <div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap">
+      <span class="chip teal">読解 Bài 1</span><span class="chip amber">問題8 短文</span><span class="chip sakura">Đề 2015-12 · Q46</span>
+      <span style="margin-left:auto;display:flex;gap:6px;align-items:center" class="small ink2"><strong>Hiển thị:</strong>
+      <span class="chip line">漢字</span><span class="chip ink">ふりがな</span><span class="chip line">ひらがな</span></span>
+    </div>
+    <h2 style="font-size:34px;margin:19px 0 7px">Đọc ngắn, tìm ý tác giả muốn nói</h2>
+    <p class="ink2" style="font-size:16px">Đọc đề trước, gạch từ khóa, định vị đoạn chứa đáp án, loại trừ bằng chứng cứ.
+    Chạm vào từ gạch chân để xem nghĩa.</p>
+    <h3 style="font-size:21px;margin:30px 0 13px;border-left:6px solid var(--teal);padding-left:14px">Đoạn văn + từ khóa quyết định ý</h3>
+    <div class="card jp" style="font-size:18.5px;line-height:2.25">
+      <ruby>無駄<rt style="font-size:11px;color:var(--muted)">むだ</rt></ruby>なものを早めに<ruby>見極め<rt style="font-size:11px;color:var(--muted)">みきわめ</rt></ruby>、<ruby>優先度<rt style="font-size:11px;color:var(--muted)">ゆうせんど</rt></ruby>をつけ、いかにスピーディーに仕事をこなしていくか。
+      それが<ruby>賢く<rt style="font-size:11px;color:var(--muted)">かしこく</rt></ruby><ruby>成果<rt style="font-size:11px;color:var(--muted)">せいか</rt></ruby>を出す方法だ。<br>
+      <strong>でも</strong>、そうした人たちの<strong>問題点</strong>は、仕事の<strong><span class="word-link" onclick="togglePopup()">判断軸</span>が自分になる</strong>ということです。
+      <strong>結局</strong>自分が効率的に働けるか…が<strong>最大の判断軸</strong>になっていくのです。
+      <strong>すると</strong>、<strong>できる範囲のこと、無理のないこと</strong>に<strong>収まっていってしまう</strong>のです。
+    </div>
+    <div class="popup" id="vocab-popup" style="right:24px;bottom:-56px;display:none">
+      <div style="display:flex;gap:14px;align-items:center">
+        <img src="assets/mascot-reading.webp" alt="" style="width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:top">
+        <div><div class="jp" style="font-size:28px;font-weight:800;line-height:1.25">判断軸 <span style="font-size:14px;font-weight:400;color:var(--muted)">はんだんじく</span></div>
+        <div style="color:var(--sky-d);font-weight:800">trục / tiêu chí phán đoán</div></div>
+      </div>
+      <p class="ink2 small" style="margin-top:11px">判断 (phán đoán) + 軸 (trục) · xuất hiện 2 lần trong bài · cụm: 判断軸がぶれる (trục lung lay)</p>
+      <div style="display:flex;gap:9px;margin-top:15px"><button class="btn small coral">🔖 Học lại sau</button><button class="btn small" onclick="go('grammar')">Trang từ vựng →</button></div>
+    </div>
+    <h3 style="font-size:21px;margin:34px 0 13px;border-left:6px solid var(--amber);padding-left:14px">Cách đọc bài này</h3>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+      <div class="card hover"><span class="num" style="background:var(--amber);color:#5C3D00;box-shadow:0 3px 0 var(--amber-d)">1</span>
+        <p class="ink2 small" style="margin-top:12px"><strong style="color:var(--ink)">Đọc đề trước:</strong> 言いたいこと = ý chính, đáp án nằm sau từ chuyển ý.</p></div>
+      <div class="card hover"><span class="num" style="background:var(--amber);color:#5C3D00;box-shadow:0 3px 0 var(--amber-d)">2</span>
+        <p class="ink2 small" style="margin-top:12px"><strong style="color:var(--ink)">Gạch từ khóa:</strong> でも · 問題点 · 結局 · すると dẫn mạch lập luận.</p></div>
+      <div class="card hover"><span class="num" style="background:var(--amber);color:#5C3D00;box-shadow:0 3px 0 var(--amber-d)">3</span>
+        <p class="ink2 small" style="margin-top:12px"><strong style="color:var(--ink)">Loại trừ:</strong> đáp án nào không có chứng cứ trong đoạn sau でも thì bỏ.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHI TIẾT NGỮ PHÁP ===== -->
+<section class="screen" id="screen-grammar">
+  <div class="small muted">Học › Ngữ pháp › Sắc thái / cảm xúc › <strong style="color:var(--ink)">〜てしまう</strong></div>
+  <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:22px;margin-top:18px;align-items:start">
+    <div class="card" style="border-top:9px solid var(--coral)">
+      <div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap"><span class="chip coral">Ngữ pháp · N3–N1</span><span class="chip amber">Sắc thái tiếc nuối</span><button class="btn small" style="margin-left:auto">🔖 Học lại sau</button></div>
+      <div class="jp" style="font-size:52px;font-weight:800;line-height:1.3;margin-top:14px">〜てしまう</div>
+      <div style="color:var(--muted);font-size:16px">てしまう · 🔊 nghe phát âm</div>
+      <div style="font-size:22px;font-weight:800;color:var(--coral-d);margin-top:11px">làm xong hẳn / (tiếc là) cứ… mất rồi</div>
+      <h3 style="font-size:19px;margin:24px 0 11px">Cấu trúc</h3>
+      <div style="background:var(--coral-soft);border-radius:17px;padding:16px 19px;font-size:16px"><span class="jp"><strong>Động từ て形</strong> + しまう</span> · kết hợp <span class="jp">ていってしまう</span> = cứ dần dần trở thành như vậy</div>
+      <h3 style="font-size:19px;margin:24px 0 11px">Ví dụ trong bài đọc</h3>
+      <div style="background:var(--cream);border:2px solid var(--line);border-radius:17px;padding:16px 19px">
+        <div class="jp" style="font-size:17px">できる範囲のこと、無理のないことに収まっていってしまうのです。</div>
+        <div class="ink2" style="font-style:italic;margin-top:5px">Họ cứ thu mình lại trong những việc nằm trong khả năng. — 読解 Bài 1</div>
+      </div>
+      <h3 style="font-size:19px;margin:24px 0 11px">Biến thể theo sắc thái</h3>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;gap:13px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:12px 16px"><span class="chip amber">Thường</span><span class="jp" style="font-weight:700">収まってしまう</span><span class="ink2 small">bạn bè, văn viết</span></div>
+        <div style="display:flex;gap:13px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:12px 16px"><span class="chip teal">Lịch sự</span><span class="jp" style="font-weight:700">収まってしまいます</span><span class="ink2 small">hội thoại công sở</span></div>
+        <div style="display:flex;gap:13px;align-items:center;border:2px solid var(--grape-soft);background:var(--grape-soft);border-radius:16px;padding:12px 16px"><span class="chip grape">Khiêm nhường</span><span class="jp" style="font-weight:700">収まってしまいまして…</span><span class="ink2 small">xin lỗi / báo cáo cấp trên → bài kính ngữ</span></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="card">
+        <h3 style="font-size:19px">Dễ nhầm với</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
+          <button class="btn small" style="justify-content:space-between"><span class="jp">〜ておく</span><span class="small muted">chuẩn bị trước →</span></button>
+          <button class="btn small" style="justify-content:space-between"><span class="jp">〜てみる</span><span class="small muted">thử làm →</span></button>
+          <button class="btn small" style="justify-content:space-between"><span class="jp">〜ていく</span><span class="small muted">xu hướng dần →</span></button>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:19px">Giáo trình có mẫu này</h3>
+        <ul style="margin:12px 0 0 19px;display:flex;flex-direction:column;gap:9px;font-size:14.5px">
+          <li>みんなの日本語 II · bài 29</li>
+          <li>新完全マスター N3 文法 · bài 12</li>
+          <li>日本語総まとめ N2 · tuần 3</li>
+        </ul>
+      </div>
+      <div class="card" style="text-align:center">
+        <img src="assets/mascot-reading.webp" alt="" style="width:126px;height:126px;border-radius:50%;object-fit:cover;object-position:top">
+        <div class="small muted" style="margin-top:9px">Mức thành thạo: <strong style="color:var(--ink)">Quen</strong> · ôn tiếp theo ngày mai</div>
+        <button class="btn coral" style="margin-top:15px;width:100%" onclick="go('srs')">Luyện mẫu này · 10 câu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LÀM ĐỀ ===== -->
+<section class="screen" id="screen-exam">
+  <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <button class="btn small" onclick="go('dashboard')">← Thoát</button>
+    <strong class="display" style="font-size:21px">JLPT N1 · Kỳ 2015-12 · 言語知識・読解</strong>
+    <span class="chip teal">問題8 短文</span>
+    <span style="margin-left:auto;background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px 20px;font-family:var(--display);font-weight:800;font-size:21px">42:17 <span class="small muted" style="font-weight:400">/ 110 phút</span></span>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 288px;gap:22px;margin-top:22px;align-items:start">
+    <div class="card">
+      <div style="display:flex;gap:10px;align-items:center"><span style="background:var(--ink);color:var(--cream);border-radius:11px;padding:5px 15px;font-family:var(--display);font-weight:800">Q46</span><span class="small muted">問題8 · đọc ngắn</span><span class="chip amber" style="margin-left:auto">🔖 Đánh dấu</span></div>
+      <p class="jp" style="font-size:19px;line-height:1.95;margin-top:16px">この文章で筆者が言いたいことは何か。</p>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:16px" id="exam-opts">
+        <button class="btn opt" style="font-size:16.5px" onclick="pickExam(this,false)">1．無駄を見極められなければ、自分に求められている仕事をこなせなくなる。</button>
+        <button class="btn opt" style="font-size:16.5px" onclick="pickExam(this,false)">2．成果を出すことばかりを考えていると、自分の基準を人にも求めるようになる。</button>
+        <button class="btn opt" style="font-size:16.5px" onclick="pickExam(this,false)">3．効率性を重視しすぎると、自分が求められている仕事がわからなくなる。</button>
+        <button class="btn opt" style="font-size:16.5px" onclick="pickExam(this,true)">4．効率的に働くことばかりを考えていると、自分にできる仕事しかしなくなる。</button>
+      </div>
+      <div id="exam-explain" style="margin-top:22px;border-top:2px dashed var(--line);padding-top:18px;display:none;flex-direction:column;gap:12px;font-size:14.5px;line-height:1.7">
+        <div class="small" style="font-weight:800;letter-spacing:.06em;color:var(--muted)">GIẢI THÍCH CHI TIẾT</div>
+        <div style="background:var(--ok-soft);border:2px solid #B9EAD2;border-radius:17px;padding:13px 17px"><strong style="color:var(--ok-d)">Đáp án đúng là 4</strong> — khớp câu kết luận: <span class="jp">できる範囲のこと…に収まっていってしまう</span> = chỉ làm việc mình làm được.</div>
+        <div style="margin-left:18px;border-left:3px solid var(--coral);padding-left:14px"><strong style="color:var(--coral-d)">✗ Lựa chọn 3 sai:</strong> bẫy gần đúng — đổi "chỉ làm việc trong khả năng" thành "không biết việc được yêu cầu là gì".</div>
+        <div style="background:var(--amber-soft);border-radius:17px;padding:13px 17px"><strong style="color:#9A6500">Dễ nhầm:</strong> câu hỏi 言いたいこと thì đáp án nằm sau từ chuyển ý でも, không nằm ở ý mở đầu.</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="small ink2"><strong>Học bổ khuyết:</strong></span>
+        <span class="chip teal" style="cursor:pointer" onclick="go('reading')">読解 Bài 1</span>
+        <span class="chip coral" style="cursor:pointer" onclick="go('grammar')">〜てしまう</span>
+        <span class="chip sky">判断軸</span></div>
+      </div>
+    </div>
+    <aside class="card" style="position:sticky;top:96px">
+      <h3 style="font-size:19px">Phiếu trả lời</h3>
+      <div class="sheet" id="sheet" style="margin-top:14px"></div>
+      <div class="small muted" style="margin-top:14px;display:flex;flex-direction:column;gap:4px">
+        <span>⬛ Đã trả lời · ⬜ Chưa trả lời</span><span>🟨 Không biết làm · 🔖 Đã đánh dấu</span>
+      </div>
+      <button class="btn coral" style="width:100%;margin-top:16px">Nộp bài &amp; xem kết quả</button>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== ÔN TẬP SRS ===== -->
+<section class="screen" id="screen-srs">
+  <div style="max-width:840px;margin:0 auto">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <strong class="display" style="font-size:22px">🔁 Ôn tập</strong>
+      <span class="chip amber">Còn 23 mục</span><span class="chip sky">Từ vựng 14</span><span class="chip coral">Ngữ pháp 6</span><span class="chip teal">Câu sai 3</span>
+      <span style="margin-left:auto" class="small muted">Kết thúc sớm ✕</span>
+    </div>
+    <div class="progress" style="margin:18px 0 26px"><i style="width:34%;background:linear-gradient(90deg,var(--coral),#FF8A7A)"></i></div>
+    <div class="card" style="text-align:center;padding:44px 36px;border-top:9px solid var(--coral)">
+      <span class="chip coral">Ngữ pháp · điền vào chỗ trống</span>
+      <div class="jp" style="font-size:28px;line-height:1.95;margin-top:26px">できる範囲のこと、無理のないことに収まっていって<span style="border-bottom:4px solid var(--coral);padding:0 28px;color:var(--coral-d);font-weight:800">？</span>のです。</div>
+      <p class="ink2" style="margin-top:16px">Họ cứ thu mình lại trong những việc nằm trong khả năng. <span class="muted">(sắc thái tiếc nuối)</span></p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap" id="srs-opts">
+        <button class="btn jp" style="font-size:19px" onclick="pickSrs(this,false)">〜ておく</button>
+        <button class="btn jp" style="font-size:19px" onclick="pickSrs(this,true)">〜てしまう</button>
+        <button class="btn jp" style="font-size:19px" onclick="pickSrs(this,false)">〜てみる</button>
+        <button class="btn jp" style="font-size:19px" onclick="pickSrs(this,false)">〜ていく</button>
+      </div>
+      <div class="feedback ok" id="srs-feedback" style="margin-top:28px;display:none">
+        <img src="assets/mascot-celebrate.webp" alt="">
+        <div><strong style="color:var(--ok-d);font-size:18px">Chính xác!</strong>
+        <div class="ink2 small" style="margin-top:2px"><span class="jp">収まっていってしまう</span> — sắc thái tiếc nuối, báo hiệu thái độ chê của tác giả.
+        <a href="#" onclick="go('grammar');return false" style="color:var(--coral-d);font-weight:800">Mở bài 〜てしまう →</a></div></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px">
+      <button class="btn" style="flex-direction:column;gap:2px;padding:17px">Quên rồi<span class="small muted">10 phút nữa</span></button>
+      <button class="btn" style="flex-direction:column;gap:2px;padding:17px">Khó<span class="small muted">1 ngày</span></button>
+      <button class="btn coral" style="flex-direction:column;gap:2px;padding:17px">Nhớ<span class="small" style="opacity:.9">3 ngày</span></button>
+      <button class="btn teal" style="flex-direction:column;gap:2px;padding:17px">Dễ<span class="small" style="opacity:.9">7 ngày</span></button>
+    </div>
+    <p class="small muted" style="text-align:center;margin-top:16px">Phím tắt: 1–4 chọn đáp án · Space hiện giải thích · Enter sang thẻ tiếp</p>
+  </div>
+</section>
+
+<!-- ===== GÓI CƯỚC ===== -->
+<section class="screen" id="screen-pricing">
+  <div style="text-align:center;max-width:760px;margin:0 auto">
+    <img src="assets/mascot-celebrate.webp" alt="" class="bob" style="width:136px;height:136px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:var(--shadow)">
+    <h2 style="font-size:38px;margin-top:20px">Học miễn phí trước, nâng cấp khi thấy đáng</h2>
+    <p class="ink2" style="margin-top:12px;font-size:16.5px">Free cho bạn biết mình sai ở đâu. Pro giúp bạn hiểu vì sao sai và sửa điểm yếu theo lịch.
+    Không quảng cáo ở mọi gói. Gói đã mua không bị cắt tính năng.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px;align-items:stretch">
+    <div class="card hover price-card">
+      <span class="chip teal" style="align-self:flex-start">Free</span>
+      <div class="display" style="font-size:44px;margin-top:15px">0đ</div>
+      <ul><li>Bài đầu mỗi track, học thật</li><li>Luyện đề + đáp án, giải thích mẫu</li><li>Ôn SRS 20 mục/ngày</li><li>Sổ ôn tập, đánh dấu học lại</li></ul>
+      <button class="btn" style="margin-top:auto" onclick="go('dashboard')">Bắt đầu miễn phí</button>
+    </div>
+    <div class="card price-card" style="border:3px solid var(--coral);position:relative;transform:scale(1.03);box-shadow:0 30px 60px rgba(255,83,71,.18)">
+      <span class="chip coral" style="position:absolute;top:-15px;right:22px;box-shadow:0 3px 0 var(--coral-d)">Được chọn nhiều nhất</span>
+      <span class="chip coral" style="align-self:flex-start">Pro</span>
+      <div class="display" style="font-size:44px;margin-top:15px">99.000đ<span style="font-size:16px;color:var(--muted)">/tháng</span></div>
+      <div class="ink2 small">hoặc <strong style="color:var(--coral-d)">599.000đ/năm</strong> · gói kỳ thi 3 tháng 249.000đ</div>
+      <ul><li><strong>Toàn bộ</strong> bài học mọi track N3–N1</li><li>Giải thích chi tiết <strong>từng lựa chọn</strong></li><li>Ôn SRS không giới hạn + lộ trình ngày thi</li><li>Phân tích điểm yếu + bài bổ khuyết</li><li>Kính ngữ / business thực chiến</li></ul>
+      <button class="btn coral" style="margin-top:auto;font-size:17px">Nâng cấp Pro →</button>
+      <div class="small muted" style="text-align:center;margin-top:12px">VietQR · MoMo · ZaloPay · kích hoạt ngay</div>
+    </div>
+    <div class="card hover price-card">
+      <span class="chip grape" style="align-self:flex-start">Ở Nhật</span>
+      <div class="display" style="font-size:44px;margin-top:15px">¥980<span style="font-size:16px;color:var(--muted)">/tháng</span></div>
+      <ul><li>Toàn bộ Pro</li><li>Trọng tâm kính ngữ, email, họp</li><li>Thanh toán thẻ quốc tế</li><li>Hỗ trợ ưu tiên</li></ul>
+      <button class="btn grape" style="margin-top:auto">Chọn gói ở Nhật</button>
+    </div>
+  </div>
+  <p class="small muted" style="text-align:center;margin-top:30px">Hoàn tiền 7 ngày nếu chưa dùng quá 10% nội dung Pro · hủy tự động gia hạn bất cứ lúc nào · giá đã gồm thuế</p>
+</section>
+
+    </div>
+  </div>
+</div>
+
+<script>
+function enterApp(){document.getElementById('landing').style.display='none';document.getElementById('app').style.display='flex';go('dashboard');}
+function showLanding(){document.getElementById('app').style.display='none';document.getElementById('landing').style.display='block';window.scrollTo(0,0);}
+function go(name){
+  if(document.getElementById('app').style.display==='none'){enterApp();}
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));
+  var el=document.getElementById('screen-'+name); if(el) el.classList.add('on');
+  document.querySelectorAll('.nav-item[data-nav]').forEach(n=>n.classList.toggle('active',n.dataset.nav===name));
+  window.scrollTo(0,0);
+}
+function markOpts(container,btn,ok){
+  container.querySelectorAll('.opt,button').forEach(b=>{b.classList.remove('correct','wrong');});
+  btn.classList.add(ok?'correct':'wrong');
+  if(!ok){container.querySelectorAll('button').forEach(b=>{if(b.dataset.right==='1')b.classList.add('correct');});}
+}
+function pick(btn,ok){
+  var c=document.getElementById('lesson-opts');
+  c.querySelectorAll('button')[1].dataset.right='1';
+  markOpts(c,btn,ok);
+  document.getElementById('lesson-feedback').style.display='flex';
+  document.getElementById('lesson-bar').style.width='54%';
+}
+function pickExam(btn,ok){
+  var c=document.getElementById('exam-opts');
+  c.querySelectorAll('button')[3].dataset.right='1';
+  markOpts(c,btn,ok);
+  document.getElementById('exam-explain').style.display='flex';
+}
+function pickSrs(btn,ok){
+  var c=document.getElementById('srs-opts');
+  c.querySelectorAll('button')[1].dataset.right='1';
+  markOpts(c,btn,ok);
+  document.getElementById('srs-feedback').style.display='flex';
+}
+function togglePopup(){
+  var p=document.getElementById('vocab-popup');
+  p.style.display=(p.style.display==='none'||!p.style.display)?'block':'none';
+}
+(function(){
+  var s=document.getElementById('sheet'); if(!s) return; var h='';
+  for(var i=41;i<=70;i++){
+    var cls = i<46 ? 'done' : (i===46 ? 'cur' : (i===48 ? 'unknown' : ''));
+    h+='<span class="'+cls+'">'+(i===48?'?':i)+'</span>';
+  }
+  s.innerHTML=h;
+})();
+</script>
+</body>
+</html>
