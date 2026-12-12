@@ -942,3 +942,13 @@ input { border: 2px solid var(--line); border-radius: 12px; background: var(--su
 @media (max-width: 760px) {
   .side-item > span:not(.side-icon) { display: none !important; }
 }
+
+/* Sidebar thu gọn: chỉ icon căn giữa, giấu mọi chữ */
+.shell.collapsed .sidebar { width: 76px; padding: 18px 10px; overflow: hidden; }
+.shell.collapsed .side-logo strong,
+.shell.collapsed .side-section,
+.shell.collapsed .side-programs,
+.shell.collapsed .side-badge,
+.shell.collapsed .side-item > span:not(.side-icon) { display: none !important; }
+.shell.collapsed .side-logo { justify-content: center; padding: 2px 0 16px; }
+.shell.collapsed .side-item { justify-content: center; padding: 12px 0; }

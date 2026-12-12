@@ -37,6 +37,19 @@ check('topbar: tìm kiếm + streak + đếm ngược', t.includes('12 ngày') &
 check('icon SVG, không emoji hệ thống',
   await page.evaluate(() => document.querySelectorAll('svg').length) >= 10);
 check('không cuộn ngang desktop', await noHScroll());
+await page.click('.topbar-toggle');
+await page.waitForTimeout(500);
+check('sidebar thu gọn: giấu chữ, icon căn giữa', await page.evaluate(() => {
+  const items = [...document.querySelectorAll('.side-item')];
+  const labels = items.some((el) => [...el.querySelectorAll('span:not(.side-icon)')]
+    .some((x) => x.offsetParent !== null && x.innerText.trim()));
+  const centers = new Set(items.map((el) => {
+    const r = el.getBoundingClientRect(); return Math.round(r.left + r.width / 2);
+  }));
+  return !labels && centers.size === 1;
+}));
+await page.click('.topbar-toggle');
+await page.waitForTimeout(400);
 
 // --- Màn Học ---
 await page.click('.side-nav .side-item:nth-child(2)');
