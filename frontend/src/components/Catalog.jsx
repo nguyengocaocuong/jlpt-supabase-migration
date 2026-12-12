@@ -6,7 +6,7 @@ import { SEED_LISTS } from '../lib/seed.js';
 import {
   loadVocab, loadGrammar, loadKanji, loadBjt, loadKeigo, loadKaiwa, loadReading,
 } from '../lib/crawled.js';
-import { supabase } from '../lib/supabase.js';
+import { supabase } from '../lib/learning.js';
 
 async function fromDb(table, select, map) {
   if (!supabase) return null;
