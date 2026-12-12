@@ -6,6 +6,16 @@ import { SEED_LISTS } from '../lib/seed.js';
 import {
   loadVocab, loadGrammar, loadKanji, loadBjt, loadKeigo, loadKaiwa, loadReading,
 } from '../lib/crawled.js';
+import { supabase } from '../lib/supabase.js';
+
+async function fromDb(table, select, map) {
+  if (!supabase) return null;
+  try {
+    const { data, error } = await supabase.from(table).select(select).limit(5000);
+    if (error || !data?.length) return null;
+    return data.map(map);
+  } catch { return null; }
+}
 
 // Danh sách đầy đủ đúng mockup: hàng bảng furigana trên đầu, nghĩa +
 // cụm ví dụ, chip cấp độ + tag chủ đề, nút Giải thích / Học / Đánh dấu,
@@ -51,24 +61,40 @@ export default function Catalog({ user, onOpen }) {
     setShown(PAGE); setOpen(null);
     const lv = levelId ? levelId.replace('jlpt-', '').toUpperCase() : null;
     const loaders = {
-      vocabulary: async () => (await loadVocab()).map((v) => ({
+      vocabulary: async () => (await fromDb('vocabulary', 'slug,word,reading,meaning_vi,level_id,collocations,source', (v) => ({
+        slug: v.slug, word: v.word, reading: v.reading, meaning_vi: v.meaning_vi,
+        example: v.collocations?.[0]?.jp || '', level_id: v.level_id,
+        topic: '', source: v.source, license: '',
+      }))) || (await loadVocab()).map((v) => ({
         slug: v.id, word: v.word, reading: v.reading, meaning_vi: v.meaning_vi,
         example: v.example_jp || '', level_id: `jlpt-${(v.level || '').toLowerCase()}`,
         topic: '', source: v.source, license: v.license,
       })),
-      grammar: async () => (await loadGrammar()).map((g) => ({
+      grammar: async () => (await fromDb('grammar_points', 'slug,pattern,meaning_vi,level_id,explanation,forms,source', (g) => ({
+        slug: g.slug, pattern: g.pattern, reading: '', meaning_vi: g.meaning_vi,
+        example: g.forms?.example_jp || '', explanation: g.explanation || '',
+        level_id: g.level_id, topic: '', source: g.source, license: '',
+      }))) || (await loadGrammar()).map((g) => ({
         slug: g.id, pattern: g.pattern, reading: '', meaning_vi: g.meaning_vi,
         example: g.example_jp || '', explanation: g.usage || '',
         level_id: `jlpt-${(g.level || '').toLowerCase()}`, topic: '',
         source: g.source || 'tự soạn', license: g.license || 'tự soạn',
       })),
-      kanji: async () => (await loadKanji()).map((k) => ({
+      kanji: async () => (await fromDb('kanji', 'slug,on_reading,kun_reading,meaning_vi,strokes,level_id', (k) => ({
+        slug: k.slug, word: k.slug, reading: [k.on_reading, k.kun_reading].filter(Boolean).join(' / '),
+        meaning_vi: k.meaning_vi, example: k.strokes ? `${k.strokes} nét` : '',
+        level_id: k.level_id, topic: '', source: 'KANJIDIC2 (EDRDG)', license: 'CC BY-SA 4.0',
+      }))) || (await loadKanji()).map((k) => ({
         slug: k.id, word: k.kanji, reading: [k.on, k.kun].filter(Boolean).join(' / '),
         meaning_vi: k.meaning_vi, example: k.strokes ? `${k.strokes} nét` : '',
         level_id: `jlpt-${(k.level || '').toLowerCase()}`, topic: '',
         source: k.source, license: k.license,
       })),
-      reading: async () => (await loadReading()).map((r) => ({
+      reading: async () => (await fromDb('reading_passages', 'slug,title,level_id,body,source', (r) => ({
+        slug: r.slug, word: r.title, reading: '', meaning_vi: `Bài đọc ${(r.level_id || '').replace('jlpt-', '').toUpperCase()}`,
+        example: (r.body || '').slice(0, 70) + '…', level_id: r.level_id, topic: '',
+        source: r.source, license: '',
+      }))) || (await loadReading()).map((r) => ({
         slug: r.id, word: r.title, reading: '', meaning_vi: `Bài đọc ${r.level || ''}`,
         example: (r.passage_jp || '').slice(0, 70) + '…',
         level_id: `jlpt-${(r.level || '').toLowerCase()}`, topic: '',
@@ -142,7 +168,7 @@ export default function Catalog({ user, onOpen }) {
     <main className="dash">
       <h1>Danh sách {tabMeta.label.toLowerCase()} đầy đủ</h1>
       <p className="subtitle">
-        {rows.length} mục · nguồn {source === 'crawled' ? 'kho tài liệu giấy phép mở + tự soạn (ghi nguồn từng mục)' : 'dữ liệu mẫu'}
+        {rows.length} mục · nguồn {source === 'crawled' ? 'DB Supabase / kho tài liệu giấy phép mở + tự soạn (ghi nguồn từng mục)' : 'dữ liệu mẫu'}
         {' '}· cuộn xuống tự tải thêm, không phân trang
       </p>
 
