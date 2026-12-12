@@ -12,6 +12,7 @@ import {
 import { DATA_MODE, listExams, getExam, getQuestionsByIds } from './lib/data.js';
 import QuestionView from './components/QuestionView.jsx';
 import { ReviewBookList, ReviewQuiz } from './components/ReviewBook.jsx';
+import Learn from './components/Learn.jsx';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
 
@@ -79,7 +80,7 @@ function ReviewList({ questions, answers, title, onClose }) {
 }
 
 export default function App() {
-  const [screen, setScreen] = useState('home'); // home | quiz | result | book
+  const [screen, setScreen] = useState('home'); // home | quiz | result | book | learn
   const [level, setLevel] = useState('N1');
   const [examList, setExamList] = useState([]);
   const [listLoading, setListLoading] = useState(true);
@@ -423,6 +424,9 @@ export default function App() {
             <span className="mode-badge">
               Nguồn dữ liệu: {DATA_MODE === 'supabase' ? 'Supabase API' : 'JSON tĩnh (fallback)'}
             </span>
+            <button className="btn" onClick={() => setScreen('learn')}>
+              📚 Học (từ vựng · ngữ pháp · 読解)
+            </button>
             <button className="btn" onClick={() => setScreen('book')}>
               📒 Sổ ôn tập ({book.length} câu)
             </button>
@@ -541,6 +545,15 @@ export default function App() {
             </ul>
           </div>
         </main>
+      </div>
+    );
+  }
+
+  // ---------- HỌC ----------
+  if (screen === 'learn') {
+    return (
+      <div className="app">
+        <Learn onBack={() => setScreen('home')} />
       </div>
     );
   }

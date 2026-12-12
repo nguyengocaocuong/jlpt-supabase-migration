@@ -24,6 +24,14 @@ và web hiện badge ⚠️.
 
 ![Trang chủ trên mobile](docs/screenshots/08-home-mobile.png)
 
+Mục **Học** (học theo bài, không phải đề thi) — 3 track Từ vựng / Ngữ pháp /
+読解; 読解 đã có 4 bài (cách làm từng dạng, ngắt câu 5 bước, giải thích từng
+lựa chọn, bảng từ vựng kèm cách đọc), Từ vựng và Ngữ pháp chờ chọn nguồn tư liệu:
+
+![Mục Học — 3 track Từ vựng / Ngữ pháp / 読解](docs/screenshots/10-learn-home.png)
+
+![Bài học 読解 — bảng cách làm, phân tích ngắt câu](docs/screenshots/11-learn-lesson.png)
+
 Toàn bộ ảnh: `docs/screenshots/`. Kiểm chứng tương tác xem
 [`frontend/VERIFICATION.md`](frontend/VERIFICATION.md).
 
