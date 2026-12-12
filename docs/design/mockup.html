@@ -141,6 +141,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
 .swatch.on{border-color:var(--ink)}
 #drawer .btn.small{padding:8px 11px;font-size:13px}
 [data-theme="dark"] .sidebar-upsell{background:var(--surface)!important}
+@media (max-width:720px){.landing-nav{padding:16px 18px;gap:14px}.landing-nav a:not(.btn){display:none}}
 @media (max-width:980px){.sidebar{display:none}.hero{grid-template-columns:1fr}.content{padding:24px 18px 60px}}
 </style>
 </head>
@@ -1004,7 +1005,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <img data-img="mascot-main" alt="" style="width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:var(--shadow)">
     <div style="flex:1">
       <h2 style="font-size:30px">グエン クオン</h2>
-      <p class="ink2">nguyenngocaocuong@gmail.com · đang sống và làm việc tại Nhật</p>
+      <p class="ink2">ban@example.com · đang sống và làm việc tại Nhật</p>
       <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
         <span class="chip coral">Gói Pro · còn 214 ngày</span><span class="chip amber">🔥 Streak 12 ngày</span>
         <span class="chip teal">Mục tiêu JLPT N1</span><span class="chip grape">Mục tiêu BJT J2</span>
@@ -1589,7 +1590,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
     <img data-img="mascot-main" alt="" style="width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:top">
     <h2 style="font-size:30px;margin-top:18px">Quên mật khẩu?</h2>
     <p class="ink2" style="margin:10px 0 24px;line-height:1.8">Nhập email đăng ký, Mochi gửi link đặt lại mật khẩu. Link hết hạn sau 30 phút.</p>
-    <label class="small muted" style="display:block;text-align:left">Email<input class="search" style="width:100%;margin-top:8px" value="nguyenngocaocuong@gmail.com"></label>
+    <label class="small muted" style="display:block;text-align:left">Email<input class="search" style="width:100%;margin-top:8px" value="ban@example.com"></label>
     <button class="btn coral big" style="width:100%;margin-top:20px" onclick="go('notifications')">Gửi link đặt lại</button>
     <p class="small muted" style="margin-top:17px">Nhớ ra rồi? <a href="#" onclick="showAuth();return false" style="color:var(--coral-d);font-weight:700">Đăng nhập</a></p>
   </div>
@@ -2134,7 +2135,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
         <button class="btn small" style="flex:1;box-shadow:none" onclick="showOnboarding()">Đăng ký</button>
       </div>
       <label class="small" style="font-weight:800;display:block;margin:24px 0 8px">Email</label>
-      <div style="border:2px solid var(--line);border-radius:15px;padding:14px 17px;background:var(--surface);font-weight:600">nguyenngocaocuong@gmail.com</div>
+      <div style="border:2px solid var(--line);border-radius:15px;padding:14px 17px;background:var(--surface);font-weight:600">ban@example.com</div>
       <label class="small" style="font-weight:800;display:block;margin:18px 0 8px">Mật khẩu</label>
       <div style="border:2px solid var(--line);border-radius:15px;padding:14px 17px;background:var(--surface);letter-spacing:3px">••••••••••</div>
       <button class="btn coral big" style="width:100%;margin-top:26px" onclick="enterApp()">Đăng nhập →</button>
@@ -2176,7 +2177,7 @@ ruby rt{font-size:.48em;color:var(--muted);font-weight:600}
   <div style="display:flex;gap:15px;align-items:center">
     <img data-img="mascot-main" alt="" style="width:66px;height:66px;border-radius:50%;object-fit:cover;object-position:top">
     <div style="flex:1"><strong class="display" style="font-size:20px">グエン クオン</strong>
-      <div class="small muted">nguyenngocaocuong@gmail.com</div>
+      <div class="small muted">ban@example.com</div>
       <span class="chip coral" style="margin-top:6px">Gói Pro · còn 214 ngày</span></div>
     <button class="btn small" onclick="closeDrawer()">✕</button>
   </div>
