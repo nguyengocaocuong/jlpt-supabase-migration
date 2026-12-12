@@ -38,7 +38,7 @@ function loadMarks() {
   try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
 }
 
-export default function Catalog({ user, onOpen, initialTab = 'vocabulary', initialLevel = null }) {
+export default function Catalog({ user, onOpen, onStudy, initialTab = 'vocabulary', initialLevel = null }) {
   const [tab, setTab] = useState(initialTab);
   useEffect(() => { setTab(initialTab); }, [initialTab]);
   const [levelId, setLevelId] = useState(initialLevel);
@@ -219,7 +219,7 @@ export default function Catalog({ user, onOpen, initialTab = 'vocabulary', initi
                   Giải thích
                 </button>
                 <button className="btn primary" style={{ background: tabMeta.color, borderColor: tabMeta.color, boxShadow: '0 3px 0 rgba(0,0,0,.2)' }}
-                  onClick={() => onOpen && onOpen(r, tab)}>
+                  onClick={() => (['vocabulary', 'grammar', 'kanji'].includes(tab) && onStudy ? onStudy(tab) : onOpen && onOpen(r, tab))}>
                   Học
                 </button>
                 <button className={`btn ${marks[r.slug] ? 'tab active' : ''}`}

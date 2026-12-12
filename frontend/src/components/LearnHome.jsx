@@ -30,7 +30,7 @@ const BOOKS = [
   { name: '日本語総まとめ', range: 'N3–N1 · tổng ôn theo tuần' },
 ];
 
-export default function LearnHome({ setScreen, openLessons, openCatalog, openExams, openProgram }) {
+export default function LearnHome({ setScreen, openLessons, openCatalog, openExams, openProgram, openStudy }) {
   const [program, setProgram] = useState('jlpt');
   const [level, setLevel] = useState(() => localStorage.getItem('mochi-level') || 'N3');
   const [mode, setMode] = useState('hoc'); // hoc | thi
@@ -129,7 +129,7 @@ export default function LearnHome({ setScreen, openLessons, openCatalog, openExa
             <div className="track-grid five">
               {SKILLS.map((sk) => (
                 <button key={sk.key} className="track-card"
-                  onClick={() => (sk.key === 'lessons' ? openLessons() : openCatalog(sk.key, level))}>
+                  onClick={() => (sk.key === 'lessons' ? openLessons() : sk.key === 'reading' ? openCatalog('reading', level) : openStudy(sk.key, level))}>
                   <span className="tag" style={{ background: sk.soft, color: sk.color }}>{sk.name} {level}</span>
                   <div className="track-lessons">{counts[sk.key] ?? '…'} mục</div>
                   <p>{sk.desc}</p>

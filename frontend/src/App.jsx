@@ -20,6 +20,7 @@ import Shell from './components/Shell.jsx';
 import Dashboard from './components/Dashboard.jsx';
 import LearnHome from './components/LearnHome.jsx';
 import { BjtHome, KeigoHome, KaiwaHome } from './components/ProgramScreens.jsx';
+import { VocabStudy, GrammarStudy, KanjiStudy } from './components/StudyScreens.jsx';
 import Progress from './components/Progress.jsx';
 import Settings from './components/Settings.jsx';
 import { ItemDetail, ReadingAnnotated } from './components/Detail.jsx';
@@ -103,6 +104,8 @@ export default function App() {
     setCatalogLevel(lv ? `jlpt-${lv.toLowerCase()}` : null);
     setScreen('catalog');
   };
+  const [studyLevel, setStudyLevel] = useState('N3');
+  const openStudy = (skill, lv) => { setStudyLevel(lv || 'N3'); setScreen(`study-${skill}`); };
   const openProgram = (program) => {
     if (program === 'jlpt') { setScreen('learn'); return; }
     setScreen(program); // bjt | keigo | kaiwa: màn riêng từng chương trình
@@ -608,10 +611,19 @@ export default function App() {
     return (
       <Shell {...shellProps}>
         <LearnHome setScreen={setScreen} openLessons={() => setScreen('lessons')}
-          openCatalog={openCatalog} openProgram={openProgram}
+          openCatalog={openCatalog} openProgram={openProgram} openStudy={openStudy}
           openExams={(lv) => { if (lv === 'N1' || lv === 'N2') setLevel(lv); setScreen('exams'); }} />
       </Shell>
     );
+  }
+  if (screen === 'study-vocabulary') {
+    return <Shell {...shellProps}><VocabStudy level={studyLevel} onBack={() => setScreen('learn')} setScreen={setScreen} /></Shell>;
+  }
+  if (screen === 'study-grammar') {
+    return <Shell {...shellProps}><GrammarStudy level={studyLevel} onBack={() => setScreen('learn')} setScreen={setScreen} /></Shell>;
+  }
+  if (screen === 'study-kanji') {
+    return <Shell {...shellProps}><KanjiStudy level={studyLevel} onBack={() => setScreen('learn')} setScreen={setScreen} /></Shell>;
   }
   if (screen === 'bjt') {
     return <Shell {...shellProps}><BjtHome openCatalog={openCatalog} setScreen={setScreen} /></Shell>;
@@ -634,7 +646,7 @@ export default function App() {
 
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
-    return <Shell {...shellProps}><Catalog user={user} initialTab={catalogTab} initialLevel={catalogLevel} onBack={() => setScreen('home')} /></Shell>;
+    return <Shell {...shellProps}><Catalog user={user} initialTab={catalogTab} initialLevel={catalogLevel} onStudy={(tab) => openStudy(tab, catalogLevel ? catalogLevel.replace('jlpt-', '').toUpperCase() : 'N3')} onBack={() => setScreen('home')} /></Shell>;
   }
 
   if (screen === 'progress') {

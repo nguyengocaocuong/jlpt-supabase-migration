@@ -78,9 +78,35 @@ check('học: đường giáo trình có danh sách sách', t.includes('みん�
 await page.click('.axis-tab:text-is("Theo kỹ năng")');
 await page.waitForTimeout(300);
 
-// --- Danh mục (qua thẻ kỹ năng N1) ---
+// --- Học từ vựng theo bài (thẻ lật + luyện tập) ---
 await page.click('text=Từ vựng N1');
-await page.waitForTimeout(800);
+await page.waitForTimeout(1200);
+t = await text();
+check('học từ vựng: thẻ lật cụm 10 từ', t.includes('cụm 10 từ') && t.includes('Bấm để xem nghĩa'));
+await page.click('.dash-card.continue');
+await page.waitForTimeout(400);
+t = await text();
+check('học từ vựng: lật thẻ thấy nghĩa + ví dụ', t.includes('Chưa biết · vào SRS'));
+await page.click('text=← Quay lại');
+await page.waitForTimeout(500);
+await page.click('text=Ngữ pháp N1');
+await page.waitForTimeout(1200);
+t = await text();
+check('học ngữ pháp: mẫu + cách dùng + ví dụ', t.includes('〜や否や') && t.includes('Ví dụ'));
+await page.click('text=← Quay lại');
+await page.waitForTimeout(500);
+await page.click('text=Kanji N1');
+await page.waitForTimeout(1200);
+t = await text();
+check('học kanji: chữ lớn + on/kun + từ ghép', t.includes('On:') && t.includes('nét'));
+await page.click('text=← Quay lại');
+await page.waitForTimeout(500);
+await page.click('text=Đọc hiểu N1');
+await page.waitForTimeout(900);
+t = await text();
+check('danh mục đọc hiểu: bài đọc theo cấp', t.includes('Danh sách bài đọc'));
+await page.click('.list-pill:text-is("Từ vựng")');
+await page.waitForTimeout(900);
 t = await text();
 check('danh mục: lọc đúng N1 620 từ + nút hành động',
   t.includes('620 mục') && t.includes('Đánh dấu'));
