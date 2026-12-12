@@ -446,8 +446,8 @@ export default function App() {
       <Shell {...shellProps}>
       <div className="app">
         <header className="header">
-          <h1>Chào bạn, học tiếp thôi!</h1>
-          <p className="subtitle">Học để hiểu, sai đâu sửa đó: làm đề, xem giải thích tiếng Việt, ôn đúng điểm yếu.</p>
+          <h1>Luyện đề JLPT</h1>
+          <p className="subtitle">Làm bài bấm giờ như thi thật, chấm điểm và xem giải thích từng câu.</p>
           <div className="header-row">
             <span className="mode-badge">
               Nguồn dữ liệu: {DATA_MODE === 'supabase' ? 'Supabase API' : 'JSON tĩnh (fallback)'}
@@ -464,26 +464,6 @@ export default function App() {
           </div>
         </header>
         <main className="home">
-          <div className="stat-row">
-            <div className="stat-chip"><span>{examList.length || 60}</span> kỳ đề</div>
-            <div className="stat-chip"><span>3.649</span> câu hỏi</div>
-            <div className="stat-chip"><span>{book.length}</span> câu trong sổ ôn</div>
-          </div>
-          <div className="program-grid">
-            {[
-              { icon: '🎌', bg: '#ffe9e6', title: 'JLPT N5–N1', desc: 'Học theo cấp độ, chủ đề, giáo trình hoặc lẫn lộn', go: 'catalog' },
-              { icon: '💼', bg: '#efe9ff', title: 'BJT công sở', desc: 'Tiếng Nhật đi làm, thang J5 đến J1+', go: 'catalog' },
-              { icon: '🙇', bg: '#fff3d6', title: 'Tôn kính ngữ', desc: '尊敬語 · 謙譲語 · 丁寧語 theo tình huống', go: 'learn' },
-              { icon: '💬', bg: '#e0f7f4', title: 'Kaiwa', desc: 'Hội thoại đóng vai theo tình huống thật', go: 'learn' },
-            ].map((c) => (
-              <button key={c.title} className="program-card" onClick={() => setScreen(c.go)}>
-                <div className="p-icon" style={{ background: c.bg }}>{c.icon}</div>
-                <h3>{c.title}</h3>
-                <p>{c.desc}</p>
-              </button>
-            ))}
-          </div>
-          <h2>Luyện đề JLPT</h2>
           <div className="level-tabs">
             {['N1', 'N2'].map((lv) => (
               <button
