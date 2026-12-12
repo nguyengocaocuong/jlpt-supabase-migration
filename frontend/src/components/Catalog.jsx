@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
-  LEARNING_MODE, listPrograms, listBooks, listVocabulary, listGrammar,
+  LEARNING_MODE, listPrograms, listBooks, listVocabulary, listGrammar, syncMark, fetchMyMarks,
 } from '../lib/learning.js';
 
 // Danh mục học đọc từ DB thật: chương trình, giáo trình, danh sách
@@ -19,7 +19,7 @@ function loadMarks() {
   try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
 }
 
-export default function Catalog({ onBack }) {
+export default function Catalog({ user, onBack }) {
   const [programs, setPrograms] = useState([]);
   const [books, setBooks] = useState([]);
   const [tab, setTab] = useState('vocabulary');
@@ -30,6 +30,12 @@ export default function Catalog({ onBack }) {
   const [error, setError] = useState(null);
   const sentinel = useRef(null);
   const loading = useRef(false);
+
+  useEffect(() => {
+    if (user) {
+      fetchMyMarks(user.id).then((m) => setMarks((prev) => ({ ...prev, ...m }))).catch(() => {});
+    }
+  }, [user]);
 
   useEffect(() => {
     listPrograms().then(setPrograms).catch((e) => setError(e.message));
@@ -70,6 +76,10 @@ export default function Catalog({ onBack }) {
       const next = { ...prev };
       if (next[slug]) delete next[slug]; else next[slug] = 'unknown';
       localStorage.setItem(MARK_KEY, JSON.stringify(next));
+      if (user) {
+        syncMark(user.id, tab === 'vocabulary' ? 'vocabulary' : 'grammar', slug, !!next[slug])
+          .catch(() => {});
+      }
       return next;
     });
   }

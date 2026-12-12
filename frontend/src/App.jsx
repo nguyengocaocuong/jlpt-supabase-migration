@@ -14,6 +14,9 @@ import QuestionView from './components/QuestionView.jsx';
 import { ReviewBookList, ReviewQuiz } from './components/ReviewBook.jsx';
 import Learn from './components/Learn.jsx';
 import Catalog from './components/Catalog.jsx';
+import Auth from './components/Auth.jsx';
+import Srs from './components/Srs.jsx';
+import { getSessionUser, onAuthChange, signOut } from './lib/learning.js';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
 
@@ -81,7 +84,12 @@ function ReviewList({ questions, answers, title, onClose }) {
 }
 
 export default function App() {
-  const [screen, setScreen] = useState('home'); // home | quiz | result | book | learn
+  const [screen, setScreen] = useState('home'); // home | quiz | result | book | learn | catalog | auth | srs
+  const [user, setUser] = useState(null);
+  useEffect(() => {
+    getSessionUser().then(setUser).catch(() => {});
+    return onAuthChange(setUser);
+  }, []);
   const [level, setLevel] = useState('N1');
   const [examList, setExamList] = useState([]);
   const [listLoading, setListLoading] = useState(true);
@@ -431,6 +439,18 @@ export default function App() {
             <button className="btn" onClick={() => setScreen('catalog')}>
               🗂️ Danh mục học (DB)
             </button>
+            <button className="btn" onClick={() => setScreen('srs')}>
+              🔁 Ôn SRS
+            </button>
+            {user ? (
+              <button className="btn" onClick={() => signOut()}>
+                {user.email} · Đăng xuất
+              </button>
+            ) : (
+              <button className="btn" onClick={() => setScreen('auth')}>
+                Đăng nhập
+              </button>
+            )}
             <button className="btn" onClick={() => setScreen('book')}>
               📒 Sổ ôn tập ({book.length} câu)
             </button>
@@ -564,7 +584,15 @@ export default function App() {
 
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
-    return <Catalog onBack={() => setScreen('home')} />;
+    return <Catalog user={user} onBack={() => setScreen('home')} />;
+  }
+
+  // ---------- TÀI KHOẢN / SRS ----------
+  if (screen === 'auth') {
+    return <Auth onBack={() => setScreen('home')} onDone={() => setScreen('home')} />;
+  }
+  if (screen === 'srs') {
+    return <Srs user={user} onBack={() => setScreen('home')} onLogin={() => setScreen('auth')} />;
   }
 
   // ---------- SỔ ÔN TẬP ----------

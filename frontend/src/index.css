@@ -553,3 +553,49 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-
 /* Đoạn văn có furigana cần line-height rộng để rt không đè dòng trên. */
 .lesson-body blockquote { line-height: 2; font-size: 15.5px; }
 .lesson-body ruby { ruby-align: center; }
+
+/* ===== Mochi design system (mockup 2026-12-12) ===== */
+:root {
+  --bg: #fff9f2;
+  --surface: #ffffff;
+  --surface-2: #fff3e4;
+  --ink: #26224a;
+  --ink-2: #55506e;
+  --muted: #8b87a3;
+  --line: #f0e2d0;
+  --accent: #ff5347;
+  --accent-soft: #ffe9e6;
+  --chip: #fff3e4;
+  --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17142e; --surface: #221e42; --surface-2: #2a2650;
+    --ink: #f4f1ff; --ink-2: #c9c4e8; --muted: #9a94c4;
+    --line: #37315e; --accent: #ff6b5e; --accent-soft: #3d2438; --chip: #2a2650;
+  }
+}
+h1, h2, h3 { font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif; letter-spacing: .2px; }
+.btn {
+  border-radius: 14px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink);
+  padding: 9px 16px; font-weight: 600;
+  box-shadow: 0 3px 0 var(--line); transition: transform .08s, box-shadow .08s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
+.btn.tab.active {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+  box-shadow: 0 3px 0 #c93a30;
+}
+.chip {
+  border-radius: 999px; border: 2px solid var(--line);
+  background: var(--chip); padding: 6px 14px; font-weight: 600;
+}
+.chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.group-card {
+  background: var(--surface); border: 2px solid var(--line);
+  border-radius: var(--radius); padding: 18px;
+  box-shadow: 0 6px 20px rgba(38, 34, 74, .06);
+}
+input { border: 2px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); }

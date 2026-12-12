@@ -110,3 +110,34 @@ theo quy ước `audio/listening/<mã-đề>/<part>-<nn>.mp3` trong `api.md`.
       sai cơ bản) — chưa chạy loạt, chờ quyết định đổi nguồn
 - [ ] Đồng bộ tiến độ đa thiết bị: mặc định **không làm** (tiến độ lưu
       localStorage ở máy người dùng)
+
+## Kiến trúc: frontend và backend ở đâu
+
+- **Frontend**: `frontend/` — React + Vite, chạy trên máy người dùng.
+- **Backend**: Supabase (không tự viết server ở giai đoạn này) gồm
+  PostgreSQL (bảng đề thi + hệ thống học), PostgREST (API tự sinh từ
+  bảng), Auth (đăng nhập email/mật khẩu), Row Level Security (phân
+  quyền từng dòng: nội dung đọc công khai, tiến độ chỉ chủ tài khoản),
+  Storage (audio sau này). Frontend gọi thẳng API Supabase bằng
+  publishable key; key này an toàn để lộ vì RLS chặn ở tầng DB.
+- Khi bán thật cần thanh toán VietQR/MoMo, webhook, AI: thêm một
+  backend nhỏ (Supabase Edge Functions hoặc server riêng) giữ secret
+  key, frontend không đổi kiến trúc.
+- Đổi DB (thử nghiệm → triển khai thật) chỉ đổi biến môi trường,
+  không sửa code.
+
+## Chạy local với DB thật
+
+```bash
+git clone -b feat/frontend-backend git@github-nguyengocaocuong:nguyengocaocuong/jlpt-supabase-migration.git
+cd jlpt-supabase-migration/frontend
+cp .env.example .env   # điền VITE_SUPABASE_URL + VITE_SUPABASE_ANON_KEY (publishable key)
+npm install
+npm run dev            # mở http://localhost:5173
+```
+
+- Đăng ký tài khoản trong app; nếu Supabase bật xác nhận email, vào
+  Dashboard → Authentication → Providers → Email → tắt "Confirm email"
+  cho môi trường thử nghiệm, hoặc bấm link xác nhận trong hộp thư.
+- Không điền `.env` thì app chạy JSON tĩnh fallback (luyện đề được,
+  danh mục học/SRS/tài khoản cần DB).
