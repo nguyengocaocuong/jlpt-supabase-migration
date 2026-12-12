@@ -92,7 +92,9 @@ function ReviewList({ questions, answers, title, onClose }) {
 }
 
 export default function App() {
-  const [screen, setScreen] = useState('home');
+  const [screen, setScreen] = useState(
+    () => (localStorage.getItem('mochi-onboarded') ? 'home' : 'landing'),
+  );
   const [detail, setDetail] = useState(null);
   const openDetail = (item, tab) => { setDetail({ item, tab }); setScreen('detail'); }; // home | quiz | result | book | learn | catalog | auth | srs
   const [user, setUser] = useState(null);

@@ -63,7 +63,12 @@ export function Onboarding({ setScreen }) {
         ))}
       </div>
       <button className="btn primary big" style={{ marginTop: 26 }}
-        onClick={() => setScreen('home')}>Vào học {level} · {goal}</button>
+        onClick={() => {
+          localStorage.setItem('mochi-onboarded', '1');
+          localStorage.setItem('mochi-level', level);
+          localStorage.setItem('mochi-goal', goal);
+          setScreen('home');
+        }}>Vào học {level} · {goal}</button>
     </main>
   );
 }

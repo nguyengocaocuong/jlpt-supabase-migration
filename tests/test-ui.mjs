@@ -28,8 +28,18 @@ const noHScroll = () => page.evaluate(
 await page.goto(BASE, { waitUntil: 'networkidle', timeout: 60000 });
 await page.waitForTimeout(1200);
 let t = await text();
-check('dashboard: chào + tiếp tục học + 23 mục', t.includes('Chào クオン') && t.includes('23 mục'));
-check('dashboard: track + điểm yếu', t.includes('Track của bạn') && t.includes('Điểm yếu'));
+check('lần đầu vào: landing, không báo tiến độ bịa',
+  t.includes('hiểu vì sao sai') && !t.includes('23 mục'));
+await page.click('text=Bắt đầu miễn phí');
+await page.waitForTimeout(600);
+t = await text();
+check('onboarding: chọn cấp độ + mục tiêu', t.includes('Bạn đang ở đâu'));
+await page.click('text=Vào học');
+await page.waitForTimeout(700);
+t = await text();
+check('dashboard người mới: 0 mục, bài đầu tiên',
+  t.includes('0 mục') && t.includes('Học bài đầu tiên'));
+check('dashboard: track của bạn', t.includes('Track của bạn'));
 check('sidebar: đủ 6 mục + chương trình + cá nhân',
   ['Trang chủ', 'Học', 'Ôn tập', 'Luyện đề', 'Sổ ôn tập', 'Tiến độ', 'CHƯƠNG TRÌNH', 'CÁ NHÂN']
     .every((x) => t.includes(x)));
@@ -143,7 +153,7 @@ check('đăng nhập: nút bật khi đủ form',
 const mobile = await browser.newPage({ viewport: { width: 390, height: 844 } });
 await mobile.goto(BASE, { waitUntil: 'networkidle', timeout: 60000 });
 await mobile.waitForTimeout(1100);
-check('mobile: dashboard hiện', (await mobile.evaluate(() => document.body.innerText)).includes('Chào クオン'));
+check('mobile: landing hiện', (await mobile.evaluate(() => document.body.innerText)).includes('hiểu vì sao sai'));
 check('mobile: không cuộn ngang',
   await mobile.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
 await mobile.screenshot({ path: '/tmp/test-mobile.png' });
