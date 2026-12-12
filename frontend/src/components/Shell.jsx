@@ -10,7 +10,7 @@ const NAV = [
   { key: 'srs', label: 'Ôn tập', icon: 'refresh', badge: SEED.due.total },
   { key: 'exams', label: 'Luyện đề', icon: 'pen' },
   { key: 'book', label: 'Sổ ôn tập', icon: 'bookmark' },
-  { key: 'catalog', label: 'Danh mục học', icon: 'grid' },
+  { key: 'progress', label: 'Tiến độ', icon: 'chart' },
 ];
 
 const PROGRAM_PILLS = [
@@ -68,7 +68,7 @@ export default function Shell({ screen, setScreen, user, onLogin, onLogout, chil
               <button className="side-item" onClick={() => setScreen('catalog')}>
                 <span className="side-icon"><Icon name="star" /></span><span>Gói Pro</span>
               </button>
-              <button className="side-item" onClick={() => setDrawer(true)}>
+              <button className={`side-item ${screen === 'settings' ? 'active' : ''}`} onClick={() => setScreen('settings')}>
                 <span className="side-icon"><Icon name="gear" /></span><span>Cài đặt</span>
               </button>
             </nav>

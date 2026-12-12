@@ -19,6 +19,8 @@ import Srs from './components/Srs.jsx';
 import Shell from './components/Shell.jsx';
 import Dashboard from './components/Dashboard.jsx';
 import LearnHome from './components/LearnHome.jsx';
+import Progress from './components/Progress.jsx';
+import Settings from './components/Settings.jsx';
 import { getSessionUser, onAuthChange, signOut } from './lib/learning.js';
 
 const GROUP_PROGRESS_KEY = 'jlpt-practice-group-v1';
@@ -602,6 +604,17 @@ export default function App() {
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
     return <Shell {...shellProps}><Catalog user={user} onBack={() => setScreen('home')} /></Shell>;
+  }
+
+  if (screen === 'progress') {
+    return <Shell {...shellProps}><Progress setScreen={setScreen} /></Shell>;
+  }
+  if (screen === 'settings') {
+    return (
+      <Shell {...shellProps}>
+        <Settings user={user} onLogin={() => setScreen('auth')} onLogout={() => signOut()} />
+      </Shell>
+    );
   }
 
   // ---------- TÀI KHOẢN / SRS ----------
