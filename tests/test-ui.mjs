@@ -65,16 +65,25 @@ await page.waitForTimeout(400);
 await page.click('.side-nav .side-item:nth-child(2)');
 await page.waitForTimeout(700);
 t = await text();
-check('học: 4 chương trình + danh sách + trục học',
-  t.includes('JLPT') && t.includes('BJT') && t.includes('Danh sách đầy đủ') && t.includes('Học lẫn lộn'));
-check('học: 5 track kỹ năng', t.includes('36 bài') && t.includes('Nghe hiểu N2'));
+check('học: phân cấp chương trình -> cấp độ -> học/thi',
+  t.includes('1 · Chương trình') && t.includes('2 · Cấp độ JLPT') && t.includes('3 · Học hay luyện đề'));
+await page.click('.level-chip:text-is("N1")');
+await page.waitForTimeout(900);
+t = await text();
+check('học: chọn N1 thì kỹ năng đi theo N1', t.includes('Từ vựng N1') && t.includes('620 mục'));
+await page.click('.axis-tab:text-is("Theo giáo trình")');
+await page.waitForTimeout(400);
+t = await text();
+check('học: đường giáo trình có danh sách sách', t.includes('みんなの日本語') && t.includes('新完全マスター'));
+await page.click('.axis-tab:text-is("Theo kỹ năng")');
+await page.waitForTimeout(300);
 
-// --- Danh mục (qua pill danh sách) ---
-await page.click('text=Từ vựng · 8.432');
+// --- Danh mục (qua thẻ kỹ năng N1) ---
+await page.click('text=Từ vựng N1');
 await page.waitForTimeout(800);
 t = await text();
-check('danh mục: kho thật 3.464 từ + nút hành động',
-  t.includes('3464 mục') && t.includes('開く') && t.includes('Đánh dấu'));
+check('danh mục: lọc đúng N1 620 từ + nút hành động',
+  t.includes('620 mục') && t.includes('Đánh dấu'));
 await page.click('.catalog-row .btn >> nth=2'); // Đánh dấu
 await page.waitForTimeout(300);
 t = await text();
@@ -82,7 +91,7 @@ check('danh mục: đánh dấu đổi trạng thái', t.includes('Đã đánh d
 await page.click('text=Ngữ pháp >> nth=0');
 await page.waitForTimeout(600);
 t = await text();
-check('danh mục: tab ngữ pháp 216 mẫu thật', t.includes('216 mục') && t.includes('〜や否や'));
+check('danh mục: tab ngữ pháp lọc N1 85 mẫu', t.includes('85 mục') && t.includes('〜や否や'));
 await page.click('.list-pill:text-is("BJT")');
 await page.waitForTimeout(600);
 t = await text();
@@ -92,13 +101,21 @@ await page.waitForTimeout(600);
 t = await text();
 check('danh mục: tab kính ngữ chuyển đổi', t.includes('いらっしゃる') && t.includes('参る'));
 await page.click('.side-program:has-text("Kaiwa")');
-await page.waitForTimeout(800);
+await page.waitForTimeout(900);
 t = await text();
-check('sidebar Kaiwa: mở danh mục kaiwa', t.includes('Danh sách kaiwa') && t.includes('14 mục'));
+check('sidebar Kaiwa: màn kaiwa riêng 14 tình huống', t.includes('Hội thoại đời thường') && t.includes('14 tình huống'));
+await page.click('text=Mua sắm ở cửa hàng tiện lợi');
+await page.waitForTimeout(500);
+t = await text();
+check('kaiwa: mở hội thoại có dịch Việt', t.includes('いらっしゃいませ') && t.includes('Xin chào'));
 await page.click('.side-program:has-text("BJT")');
 await page.waitForTimeout(800);
 t = await text();
-check('sidebar BJT: mở danh mục BJT', t.includes('Danh sách bjt') && t.includes('160 mục'));
+check('sidebar BJT: màn BJT riêng có cấp J', t.includes('Tiếng Nhật thương mại') && t.includes('J1+') && t.includes('160 mục'));
+await page.click('.side-program:has-text("Tôn kính ngữ")');
+await page.waitForTimeout(800);
+t = await text();
+check('sidebar kính ngữ: màn riêng + bảng chuyển đổi', t.includes('Bảng chuyển đổi') && t.includes('いらっしゃる'));
 
 // --- Ôn tập SRS ---
 await page.click('.side-nav .side-item:nth-child(3)');

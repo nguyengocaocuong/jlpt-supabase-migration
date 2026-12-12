@@ -19,6 +19,7 @@ import Srs from './components/Srs.jsx';
 import Shell from './components/Shell.jsx';
 import Dashboard from './components/Dashboard.jsx';
 import LearnHome from './components/LearnHome.jsx';
+import { BjtHome, KeigoHome, KaiwaHome } from './components/ProgramScreens.jsx';
 import Progress from './components/Progress.jsx';
 import Settings from './components/Settings.jsx';
 import { ItemDetail, ReadingAnnotated } from './components/Detail.jsx';
@@ -96,10 +97,15 @@ export default function App() {
     () => (localStorage.getItem('mochi-onboarded') ? 'home' : 'landing'),
   );
   const [catalogTab, setCatalogTab] = useState('vocabulary');
+  const [catalogLevel, setCatalogLevel] = useState(null);
+  const openCatalog = (tab, lv) => {
+    setCatalogTab(tab);
+    setCatalogLevel(lv ? `jlpt-${lv.toLowerCase()}` : null);
+    setScreen('catalog');
+  };
   const openProgram = (program) => {
     if (program === 'jlpt') { setScreen('learn'); return; }
-    setCatalogTab(program);
-    setScreen('catalog');
+    setScreen(program); // bjt | keigo | kaiwa: màn riêng từng chương trình
   };
   const [detail, setDetail] = useState(null);
   const openDetail = (item, tab) => { setDetail({ item, tab }); setScreen('detail'); }; // home | quiz | result | book | learn | catalog | auth | srs
@@ -601,9 +607,20 @@ export default function App() {
   if (screen === 'learn') {
     return (
       <Shell {...shellProps}>
-        <LearnHome setScreen={setScreen} openLessons={() => setScreen('lessons')} />
+        <LearnHome setScreen={setScreen} openLessons={() => setScreen('lessons')}
+          openCatalog={openCatalog} openProgram={openProgram}
+          openExams={(lv) => { if (lv === 'N1' || lv === 'N2') setLevel(lv); setScreen('exams'); }} />
       </Shell>
     );
+  }
+  if (screen === 'bjt') {
+    return <Shell {...shellProps}><BjtHome openCatalog={openCatalog} setScreen={setScreen} /></Shell>;
+  }
+  if (screen === 'keigo') {
+    return <Shell {...shellProps}><KeigoHome openCatalog={openCatalog} /></Shell>;
+  }
+  if (screen === 'kaiwa') {
+    return <Shell {...shellProps}><KaiwaHome openCatalog={openCatalog} /></Shell>;
   }
   if (screen === 'lessons') {
     return (
@@ -617,7 +634,7 @@ export default function App() {
 
   // ---------- DANH MỤC HỌC (DB) ----------
   if (screen === 'catalog') {
-    return <Shell {...shellProps}><Catalog user={user} initialTab={catalogTab} onBack={() => setScreen('home')} /></Shell>;
+    return <Shell {...shellProps}><Catalog user={user} initialTab={catalogTab} initialLevel={catalogLevel} onBack={() => setScreen('home')} /></Shell>;
   }
 
   if (screen === 'progress') {

@@ -38,10 +38,11 @@ function loadMarks() {
   try { return JSON.parse(localStorage.getItem(MARK_KEY)) || {}; } catch { return {}; }
 }
 
-export default function Catalog({ user, onOpen, initialTab = 'vocabulary' }) {
+export default function Catalog({ user, onOpen, initialTab = 'vocabulary', initialLevel = null }) {
   const [tab, setTab] = useState(initialTab);
   useEffect(() => { setTab(initialTab); }, [initialTab]);
-  const [levelId, setLevelId] = useState(null);
+  const [levelId, setLevelId] = useState(initialLevel);
+  useEffect(() => { setLevelId(initialLevel); }, [initialLevel]);
   const [rows, setRows] = useState([]);
   const [shown, setShown] = useState(PAGE);
   const [marks, setMarks] = useState(loadMarks);
@@ -128,7 +129,8 @@ export default function Catalog({ user, onOpen, initialTab = 'vocabulary' }) {
       loaders[tab]()
         .then((data) => {
           if (!alive) return;
-          setRows(data.filter((r) => !lv || r.level_id === levelId));
+          const jlptTabs = ['vocabulary', 'grammar', 'kanji', 'reading'];
+          setRows(data.filter((r) => !lv || !jlptTabs.includes(tab) || r.level_id === levelId));
         })
         .catch(() => {});
     } else {
