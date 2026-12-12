@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "bjt-001",
+  "word": "議事録",
+  "reading": "ぎじろく",
+  "meaning_vi": "biên bản cuộc họp",
+  "example_jp": "会議の議事録を共有してください。",
+  "example_vi": "Hãy chia sẻ biên bản cuộc họp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-002",
+  "word": "議題",
+  "reading": "ぎだい",
+  "meaning_vi": "chủ đề nghị sự, đề tài thảo luận",
+  "example_jp": "今日の議題は予算についてです。",
+  "example_vi": "Chủ đề thảo luận hôm nay là về ngân sách.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-003",
+  "word": "司会",
+  "reading": "しかい",
+  "meaning_vi": "người điều hành cuộc họp",
+  "example_jp": "司会が会議を始めました。",
+  "example_vi": "Người điều hành đã bắt đầu cuộc họp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-004",
+  "word": "出席者",
+  "reading": "しゅっせきしゃ",
+  "meaning_vi": "người tham dự",
+  "example_jp": "出席者の名前を確認してください。",
+  "example_vi": "Hãy xác nhận tên người tham dự.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-005",
+  "word": "欠席",
+  "reading": "けっせき",
+  "meaning_vi": "vắng mặt",
+  "example_jp": "体調不良のため欠席します。",
+  "example_vi": "Tôi vắng mặt vì không khỏe.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-006",
+  "word": "決定事項",
+  "reading": "けっていじこう",
+  "meaning_vi": "nội dung đã quyết định",
+  "example_jp": "決定事項を全員に伝えてください。",
+  "example_vi": "Hãy thông báo nội dung đã quyết định cho mọi người.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-007",
+  "word": "提案",
+  "reading": "ていあん",
+  "meaning_vi": "đề xuất",
+  "example_jp": "新しい提案を説明します。",
+  "example_vi": "Tôi sẽ giải thích đề xuất mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-008",
+  "word": "意見交換",
+  "reading": "いけんこうかん",
+  "meaning_vi": "trao đổi ý kiến",
+  "example_jp": "活発な意見交換が行われました。",
+  "example_vi": "Cuộc trao đổi ý kiến sôi nổi đã diễn ra.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-009",
+  "word": "賛成",
+  "reading": "さんせい",
+  "meaning_vi": "đồng ý, tán thành",
+  "example_jp": "その意見に賛成です。",
+  "example_vi": "Tôi đồng ý với ý kiến đó.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-010",
+  "word": "反対",
+  "reading": "はんたい",
+  "meaning_vi": "phản đối",
+  "example_jp": "反対の意見もあります。",
+  "example_vi": "Cũng có ý kiến phản đối.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-011",
+  "word": "検討",
+  "reading": "けんとう",
+  "meaning_vi": "xem xét, cân nhắc",
+  "example_jp": "提案を検討します。",
+  "example_vi": "Chúng tôi sẽ xem xét đề xuất.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-012",
+  "word": "承認",
+  "reading": "しょうにん",
+  "meaning_vi": "phê duyệt",
+  "example_jp": "上司の承認が必要です。",
+  "example_vi": "Cần sự phê duyệt của cấp trên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-013",
+  "word": "資料",
+  "reading": "しりょう",
+  "meaning_vi": "tài liệu",
+  "example_jp": "会議の資料を配ってください。",
+  "example_vi": "Hãy phát tài liệu cuộc họp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-014",
+  "word": "発表",
+  "reading": "はっぴょう",
+  "meaning_vi": "trình bày, báo cáo",
+  "example_jp": "結果を発表します。",
+  "example_vi": "Tôi sẽ trình bày kết quả.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-015",
+  "word": "質疑応答",
+  "reading": "しつぎおうとう",
+  "meaning_vi": "hỏi đáp",
+  "example_jp": "質疑応答の時間を設けます。",
+  "example_vi": "Chúng tôi sẽ dành thời gian hỏi đáp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-016",
+  "word": "まとめ",
+  "reading": "まとめ",
+  "meaning_vi": "tổng kết",
+  "example_jp": "最後にまとめをします。",
+  "example_vi": "Cuối cùng tôi sẽ tổng kết.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-017",
+  "word": "件名",
+  "reading": "けんめい",
+  "meaning_vi": "tiêu đề email",
+  "example_jp": "件名を分かりやすく書いてください。",
+  "example_vi": "Hãy viết tiêu đề email dễ hiểu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-018",
+  "word": "添付ファイル",
+  "reading": "てんぷふぁいる",
+  "meaning_vi": "file đính kèm",
+  "example_jp": "添付ファイルをご確認ください。",
+  "example_vi": "Xin hãy xác nhận file đính kèm.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-019",
+  "word": "宛先",
+  "reading": "あてさき",
+  "meaning_vi": "người nhận",
+  "example_jp": "宛先を間違えないでください。",
+  "example_vi": "Đừng nhầm người nhận.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-020",
+  "word": "送信",
+  "reading": "そうしん",
+  "meaning_vi": "gửi",
+  "example_jp": "メールを送信しました。",
+  "example_vi": "Tôi đã gửi email.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-021",
+  "word": "受信",
+  "reading": "じゅしん",
+  "meaning_vi": "nhận thư",
+  "example_jp": "メールを受信しました。",
+  "example_vi": "Tôi đã nhận email.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-022",
+  "word": "返信",
+  "reading": "へんしん",
+  "meaning_vi": "trả lời, hồi âm",
+  "example_jp": "明日までに返信してください。",
+  "example_vi": "Hãy trả lời trước ngày mai.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-023",
+  "word": "転送",
+  "reading": "てんそう",
+  "meaning_vi": "chuyển tiếp",
+  "example_jp": "メールを担当者に転送しました。",
+  "example_vi": "Tôi đã chuyển tiếp email cho người phụ trách.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-024",
+  "word": "電話番号",
+  "reading": "でんわばんごう",
+  "meaning_vi": "số điện thoại",
+  "example_jp": "電話番号を教えてください。",
+  "example_vi": "Hãy cho tôi biết số điện thoại.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-025",
+  "word": "内線",
+  "reading": "ないせん",
+  "meaning_vi": "số máy lẻ nội bộ",
+  "example_jp": "内線123番へおかけください。",
+  "example_vi": "Xin gọi số máy lẻ 123.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-026",
+  "word": "留守番電話",
+  "reading": "るすばんでんわ",
+  "meaning_vi": "hộp thư thoại",
+  "example_jp": "留守番電話にメッセージを残しました。",
+  "example_vi": "Tôi đã để lại tin nhắn trong hộp thư thoại.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-027",
+  "word": "折り返し",
+  "reading": "おりかえし",
+  "meaning_vi": "gọi lại",
+  "example_jp": "折り返しご連絡いたします。",
+  "example_vi": "Tôi sẽ gọi lại sau.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-028",
+  "word": "取り次ぐ",
+  "reading": "とりつぐ",
+  "meaning_vi": "chuyển máy, nối máy",
+  "example_jp": "担当者に取り次ぎます。",
+  "example_vi": "Tôi sẽ chuyển máy cho người phụ trách.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-029",
+  "word": "不在",
+  "reading": "ふざい",
+  "meaning_vi": "vắng mặt, không có mặt",
+  "example_jp": "担当者はただいま不在です。",
+  "example_vi": "Người phụ trách hiện không có mặt.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-030",
+  "word": "連絡先",
+  "reading": "れんらくさき",
+  "meaning_vi": "thông tin liên lạc",
+  "example_jp": "連絡先を交換しました。",
+  "example_vi": "Chúng tôi đã trao đổi thông tin liên lạc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-031",
+  "word": "署名",
+  "reading": "しょめい",
+  "meaning_vi": "chữ ký",
+  "example_jp": "メールの署名を確認してください。",
+  "example_vi": "Hãy xác nhận chữ ký email.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-032",
+  "word": "敬具",
+  "reading": "けいぐ",
+  "meaning_vi": "kính thư (lời kết thư)",
+  "example_jp": "メールの最後に敬具と書きます。",
+  "example_vi": "Cuối thư tôi viết kính thư.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-033",
+  "word": "報告",
+  "reading": "ほうこく",
+  "meaning_vi": "báo cáo",
+  "example_jp": "進捗を報告します。",
+  "example_vi": "Tôi báo cáo tiến độ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-034",
+  "word": "連絡",
+  "reading": "れんらく",
+  "meaning_vi": "liên lạc, thông báo",
+  "example_jp": "後ほど連絡します。",
+  "example_vi": "Tôi sẽ liên lạc sau.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-035",
+  "word": "相談",
+  "reading": "そうだん",
+  "meaning_vi": "trao đổi, bàn bạc",
+  "example_jp": "上司に相談しました。",
+  "example_vi": "Tôi đã trao đổi với cấp trên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-036",
+  "word": "進捗",
+  "reading": "しんちょく",
+  "meaning_vi": "tiến độ",
+  "example_jp": "作業の進捗を確認します。",
+  "example_vi": "Tôi xác nhận tiến độ công việc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-037",
+  "word": "状況",
+  "reading": "じょうきょう",
+  "meaning_vi": "tình hình",
+  "example_jp": "現在の状況を説明します。",
+  "example_vi": "Tôi giải thích tình hình hiện tại.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-038",
+  "word": "結果",
+  "reading": "けっか",
+  "meaning_vi": "kết quả",
+  "example_jp": "結果を共有しました。",
+  "example_vi": "Tôi đã chia sẻ kết quả.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-039",
+  "word": "原因",
+  "reading": "げんいん",
+  "meaning_vi": "nguyên nhân",
+  "example_jp": "原因を調査しています。",
+  "example_vi": "Chúng tôi đang điều tra nguyên nhân.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-040",
+  "word": "対策",
+  "reading": "たいさく",
+  "meaning_vi": "biện pháp đối phó",
+  "example_jp": "対策を検討します。",
+  "example_vi": "Chúng tôi sẽ xem xét biện pháp đối phó.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-041",
+  "word": "課題",
+  "reading": "かだい",
+  "meaning_vi": "vấn đề, nhiệm vụ",
+  "example_jp": "課題を整理しました。",
+  "example_vi": "Tôi đã sắp xếp các vấn đề.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-042",
+  "word": "共有",
+  "reading": "きょうゆう",
+  "meaning_vi": "chia sẻ",
+  "example_jp": "情報をチームで共有します。",
+  "example_vi": "Chia sẻ thông tin trong nhóm.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-043",
+  "word": "通知",
+  "reading": "つうち",
+  "meaning_vi": "thông báo",
+  "example_jp": "変更を通知しました。",
+  "example_vi": "Tôi đã thông báo thay đổi.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-044",
+  "word": "確認",
+  "reading": "かくにん",
+  "meaning_vi": "xác nhận",
+  "example_jp": "内容を確認してください。",
+  "example_vi": "Hãy xác nhận nội dung.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-045",
+  "word": "依頼",
+  "reading": "いらい",
+  "meaning_vi": "yêu cầu, nhờ",
+  "example_jp": "作業を依頼しました。",
+  "example_vi": "Tôi đã yêu cầu công việc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-046",
+  "word": "指示",
+  "reading": "しじ",
+  "meaning_vi": "chỉ thị, hướng dẫn",
+  "example_jp": "上司の指示に従います。",
+  "example_vi": "Tôi làm theo chỉ thị của cấp trên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-047",
+  "word": "対応",
+  "reading": "たいおう",
+  "meaning_vi": "xử lý, đối ứng",
+  "example_jp": "問い合わせに対応します。",
+  "example_vi": "Tôi xử lý yêu cầu hỏi đáp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-048",
+  "word": "完了",
+  "reading": "かんりょう",
+  "meaning_vi": "hoàn thành",
+  "example_jp": "作業が完了しました。",
+  "example_vi": "Công việc đã hoàn thành.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-049",
+  "word": "営業",
+  "reading": "えいぎょう",
+  "meaning_vi": "kinh doanh, bán hàng",
+  "example_jp": "営業部が顧客を訪問します。",
+  "example_vi": "Phòng kinh doanh thăm khách hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-050",
+  "word": "顧客",
+  "reading": "こきゃく",
+  "meaning_vi": "khách hàng",
+  "example_jp": "顧客の要望を聞きました。",
+  "example_vi": "Tôi đã nghe yêu cầu của khách hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-051",
+  "word": "取引先",
+  "reading": "とりひきさき",
+  "meaning_vi": "đối tác giao dịch",
+  "example_jp": "取引先と会議をします。",
+  "example_vi": "Tôi họp với đối tác giao dịch.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-052",
+  "word": "見積もり",
+  "reading": "みつもり",
+  "meaning_vi": "báo giá, ước tính",
+  "example_jp": "見積もりを送ります。",
+  "example_vi": "Tôi gửi báo giá.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-053",
+  "word": "契約",
+  "reading": "けいやく",
+  "meaning_vi": "hợp đồng",
+  "example_jp": "契約を結びました。",
+  "example_vi": "Chúng tôi đã ký hợp đồng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-054",
+  "word": "契約書",
+  "reading": "けいやくしょ",
+  "meaning_vi": "bản hợp đồng",
+  "example_jp": "契約書を確認してください。",
+  "example_vi": "Hãy xác nhận bản hợp đồng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-055",
+  "word": "捺印",
+  "reading": "なついん",
+  "meaning_vi": "đóng dấu",
+  "example_jp": "契約書に捺印してください。",
+  "example_vi": "Hãy đóng dấu vào hợp đồng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-056",
+  "word": "価格",
+  "reading": "かかく",
+  "meaning_vi": "giá",
+  "example_jp": "価格を交渉します。",
+  "example_vi": "Chúng tôi thương lượng giá.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-057",
+  "word": "割引",
+  "reading": "わりびき",
+  "meaning_vi": "giảm giá",
+  "example_jp": "割引を提案しました。",
+  "example_vi": "Tôi đã đề xuất giảm giá.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-058",
+  "word": "納品",
+  "reading": "のうひん",
+  "meaning_vi": "giao hàng",
+  "example_jp": "明日納品します。",
+  "example_vi": "Ngày mai chúng tôi giao hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-059",
+  "word": "請求",
+  "reading": "せいきゅう",
+  "meaning_vi": "yêu cầu thanh toán",
+  "example_jp": "料金を請求します。",
+  "example_vi": "Chúng tôi yêu cầu thanh toán phí.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-060",
+  "word": "支払い",
+  "reading": "しはらい",
+  "meaning_vi": "thanh toán",
+  "example_jp": "支払い期限を確認します。",
+  "example_vi": "Tôi xác nhận thời hạn thanh toán.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-061",
+  "word": "受注",
+  "reading": "じゅちゅう",
+  "meaning_vi": "nhận đơn hàng",
+  "example_jp": "新規の受注がありました。",
+  "example_vi": "Đã có đơn hàng mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-062",
+  "word": "発注",
+  "reading": "はっちゅう",
+  "meaning_vi": "đặt hàng",
+  "example_jp": "部品を発注しました。",
+  "example_vi": "Tôi đã đặt linh kiện.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-063",
+  "word": "提案書",
+  "reading": "ていあんしょ",
+  "meaning_vi": "bản đề xuất",
+  "example_jp": "提案書を作成します。",
+  "example_vi": "Tôi lập bản đề xuất.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-064",
+  "word": "商談",
+  "reading": "しょうだん",
+  "meaning_vi": "đàm phán kinh doanh",
+  "example_jp": "商談の日程を調整します。",
+  "example_vi": "Tôi điều chỉnh lịch đàm phán kinh doanh.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-065",
+  "word": "人事",
+  "reading": "じんじ",
+  "meaning_vi": "nhân sự",
+  "example_jp": "人事部に連絡しました。",
+  "example_vi": "Tôi đã liên lạc phòng nhân sự.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-066",
+  "word": "採用",
+  "reading": "さいよう",
+  "meaning_vi": "tuyển dụng",
+  "example_jp": "新入社員を採用します。",
+  "example_vi": "Chúng tôi tuyển nhân viên mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-067",
+  "word": "応募",
+  "reading": "おうぼ",
+  "meaning_vi": "ứng tuyển",
+  "example_jp": "多くの人が応募しました。",
+  "example_vi": "Nhiều người đã ứng tuyển.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-068",
+  "word": "面接",
+  "reading": "めんせつ",
+  "meaning_vi": "phỏng vấn",
+  "example_jp": "明日面接を行います。",
+  "example_vi": "Ngày mai chúng tôi phỏng vấn.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-069",
+  "word": "履歴書",
+  "reading": "りれきしょ",
+  "meaning_vi": "sơ yếu lý lịch, CV",
+  "example_jp": "履歴書を提出してください。",
+  "example_vi": "Hãy nộp CV.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-070",
+  "word": "部署",
+  "reading": "ぶしょ",
+  "meaning_vi": "phòng ban",
+  "example_jp": "新しい部署に異動しました。",
+  "example_vi": "Tôi chuyển sang phòng ban mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-071",
+  "word": "上司",
+  "reading": "じょうし",
+  "meaning_vi": "cấp trên",
+  "example_jp": "上司に報告しました。",
+  "example_vi": "Tôi đã báo cáo cấp trên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-072",
+  "word": "部下",
+  "reading": "ぶか",
+  "meaning_vi": "cấp dưới",
+  "example_jp": "部下に仕事を任せました。",
+  "example_vi": "Tôi giao việc cho cấp dưới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-073",
+  "word": "同僚",
+  "reading": "どうりょう",
+  "meaning_vi": "đồng nghiệp",
+  "example_jp": "同僚と協力します。",
+  "example_vi": "Tôi hợp tác với đồng nghiệp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-074",
+  "word": "昇進",
+  "reading": "しょうしん",
+  "meaning_vi": "thăng chức",
+  "example_jp": "課長に昇進しました。",
+  "example_vi": "Anh ấy thăng chức trưởng phòng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-075",
+  "word": "転勤",
+  "reading": "てんきん",
+  "meaning_vi": "chuyển công tác",
+  "example_jp": "大阪へ転勤します。",
+  "example_vi": "Tôi chuyển công tác đến Osaka.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-076",
+  "word": "退職",
+  "reading": "たいしょく",
+  "meaning_vi": "nghỉ việc, thôi việc",
+  "example_jp": "来月退職します。",
+  "example_vi": "Tháng sau tôi nghỉ việc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-077",
+  "word": "研修",
+  "reading": "けんしゅう",
+  "meaning_vi": "đào tạo",
+  "example_jp": "新人研修に参加します。",
+  "example_vi": "Tôi tham gia đào tạo nhân viên mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-078",
+  "word": "評価",
+  "reading": "ひょうか",
+  "meaning_vi": "đánh giá",
+  "example_jp": "人事評価を行います。",
+  "example_vi": "Chúng tôi đánh giá nhân sự.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-079",
+  "word": "組織",
+  "reading": "そしき",
+  "meaning_vi": "tổ chức",
+  "example_jp": "組織を変更しました。",
+  "example_vi": "Chúng tôi đã thay đổi tổ chức.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-080",
+  "word": "役職",
+  "reading": "やくしょく",
+  "meaning_vi": "chức vụ",
+  "example_jp": "役職を確認してください。",
+  "example_vi": "Hãy xác nhận chức vụ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-081",
+  "word": "経理",
+  "reading": "けいり",
+  "meaning_vi": "kế toán",
+  "example_jp": "経理部に請求書を送ります。",
+  "example_vi": "Tôi gửi hóa đơn cho phòng kế toán.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-082",
+  "word": "予算",
+  "reading": "よさん",
+  "meaning_vi": "ngân sách",
+  "example_jp": "来期の予算を決めます。",
+  "example_vi": "Chúng tôi quyết định ngân sách kỳ tới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-083",
+  "word": "経費",
+  "reading": "けいひ",
+  "meaning_vi": "chi phí",
+  "example_jp": "経費を精算してください。",
+  "example_vi": "Hãy thanh toán chi phí.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-084",
+  "word": "売上",
+  "reading": "うりあげ",
+  "meaning_vi": "doanh thu bán hàng",
+  "example_jp": "今月の売上は増加しました。",
+  "example_vi": "Doanh thu tháng này tăng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-085",
+  "word": "利益",
+  "reading": "りえき",
+  "meaning_vi": "lợi nhuận",
+  "example_jp": "利益を確保しました。",
+  "example_vi": "Chúng tôi đã đảm bảo lợi nhuận.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-086",
+  "word": "赤字",
+  "reading": "あかじ",
+  "meaning_vi": "thâm hụt, lỗ",
+  "example_jp": "今期は赤字でした。",
+  "example_vi": "Kỳ này bị lỗ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-087",
+  "word": "黒字",
+  "reading": "くろじ",
+  "meaning_vi": "có lãi, thặng dư",
+  "example_jp": "黒字に転じました。",
+  "example_vi": "Đã chuyển sang có lãi.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-088",
+  "word": "請求書",
+  "reading": "せいきゅうしょ",
+  "meaning_vi": "hóa đơn yêu cầu thanh toán",
+  "example_jp": "請求書を発行しました。",
+  "example_vi": "Tôi đã phát hành hóa đơn.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-089",
+  "word": "領収書",
+  "reading": "りょうしゅうしょ",
+  "meaning_vi": "biên lai thu tiền",
+  "example_jp": "領収書をください。",
+  "example_vi": "Cho tôi biên lai.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-090",
+  "word": "振込",
+  "reading": "ふりこみ",
+  "meaning_vi": "chuyển khoản",
+  "example_jp": "振込で支払います。",
+  "example_vi": "Tôi thanh toán bằng chuyển khoản.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-091",
+  "word": "口座",
+  "reading": "こうざ",
+  "meaning_vi": "tài khoản",
+  "example_jp": "口座番号を教えてください。",
+  "example_vi": "Hãy cho tôi số tài khoản.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-092",
+  "word": "税金",
+  "reading": "ぜいきん",
+  "meaning_vi": "thuế",
+  "example_jp": "税金が含まれています。",
+  "example_vi": "Đã bao gồm thuế.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-093",
+  "word": "給与",
+  "reading": "きゅうよ",
+  "meaning_vi": "lương",
+  "example_jp": "給与が振り込まれました。",
+  "example_vi": "Lương đã được chuyển khoản.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-094",
+  "word": "残業代",
+  "reading": "ざんぎょうだい",
+  "meaning_vi": "tiền tăng ca",
+  "example_jp": "残業代を計算します。",
+  "example_vi": "Tôi tính tiền tăng ca.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-095",
+  "word": "精算",
+  "reading": "せいさん",
+  "meaning_vi": "thanh toán, quyết toán",
+  "example_jp": "交通費を精算します。",
+  "example_vi": "Tôi thanh toán chi phí đi lại.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-096",
+  "word": "合計",
+  "reading": "ごうけい",
+  "meaning_vi": "tổng cộng",
+  "example_jp": "合計は十万円です。",
+  "example_vi": "Tổng cộng là một trăm nghìn yên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-097",
+  "word": "日程",
+  "reading": "にってい",
+  "meaning_vi": "lịch trình",
+  "example_jp": "日程を調整します。",
+  "example_vi": "Tôi điều chỉnh lịch trình.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-098",
+  "word": "期限",
+  "reading": "きげん",
+  "meaning_vi": "thời hạn, deadline",
+  "example_jp": "期限までに提出してください。",
+  "example_vi": "Hãy nộp trước thời hạn.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-099",
+  "word": "締切",
+  "reading": "しめきり",
+  "meaning_vi": "hạn chót",
+  "example_jp": "締切は金曜日です。",
+  "example_vi": "Hạn chót là thứ Sáu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-100",
+  "word": "予定",
+  "reading": "よてい",
+  "meaning_vi": "kế hoạch, dự định",
+  "example_jp": "明日の予定を確認します。",
+  "example_vi": "Tôi xác nhận kế hoạch ngày mai.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-101",
+  "word": "調整",
+  "reading": "ちょうせい",
+  "meaning_vi": "điều chỉnh",
+  "example_jp": "日程を調整してください。",
+  "example_vi": "Hãy điều chỉnh lịch trình.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-102",
+  "word": "変更",
+  "reading": "へんこう",
+  "meaning_vi": "thay đổi",
+  "example_jp": "予定を変更しました。",
+  "example_vi": "Tôi đã thay đổi kế hoạch.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-103",
+  "word": "延期",
+  "reading": "えんき",
+  "meaning_vi": "hoãn, lùi lịch",
+  "example_jp": "会議を延期します。",
+  "example_vi": "Chúng tôi hoãn cuộc họp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-104",
+  "word": "前倒し",
+  "reading": "まえだおし",
+  "meaning_vi": "đẩy sớm lên",
+  "example_jp": "作業を前倒しします。",
+  "example_vi": "Chúng tôi đẩy sớm công việc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-105",
+  "word": "遅延",
+  "reading": "ちえん",
+  "meaning_vi": "chậm trễ",
+  "example_jp": "納品が遅延しています。",
+  "example_vi": "Việc giao hàng bị chậm trễ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-106",
+  "word": "納期",
+  "reading": "のうき",
+  "meaning_vi": "thời hạn giao hàng",
+  "example_jp": "納期を守ってください。",
+  "example_vi": "Hãy giữ đúng thời hạn giao hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-107",
+  "word": "スケジュール",
+  "reading": "すけじゅーる",
+  "meaning_vi": "lịch trình",
+  "example_jp": "スケジュールを確認します。",
+  "example_vi": "Tôi xác nhận lịch trình.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-108",
+  "word": "優先順位",
+  "reading": "ゆうせんじゅんい",
+  "meaning_vi": "thứ tự ưu tiên",
+  "example_jp": "優先順位を決めます。",
+  "example_vi": "Chúng tôi quyết định thứ tự ưu tiên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-109",
+  "word": "開始",
+  "reading": "かいし",
+  "meaning_vi": "bắt đầu",
+  "example_jp": "作業を開始します。",
+  "example_vi": "Chúng tôi bắt đầu công việc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-110",
+  "word": "終了",
+  "reading": "しゅうりょう",
+  "meaning_vi": "kết thúc",
+  "example_jp": "会議が終了しました。",
+  "example_vi": "Cuộc họp đã kết thúc.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-111",
+  "word": "期間",
+  "reading": "きかん",
+  "meaning_vi": "khoảng thời gian",
+  "example_jp": "期間は一か月です。",
+  "example_vi": "Thời gian là một tháng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-112",
+  "word": "間に合う",
+  "reading": "まにあう",
+  "meaning_vi": "kịp thời hạn",
+  "example_jp": "期限に間に合いました。",
+  "example_vi": "Tôi đã kịp thời hạn.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-113",
+  "word": "クレーム",
+  "reading": "くれーむ",
+  "meaning_vi": "khiếu nại",
+  "example_jp": "クレームを受けました。",
+  "example_vi": "Chúng tôi nhận khiếu nại.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-114",
+  "word": "苦情",
+  "reading": "くじょう",
+  "meaning_vi": "phàn nàn",
+  "example_jp": "苦情の内容を記録します。",
+  "example_vi": "Tôi ghi lại nội dung phàn nàn.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-115",
+  "word": "謝罪",
+  "reading": "しゃざい",
+  "meaning_vi": "xin lỗi, tạ lỗi",
+  "example_jp": "顧客に謝罪しました。",
+  "example_vi": "Tôi đã xin lỗi khách hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-116",
+  "word": "お詫び",
+  "reading": "おわび",
+  "meaning_vi": "lời xin lỗi",
+  "example_jp": "お詫びのメールを送ります。",
+  "example_vi": "Tôi gửi email xin lỗi.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-117",
+  "word": "原因調査",
+  "reading": "げんいんちょうさ",
+  "meaning_vi": "điều tra nguyên nhân",
+  "example_jp": "原因調査を開始します。",
+  "example_vi": "Chúng tôi bắt đầu điều tra nguyên nhân.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-118",
+  "word": "再発防止",
+  "reading": "さいはつぼうし",
+  "meaning_vi": "phòng ngừa tái phát",
+  "example_jp": "再発防止策を立てます。",
+  "example_vi": "Chúng tôi lập biện pháp phòng ngừa tái phát.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-119",
+  "word": "返品",
+  "reading": "へんぴん",
+  "meaning_vi": "trả hàng",
+  "example_jp": "商品を返品しました。",
+  "example_vi": "Tôi đã trả hàng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-120",
+  "word": "交換",
+  "reading": "こうかん",
+  "meaning_vi": "đổi hàng",
+  "example_jp": "新しい商品と交換します。",
+  "example_vi": "Chúng tôi đổi sang sản phẩm mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-121",
+  "word": "返金",
+  "reading": "へんきん",
+  "meaning_vi": "hoàn tiền",
+  "example_jp": "料金を返金します。",
+  "example_vi": "Chúng tôi hoàn lại phí.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-122",
+  "word": "不具合",
+  "reading": "ふぐあい",
+  "meaning_vi": "lỗi, sự cố",
+  "example_jp": "不具合が発生しました。",
+  "example_vi": "Đã xảy ra sự cố.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-123",
+  "word": "説明",
+  "reading": "せつめい",
+  "meaning_vi": "giải thích",
+  "example_jp": "状況を説明します。",
+  "example_vi": "Tôi giải thích tình hình.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-124",
+  "word": "改善",
+  "reading": "かいぜん",
+  "meaning_vi": "cải thiện",
+  "example_jp": "サービスを改善します。",
+  "example_vi": "Chúng tôi cải thiện dịch vụ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-125",
+  "word": "対応策",
+  "reading": "たいおうさく",
+  "meaning_vi": "biện pháp xử lý",
+  "example_jp": "対応策を提案します。",
+  "example_vi": "Tôi đề xuất biện pháp xử lý.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-126",
+  "word": "ご迷惑",
+  "reading": "ごめいわく",
+  "meaning_vi": "sự phiền hà, bất tiện",
+  "example_jp": "ご迷惑をおかけしました。",
+  "example_vi": "Tôi đã gây phiền hà cho anh/chị.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-127",
+  "word": "誠意",
+  "reading": "せいい",
+  "meaning_vi": "thành ý",
+  "example_jp": "誠意を持って対応します。",
+  "example_vi": "Chúng tôi xử lý bằng thành ý.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-128",
+  "word": "迅速",
+  "reading": "じんそく",
+  "meaning_vi": "nhanh chóng",
+  "example_jp": "迅速に対応してください。",
+  "example_vi": "Hãy xử lý nhanh chóng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-129",
+  "word": "お世話になっております",
+  "reading": "おせわになっております",
+  "meaning_vi": "cảm ơn sự giúp đỡ (mở đầu thư)",
+  "example_jp": "いつもお世話になっております。",
+  "example_vi": "Cảm ơn anh/chị luôn giúp đỡ.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-130",
+  "word": "お忙しいところ恐れ入ります",
+  "reading": "おいそがしいところおそれいります",
+  "meaning_vi": "xin lỗi làm phiền lúc bận",
+  "example_jp": "お忙しいところ恐れ入りますが、ご確認ください。",
+  "example_vi": "Xin lỗi làm phiền lúc bận, xin hãy xác nhận.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-131",
+  "word": "ご確認ください",
+  "reading": "ごかくにんください",
+  "meaning_vi": "xin hãy xác nhận",
+  "example_jp": "資料をご確認ください。",
+  "example_vi": "Xin hãy xác nhận tài liệu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-132",
+  "word": "ご検討ください",
+  "reading": "ごけんとうください",
+  "meaning_vi": "xin hãy xem xét",
+  "example_jp": "提案をご検討ください。",
+  "example_vi": "Xin hãy xem xét đề xuất.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-133",
+  "word": "ご連絡いたします",
+  "reading": "ごれんらくいたします",
+  "meaning_vi": "tôi sẽ liên lạc",
+  "example_jp": "後ほどご連絡いたします。",
+  "example_vi": "Tôi sẽ liên lạc sau.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-134",
+  "word": "承知しました",
+  "reading": "しょうちしました",
+  "meaning_vi": "tôi đã hiểu, đã rõ",
+  "example_jp": "承知しました。対応いたします。",
+  "example_vi": "Tôi đã rõ. Tôi sẽ xử lý.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-135",
+  "word": "かしこまりました",
+  "reading": "かしこまりました",
+  "meaning_vi": "vâng, tôi hiểu rồi ạ",
+  "example_jp": "かしこまりました。すぐに手配します。",
+  "example_vi": "Vâng ạ. Tôi sẽ sắp xếp ngay.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-136",
+  "word": "申し訳ございません",
+  "reading": "もうしわけございません",
+  "meaning_vi": "tôi rất xin lỗi",
+  "example_jp": "申し訳ございませんでした。",
+  "example_vi": "Tôi rất xin lỗi.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-137",
+  "word": "恐れ入ります",
+  "reading": "おそれいります",
+  "meaning_vi": "xin lỗi, cảm ơn (lịch sự)",
+  "example_jp": "恐れ入りますが、お名前を教えてください。",
+  "example_vi": "Xin lỗi, hãy cho tôi biết tên.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-138",
+  "word": "いただけますでしょうか",
+  "reading": "いただけますでしょうか",
+  "meaning_vi": "anh/chị có thể giúp tôi không ạ",
+  "example_jp": "ご確認いただけますでしょうか。",
+  "example_vi": "Anh/chị xác nhận giúp tôi được không ạ?",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-139",
+  "word": "させていただきます",
+  "reading": "させていただきます",
+  "meaning_vi": "xin phép được làm",
+  "example_jp": "ご説明させていただきます。",
+  "example_vi": "Tôi xin phép được giải thích.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-140",
+  "word": "お願い申し上げます",
+  "reading": "おねがいもうしあげます",
+  "meaning_vi": "kính mong, xin nhờ",
+  "example_jp": "ご協力をお願い申し上げます。",
+  "example_vi": "Kính mong anh/chị hợp tác.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-141",
+  "word": "ご教示ください",
+  "reading": "ごきょうじください",
+  "meaning_vi": "xin chỉ dạy, hướng dẫn",
+  "example_jp": "方法をご教示ください。",
+  "example_vi": "Xin hướng dẫn phương pháp.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-142",
+  "word": "拝見しました",
+  "reading": "はいけんしました",
+  "meaning_vi": "tôi đã xem (khiêm nhường)",
+  "example_jp": "資料を拝見しました。",
+  "example_vi": "Tôi đã xem tài liệu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-143",
+  "word": "伺います",
+  "reading": "うかがいます",
+  "meaning_vi": "tôi xin hỏi, tôi sẽ đến thăm",
+  "example_jp": "明日伺います。",
+  "example_vi": "Ngày mai tôi sẽ đến thăm.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-144",
+  "word": "参ります",
+  "reading": "まいります",
+  "meaning_vi": "tôi sẽ đi, đến",
+  "example_jp": "すぐに参ります。",
+  "example_vi": "Tôi sẽ đến ngay.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-145",
+  "word": "業務",
+  "reading": "ぎょうむ",
+  "meaning_vi": "công việc, nghiệp vụ",
+  "example_jp": "業務を担当しています。",
+  "example_vi": "Tôi phụ trách công việc này.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-146",
+  "word": "システム",
+  "reading": "しすてむ",
+  "meaning_vi": "hệ thống",
+  "example_jp": "システムを更新しました。",
+  "example_vi": "Chúng tôi đã cập nhật hệ thống.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-147",
+  "word": "開発",
+  "reading": "かいはつ",
+  "meaning_vi": "phát triển",
+  "example_jp": "新しい機能を開発します。",
+  "example_vi": "Chúng tôi phát triển tính năng mới.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-148",
+  "word": "仕様",
+  "reading": "しよう",
+  "meaning_vi": "đặc tả, yêu cầu kỹ thuật",
+  "example_jp": "仕様を確認してください。",
+  "example_vi": "Hãy xác nhận đặc tả.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-149",
+  "word": "要件",
+  "reading": "ようけん",
+  "meaning_vi": "yêu cầu",
+  "example_jp": "要件を整理しました。",
+  "example_vi": "Tôi đã sắp xếp yêu cầu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-150",
+  "word": "設計",
+  "reading": "せっけい",
+  "meaning_vi": "thiết kế",
+  "example_jp": "設計書を作成します。",
+  "example_vi": "Tôi lập tài liệu thiết kế.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-151",
+  "word": "実装",
+  "reading": "じっそう",
+  "meaning_vi": "triển khai, lập trình",
+  "example_jp": "機能を実装しました。",
+  "example_vi": "Tôi đã triển khai tính năng.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-152",
+  "word": "テスト",
+  "reading": "てすと",
+  "meaning_vi": "kiểm thử",
+  "example_jp": "テストを実施します。",
+  "example_vi": "Chúng tôi thực hiện kiểm thử.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-153",
+  "word": "バグ",
+  "reading": "ばぐ",
+  "meaning_vi": "lỗi phần mềm",
+  "example_jp": "バグを修正しました。",
+  "example_vi": "Tôi đã sửa lỗi phần mềm.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-154",
+  "word": "修正",
+  "reading": "しゅうせい",
+  "meaning_vi": "sửa chữa, chỉnh sửa",
+  "example_jp": "プログラムを修正します。",
+  "example_vi": "Tôi sửa chương trình.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-155",
+  "word": "リリース",
+  "reading": "りりーす",
+  "meaning_vi": "phát hành, ra mắt",
+  "example_jp": "来週リリースします。",
+  "example_vi": "Tuần sau chúng tôi phát hành.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-156",
+  "word": "運用",
+  "reading": "うんよう",
+  "meaning_vi": "vận hành",
+  "example_jp": "システムを運用しています。",
+  "example_vi": "Chúng tôi đang vận hành hệ thống.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-157",
+  "word": "保守",
+  "reading": "ほしゅ",
+  "meaning_vi": "bảo trì",
+  "example_jp": "保守作業を行います。",
+  "example_vi": "Chúng tôi thực hiện bảo trì.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-158",
+  "word": "障害",
+  "reading": "しょうがい",
+  "meaning_vi": "sự cố hệ thống",
+  "example_jp": "障害が発生しました。",
+  "example_vi": "Đã xảy ra sự cố hệ thống.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-159",
+  "word": "データ",
+  "reading": "でーた",
+  "meaning_vi": "dữ liệu",
+  "example_jp": "データを保存してください。",
+  "example_vi": "Hãy lưu dữ liệu.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "bjt-160",
+  "word": "セキュリティ",
+  "reading": "せきゅりてぃ",
+  "meaning_vi": "bảo mật",
+  "example_jp": "セキュリティを強化します。",
+  "example_vi": "Chúng tôi tăng cường bảo mật.",
+  "source": "tự soạn",
+  "license": "tự soạn"
+ }
+]

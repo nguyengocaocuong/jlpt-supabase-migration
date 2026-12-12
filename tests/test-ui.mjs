@@ -73,8 +73,8 @@ check('học: 5 track kỹ năng', t.includes('36 bài') && t.includes('Nghe hi�
 await page.click('text=Từ vựng · 8.432');
 await page.waitForTimeout(800);
 t = await text();
-check('danh mục: hàng từ vựng furigana + nút hành động',
-  t.includes('議事録') && t.includes('Giải thích') && t.includes('Đánh dấu'));
+check('danh mục: kho thật 3.464 từ + nút hành động',
+  t.includes('3464 mục') && t.includes('開く') && t.includes('Đánh dấu'));
 await page.click('.catalog-row .btn >> nth=2'); // Đánh dấu
 await page.waitForTimeout(300);
 t = await text();
@@ -82,7 +82,15 @@ check('danh mục: đánh dấu đổi trạng thái', t.includes('Đã đánh d
 await page.click('text=Ngữ pháp >> nth=0');
 await page.waitForTimeout(600);
 t = await text();
-check('danh mục: tab ngữ pháp', t.includes('〜わけだ'));
+check('danh mục: tab ngữ pháp 151 mẫu thật', t.includes('151 mục') && t.includes('〜や否や'));
+await page.click('.list-pill:text-is("BJT")');
+await page.waitForTimeout(600);
+t = await text();
+check('danh mục: tab BJT 160 mục', t.includes('160 mục') && t.includes('議事録'));
+await page.click('.list-pill:text-is("Kính ngữ")');
+await page.waitForTimeout(600);
+t = await text();
+check('danh mục: tab kính ngữ chuyển đổi', t.includes('いらっしゃる') && t.includes('参る'));
 
 // --- Ôn tập SRS ---
 await page.click('.side-nav .side-item:nth-child(3)');

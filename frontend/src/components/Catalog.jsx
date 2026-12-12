@@ -3,6 +3,9 @@ import {
   LEARNING_MODE, listVocabulary, listGrammar, syncMark, fetchMyMarks,
 } from '../lib/learning.js';
 import { SEED_LISTS } from '../lib/seed.js';
+import {
+  loadVocab, loadGrammar, loadKanji, loadBjt, loadKeigo, loadKaiwa, loadReading,
+} from '../lib/crawled.js';
 
 // Danh sách đầy đủ đúng mockup: hàng bảng furigana trên đầu, nghĩa +
 // cụm ví dụ, chip cấp độ + tag chủ đề, nút Giải thích / Học / Đánh dấu,
@@ -12,6 +15,9 @@ const TABS = [
   { key: 'grammar', label: 'Ngữ pháp', color: '#ff5347' },
   { key: 'kanji', label: 'Kanji', color: '#ff8fb1' },
   { key: 'reading', label: 'Bài đọc', color: '#00b8a9' },
+  { key: 'bjt', label: 'BJT', color: '#7c5cff' },
+  { key: 'keigo', label: 'Kính ngữ', color: '#7c5cff' },
+  { key: 'kaiwa', label: 'Kaiwa', color: '#ffb020' },
   { key: 'books', label: 'Giáo trình', color: '#ffb020' },
 ];
 const LEVELS = [null, 'jlpt-n5', 'jlpt-n4', 'jlpt-n3', 'jlpt-n2', 'jlpt-n1'];
@@ -43,22 +49,64 @@ export default function Catalog({ user, onOpen }) {
   useEffect(() => {
     let alive = true;
     setShown(PAGE); setOpen(null);
-    const seedRows = (SEED_LISTS[tab] || [])
-      .filter((r) => !levelId || r.level_id === levelId);
-    setRows(seedRows); setSource('seed');
-    if (LEARNING_MODE === 'supabase' && (tab === 'vocabulary' || tab === 'grammar')) {
-      const fn = tab === 'vocabulary' ? listVocabulary : listGrammar;
-      fn({ levelId, offset: 0, limit: 200 })
+    const lv = levelId ? levelId.replace('jlpt-', '').toUpperCase() : null;
+    const loaders = {
+      vocabulary: async () => (await loadVocab()).map((v) => ({
+        slug: v.id, word: v.word, reading: v.reading, meaning_vi: v.meaning_vi,
+        example: v.example_jp || '', level_id: `jlpt-${(v.level || '').toLowerCase()}`,
+        topic: '', source: v.source, license: v.license,
+      })),
+      grammar: async () => (await loadGrammar()).map((g) => ({
+        slug: g.id, pattern: g.pattern, reading: '', meaning_vi: g.meaning_vi,
+        example: g.example_jp || '', explanation: g.usage || '',
+        level_id: `jlpt-${(g.level || '').toLowerCase()}`, topic: '',
+        source: g.source || 'tự soạn', license: g.license || 'tự soạn',
+      })),
+      kanji: async () => (await loadKanji()).map((k) => ({
+        slug: k.id, word: k.kanji, reading: [k.on, k.kun].filter(Boolean).join(' / '),
+        meaning_vi: k.meaning_vi, example: k.strokes ? `${k.strokes} nét` : '',
+        level_id: `jlpt-${(k.level || '').toLowerCase()}`, topic: '',
+        source: k.source, license: k.license,
+      })),
+      reading: async () => (await loadReading()).map((r) => ({
+        slug: r.id, word: r.title, reading: '', meaning_vi: `Bài đọc ${r.level || ''}`,
+        example: (r.passage_jp || '').slice(0, 70) + '…',
+        level_id: `jlpt-${(r.level || '').toLowerCase()}`, topic: '',
+        source: r.source, license: r.license,
+      })),
+      bjt: async () => (await loadBjt()).map((b) => ({
+        slug: b.id, word: b.word, reading: b.reading, meaning_vi: b.meaning_vi,
+        example: b.example_jp || '', level_id: 'bjt', topic: b.topic || 'BJT',
+        source: b.source || 'tự soạn', license: b.license || 'tự soạn',
+      })),
+      keigo: async () => {
+        const k = await loadKeigo();
+        const verbs = Array.isArray(k) ? k : (k.verbs || []);
+        return verbs.map((v) => ({
+          slug: v.id, word: v.plain, reading: '',
+          meaning_vi: `${v.meaning_vi} · 尊敬語 ${v.sonkeigo} · 謙譲語 ${v.kenjougo}`,
+          example: v.teineigo || '', level_id: 'keigo', topic: 'Kính ngữ',
+          explanation: v.note_vi || '', source: 'tự soạn', license: 'tự soạn',
+        }));
+      },
+      kaiwa: async () => (await loadKaiwa()).map((c) => ({
+        slug: c.id, word: c.title_vi, reading: '', meaning_vi: `Hội thoại ${c.level || ''}`,
+        example: c.lines?.[0]?.jp || '', level_id: `jlpt-${(c.level || '').toLowerCase()}`,
+        topic: 'Kaiwa', explanation: (c.lines || []).map((l) => `${l.speaker}: ${l.jp} — ${l.vi}`).join('\n'),
+        source: 'tự soạn', license: 'tự soạn',
+      })),
+    };
+    if (loaders[tab]) {
+      setRows([]); setSource('crawled');
+      loaders[tab]()
         .then((data) => {
-          if (!alive || !data.length) return;
-          setRows(data.map((r) => ({
-            ...r,
-            example: r.collocations?.[0]?.jp || r.explanation || '',
-            topic: r.topic_slug || '',
-          })));
-          setSource('db');
+          if (!alive) return;
+          setRows(data.filter((r) => !lv || r.level_id === levelId));
         })
         .catch(() => {});
+    } else {
+      setRows((SEED_LISTS[tab] || []).filter((r) => !levelId || r.level_id === levelId));
+      setSource('seed');
     }
     return () => { alive = false; };
   }, [tab, levelId]);
@@ -94,7 +142,7 @@ export default function Catalog({ user, onOpen }) {
     <main className="dash">
       <h1>Danh sách {tabMeta.label.toLowerCase()} đầy đủ</h1>
       <p className="subtitle">
-        {rows.length} mục · nguồn {source === 'db' ? 'Supabase DB thật' : 'dữ liệu mẫu'}
+        {rows.length} mục · nguồn {source === 'crawled' ? 'kho tài liệu giấy phép mở + tự soạn (ghi nguồn từng mục)' : 'dữ liệu mẫu'}
         {' '}· cuộn xuống tự tải thêm, không phân trang
       </p>
 
@@ -157,6 +205,7 @@ export default function Catalog({ user, onOpen }) {
                 {r.reading && <> ({r.reading})</>} — {r.meaning_vi}
                 {r.explanation && <p>{r.explanation}</p>}
                 {r.example && <p className="catalog-example">{r.example}</p>}
+                {r.source && <p className="subtitle">Nguồn: {r.source} · Giấy phép: {r.license}</p>}
                 <p className="subtitle">Đánh dấu chưa biết để mục này vào lịch ôn SRS.</p>
               </div>
             )}

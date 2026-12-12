@@ -1,0 +1,789 @@
+{
+ "verbs": [
+  {
+   "id": "kg-01",
+   "plain": "行く",
+   "sonkeigo": "いらっしゃる",
+   "kenjougo": "参る",
+   "teineigo": "行きます",
+   "meaning_vi": "đi",
+   "note_vi": "Tôn kính dùng cho cấp trên/khách đi; khiêm nhường dùng khi mình đi.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-02",
+   "plain": "来る",
+   "sonkeigo": "いらっしゃる・お見えになる",
+   "kenjougo": "参る",
+   "teineigo": "来ます",
+   "meaning_vi": "đến",
+   "note_vi": "Khách đến dùng tôn kính; mình đến nơi đối phương dùng 参る.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-03",
+   "plain": "いる",
+   "sonkeigo": "いらっしゃる",
+   "kenjougo": "おる",
+   "teineigo": "います",
+   "meaning_vi": "ở, có mặt",
+   "note_vi": "Hỏi cấp trên có mặt dùng いらっしゃいますか; mình dùng おります.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-04",
+   "plain": "見る",
+   "sonkeigo": "ご覧になる",
+   "kenjougo": "拝見する",
+   "teineigo": "見ます",
+   "meaning_vi": "xem, nhìn",
+   "note_vi": "Mời khách xem dùng ご覧ください; mình đã xem dùng 拝見しました.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-05",
+   "plain": "聞く",
+   "sonkeigo": "お聞きになる",
+   "kenjougo": "伺う・拝聴する",
+   "teineigo": "聞きます",
+   "meaning_vi": "nghe, hỏi",
+   "note_vi": "Hỏi cấp trên dùng 伺う; nghe thuyết trình trang trọng dùng 拝聴する.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-06",
+   "plain": "言う",
+   "sonkeigo": "おっしゃる",
+   "kenjougo": "申す・申し上げる",
+   "teineigo": "言います",
+   "meaning_vi": "nói",
+   "note_vi": "Cấp trên nói dùng おっしゃる; mình nói/tên mình dùng 申す.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-07",
+   "plain": "する",
+   "sonkeigo": "なさる",
+   "kenjougo": "いたす",
+   "teineigo": "します",
+   "meaning_vi": "làm",
+   "note_vi": "Hỏi cấp trên làm gì dùng なさる; mình làm dùng いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-08",
+   "plain": "食べる",
+   "sonkeigo": "召し上がる",
+   "kenjougo": "いただく",
+   "teineigo": "食べます",
+   "meaning_vi": "ăn",
+   "note_vi": "Mời khách ăn dùng 召し上がってください; mình ăn dùng いただきます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-09",
+   "plain": "飲む",
+   "sonkeigo": "召し上がる",
+   "kenjougo": "いただく",
+   "teineigo": "飲みます",
+   "meaning_vi": "uống",
+   "note_vi": "Mời khách uống dùng 召し上がる; mình uống dùng いただく.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-10",
+   "plain": "会う",
+   "sonkeigo": "お会いになる",
+   "kenjougo": "お目にかかる",
+   "teineigo": "会います",
+   "meaning_vi": "gặp",
+   "note_vi": "Được gặp cấp trên/khách dùng お目にかかる trang trọng.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-11",
+   "plain": "知っている",
+   "sonkeigo": "ご存じだ",
+   "kenjougo": "存じている・存じ上げる",
+   "teineigo": "知っています",
+   "meaning_vi": "biết",
+   "note_vi": "Hỏi cấp trên biết không dùng ご存じですか; biết người trang trọng dùng 存じ上げる.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-12",
+   "plain": "思う",
+   "sonkeigo": "お思いになる",
+   "kenjougo": "存じる",
+   "teineigo": "思います",
+   "meaning_vi": "nghĩ",
+   "note_vi": "Ý kiến của mình khiêm tốn dùng 存じます; hỏi ý cấp trên dùng tôn kính.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-13",
+   "plain": "くれる",
+   "sonkeigo": "くださる",
+   "kenjougo": "いただく",
+   "teineigo": "くれます",
+   "meaning_vi": "cho (tôi)",
+   "note_vi": "Cấp trên cho mình dùng くださる; khi nói mình nhận dùng いただく.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-14",
+   "plain": "もらう",
+   "sonkeigo": "お受け取りになる",
+   "kenjougo": "いただく・頂戴する",
+   "teineigo": "もらいます",
+   "meaning_vi": "nhận",
+   "note_vi": "Nhận từ cấp trên/khách dùng いただく hoặc 頂戴する.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-15",
+   "plain": "あげる",
+   "sonkeigo": "くださる",
+   "kenjougo": "差し上げる",
+   "teineigo": "あげます",
+   "meaning_vi": "cho, tặng",
+   "note_vi": "Mình tặng cấp trên dùng 差し上げる; cấp trên cho dùng くださる.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-16",
+   "plain": "訪ねる",
+   "sonkeigo": "お訪ねになる",
+   "kenjougo": "伺う",
+   "teineigo": "訪ねます",
+   "meaning_vi": "đến thăm, hỏi",
+   "note_vi": "Mình đến thăm công ty đối tác dùng 伺う.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-17",
+   "plain": "借りる",
+   "sonkeigo": "お借りになる",
+   "kenjougo": "拝借する・お借りする",
+   "teineigo": "借ります",
+   "meaning_vi": "mượn",
+   "note_vi": "Mượn đồ của khách/cấp trên dùng 拝借する trang trọng.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-18",
+   "plain": "買う",
+   "sonkeigo": "お買い求めになる",
+   "kenjougo": "買わせていただく",
+   "teineigo": "買います",
+   "meaning_vi": "mua",
+   "note_vi": "Khách mua hàng dùng お買い求めになる; mình mua khiêm tốn dùng dạng させていただく.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-19",
+   "plain": "読む",
+   "sonkeigo": "お読みになる",
+   "kenjougo": "拝読する",
+   "teineigo": "読みます",
+   "meaning_vi": "đọc",
+   "note_vi": "Mình đọc thư/tài liệu của đối phương dùng 拝読する.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-20",
+   "plain": "書く",
+   "sonkeigo": "お書きになる",
+   "kenjougo": "書かせていただく",
+   "teineigo": "書きます",
+   "meaning_vi": "viết",
+   "note_vi": "Nhờ cấp trên viết dùng お書きいただけますか; mình viết dùng dạng xin phép.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-21",
+   "plain": "話す",
+   "sonkeigo": "お話しになる",
+   "kenjougo": "お話しする・申し上げる",
+   "teineigo": "話します",
+   "meaning_vi": "nói chuyện",
+   "note_vi": "Mình trình bày với cấp trên dùng お話しする hoặc 申し上げる.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-22",
+   "plain": "教える",
+   "sonkeigo": "お教えになる",
+   "kenjougo": "お教えする",
+   "teineigo": "教えます",
+   "meaning_vi": "dạy, cho biết",
+   "note_vi": "Xin cấp trên chỉ dạy thường dùng ご教示ください.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-23",
+   "plain": "寝る",
+   "sonkeigo": "お休みになる",
+   "kenjougo": "寝かせていただく",
+   "teineigo": "寝ます",
+   "meaning_vi": "ngủ",
+   "note_vi": "Cấp trên/khách ngủ nghỉ dùng お休みになる.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-24",
+   "plain": "起きる",
+   "sonkeigo": "お起きになる",
+   "kenjougo": "起きさせていただく",
+   "teineigo": "起きます",
+   "meaning_vi": "thức dậy",
+   "note_vi": "Tôn kính dùng cho người trên thức dậy; khiêm nhường ít dùng trong công sở.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-25",
+   "plain": "働く",
+   "sonkeigo": "お働きになる",
+   "kenjougo": "働かせていただく",
+   "teineigo": "働きます",
+   "meaning_vi": "làm việc",
+   "note_vi": "Nói về công việc của cấp trên dùng tôn kính; mình làm dùng dạng xin phép khi cần.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-26",
+   "plain": "休む",
+   "sonkeigo": "お休みになる",
+   "kenjougo": "休ませていただく",
+   "teineigo": "休みます",
+   "meaning_vi": "nghỉ",
+   "note_vi": "Xin nghỉ dùng 休ませていただきます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-27",
+   "plain": "帰る",
+   "sonkeigo": "お帰りになる",
+   "kenjougo": "帰らせていただく・失礼する",
+   "teineigo": "帰ります",
+   "meaning_vi": "về",
+   "note_vi": "Mình xin về trước dùng お先に失礼します.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-28",
+   "plain": "出かける",
+   "sonkeigo": "お出かけになる",
+   "kenjougo": "出かけさせていただく",
+   "teineigo": "出かけます",
+   "meaning_vi": "đi ra ngoài",
+   "note_vi": "Cấp trên ra ngoài dùng お出かけになる.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-29",
+   "plain": "電話する",
+   "sonkeigo": "お電話になる",
+   "kenjougo": "お電話する・お電話差し上げる",
+   "teineigo": "電話します",
+   "meaning_vi": "gọi điện",
+   "note_vi": "Mình gọi cho khách dùng お電話いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-30",
+   "plain": "送る",
+   "sonkeigo": "お送りになる",
+   "kenjougo": "お送りする",
+   "teineigo": "送ります",
+   "meaning_vi": "gửi",
+   "note_vi": "Gửi tài liệu cho khách dùng お送りいたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-31",
+   "plain": "受け取る",
+   "sonkeigo": "お受け取りになる",
+   "kenjougo": "頂戴する・いただく",
+   "teineigo": "受け取ります",
+   "meaning_vi": "nhận",
+   "note_vi": "Nhận tài liệu/quà từ đối phương dùng 頂戴する trang trọng.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-32",
+   "plain": "確認する",
+   "sonkeigo": "ご確認になる",
+   "kenjougo": "確認いたします",
+   "teineigo": "確認します",
+   "meaning_vi": "xác nhận",
+   "note_vi": "Nhờ cấp trên xác nhận dùng ご確認いただけますでしょうか.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-33",
+   "plain": "説明する",
+   "sonkeigo": "ご説明になる",
+   "kenjougo": "ご説明する",
+   "teineigo": "説明します",
+   "meaning_vi": "giải thích",
+   "note_vi": "Mình giải thích dùng ご説明いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-34",
+   "plain": "相談する",
+   "sonkeigo": "ご相談になる",
+   "kenjougo": "ご相談する",
+   "teineigo": "相談します",
+   "meaning_vi": "trao đổi, bàn bạc",
+   "note_vi": "Xin trao đổi với cấp trên dùng ご相談させてください.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-35",
+   "plain": "お願いする",
+   "sonkeigo": "お願いになる",
+   "kenjougo": "お願い申し上げる",
+   "teineigo": "お願いします",
+   "meaning_vi": "nhờ, xin",
+   "note_vi": "Nhờ vả trang trọng dùng お願い申し上げます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-36",
+   "plain": "謝る",
+   "sonkeigo": "お謝りになる",
+   "kenjougo": "お詫びする・お詫び申し上げる",
+   "teineigo": "謝ります",
+   "meaning_vi": "xin lỗi",
+   "note_vi": "Xin lỗi khách hàng dùng お詫び申し上げます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-37",
+   "plain": "感謝する",
+   "sonkeigo": "感謝なさる",
+   "kenjougo": "感謝申し上げる",
+   "teineigo": "感謝します",
+   "meaning_vi": "cảm ơn, biết ơn",
+   "note_vi": "Cảm ơn trang trọng dùng 感謝申し上げます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-38",
+   "plain": "訪問する",
+   "sonkeigo": "ご訪問になる",
+   "kenjougo": "お伺いする",
+   "teineigo": "訪問します",
+   "meaning_vi": "đến thăm",
+   "note_vi": "Mình đến thăm công ty khách dùng お伺いいたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-39",
+   "plain": "参加する",
+   "sonkeigo": "ご参加になる",
+   "kenjougo": "参加させていただく",
+   "teineigo": "参加します",
+   "meaning_vi": "tham gia",
+   "note_vi": "Mình tham gia họp/sự kiện dùng 参加させていただきます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-40",
+   "plain": "出席する",
+   "sonkeigo": "ご出席になる",
+   "kenjougo": "出席させていただく",
+   "teineigo": "出席します",
+   "meaning_vi": "có mặt dự",
+   "note_vi": "Cấp trên dự họp dùng ご出席になる; mình dùng dạng xin phép.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-41",
+   "plain": "欠席する",
+   "sonkeigo": "ご欠席になる",
+   "kenjougo": "欠席させていただく",
+   "teineigo": "欠席します",
+   "meaning_vi": "vắng mặt",
+   "note_vi": "Xin vắng mặt dùng 欠席させていただきます.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-42",
+   "plain": "連絡する",
+   "sonkeigo": "ご連絡になる",
+   "kenjougo": "ご連絡する",
+   "teineigo": "連絡します",
+   "meaning_vi": "liên lạc",
+   "note_vi": "Mình liên lạc dùng ご連絡いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-43",
+   "plain": "報告する",
+   "sonkeigo": "ご報告になる",
+   "kenjougo": "ご報告する・ご報告申し上げる",
+   "teineigo": "報告します",
+   "meaning_vi": "báo cáo",
+   "note_vi": "Báo cáo cấp trên dùng ご報告いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-44",
+   "plain": "検討する",
+   "sonkeigo": "ご検討になる",
+   "kenjougo": "検討いたします",
+   "teineigo": "検討します",
+   "meaning_vi": "xem xét",
+   "note_vi": "Nhờ đối phương xem xét dùng ご検討いただけますでしょうか.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kg-45",
+   "plain": "対応する",
+   "sonkeigo": "ご対応になる",
+   "kenjougo": "対応いたします",
+   "teineigo": "対応します",
+   "meaning_vi": "xử lý, đối ứng",
+   "note_vi": "Mình xử lý yêu cầu dùng 対応いたします.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "kgs-01",
+   "situation_vi": "Nhờ cấp trên xác nhận",
+   "jp": "ご確認いただけますでしょうか。",
+   "reading": "ごかくにんいただけますでしょうか",
+   "vi": "Anh/chị xác nhận giúp tôi được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-02",
+   "situation_vi": "Mở đầu email công sở",
+   "jp": "お世話になっております。",
+   "reading": "おせわになっております",
+   "vi": "Cảm ơn anh/chị luôn giúp đỡ.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-03",
+   "situation_vi": "Xin lỗi làm phiền lúc bận",
+   "jp": "お忙しいところ恐れ入ります。",
+   "reading": "おいそがしいところおそれいります",
+   "vi": "Xin lỗi làm phiền lúc anh/chị đang bận.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-04",
+   "situation_vi": "Hỏi ý kiến cấp trên",
+   "jp": "ご意見をお聞かせいただけますか。",
+   "reading": "ごいけんをおきかせいただけますか",
+   "vi": "Anh/chị cho tôi nghe ý kiến được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-05",
+   "situation_vi": "Xin phép trình bày",
+   "jp": "ご説明させていただきます。",
+   "reading": "ごせつめいさせていただきます",
+   "vi": "Tôi xin phép được giải thích.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-06",
+   "situation_vi": "Nhờ xem xét đề xuất",
+   "jp": "ご検討いただけますでしょうか。",
+   "reading": "ごけんとういただけますでしょうか",
+   "vi": "Anh/chị xem xét giúp tôi được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-07",
+   "situation_vi": "Thông báo sẽ liên lạc sau",
+   "jp": "後ほどご連絡いたします。",
+   "reading": "のちほどごれんらくいたします",
+   "vi": "Tôi sẽ liên lạc sau.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-08",
+   "situation_vi": "Xin lỗi chậm trả lời",
+   "jp": "ご返信が遅くなり、申し訳ございません。",
+   "reading": "ごへんしんがおそくなり、もうしわけございません",
+   "vi": "Tôi xin lỗi vì trả lời chậm.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-09",
+   "situation_vi": "Nhờ xác nhận lịch họp",
+   "jp": "会議の日程をご確認ください。",
+   "reading": "かいぎのにっていをごかくにんください",
+   "vi": "Xin hãy xác nhận lịch họp.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-10",
+   "situation_vi": "Xin phép vắng mặt họp",
+   "jp": "本日の会議を欠席させていただきます。",
+   "reading": "ほんじつのかいぎをけっせきさせていただきます",
+   "vi": "Tôi xin phép vắng mặt cuộc họp hôm nay.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-11",
+   "situation_vi": "Xin phép về sớm",
+   "jp": "本日、早退させていただきます。",
+   "reading": "ほんじつ、そうたいさせていただきます",
+   "vi": "Hôm nay tôi xin phép về sớm.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-12",
+   "situation_vi": "Hỏi có tiện nghe điện thoại không",
+   "jp": "今、お電話よろしいでしょうか。",
+   "reading": "いま、おでんわよろしいでしょうか",
+   "vi": "Bây giờ tôi gọi điện có tiện không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-13",
+   "situation_vi": "Hỏi người phụ trách có mặt không",
+   "jp": "担当者様はいらっしゃいますか。",
+   "reading": "たんとうしゃさまはいらっしゃいますか",
+   "vi": "Người phụ trách có ở đó không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-14",
+   "situation_vi": "Thông báo đã gửi file đính kèm",
+   "jp": "資料を添付いたしましたので、ご確認ください。",
+   "reading": "しりょうをてんぷいたしましたので、ごかくにんください",
+   "vi": "Tôi đã đính kèm tài liệu, xin hãy xác nhận.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-15",
+   "situation_vi": "Cảm ơn phản hồi",
+   "jp": "ご返信いただき、ありがとうございます。",
+   "reading": "ごへんしんいただき、ありがとうございます",
+   "vi": "Cảm ơn anh/chị đã phản hồi.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-16",
+   "situation_vi": "Xin hướng dẫn",
+   "jp": "ご教示いただけますでしょうか。",
+   "reading": "ごきょうじいただけますでしょうか",
+   "vi": "Anh/chị hướng dẫn giúp tôi được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-17",
+   "situation_vi": "Báo cáo tiến độ",
+   "jp": "現在の進捗をご報告いたします。",
+   "reading": "げんざいのしんちょくをごほうこくいたします",
+   "vi": "Tôi xin báo cáo tiến độ hiện tại.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-18",
+   "situation_vi": "Xin phép hỏi thêm",
+   "jp": "もう一点、伺ってもよろしいでしょうか。",
+   "reading": "もういってん、うかがってもよろしいでしょうか",
+   "vi": "Tôi hỏi thêm một điểm được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-19",
+   "situation_vi": "Đề xuất thời gian khác",
+   "jp": "別の日時をご提案させていただきます。",
+   "reading": "べつのにちじをごていあんさせていただきます",
+   "vi": "Tôi xin đề xuất thời gian khác.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-20",
+   "situation_vi": "Xin lỗi vì sự cố",
+   "jp": "ご迷惑をおかけし、申し訳ございません。",
+   "reading": "ごめいわくをおかけし、もうしわけございません",
+   "vi": "Tôi xin lỗi đã gây phiền hà.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-21",
+   "situation_vi": "Nhờ ký hợp đồng",
+   "jp": "契約書へのご署名をお願い申し上げます。",
+   "reading": "けいやくしょへのごしょめいをおねがいもうしあげます",
+   "vi": "Kính mong anh/chị ký vào hợp đồng.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-22",
+   "situation_vi": "Xác nhận đã nhận tài liệu",
+   "jp": "資料を受け取りました。ありがとうございます。",
+   "reading": "しりょうをうけとりました。ありがとうございます",
+   "vi": "Tôi đã nhận tài liệu. Cảm ơn anh/chị.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-23",
+   "situation_vi": "Xin phép đến thăm công ty",
+   "jp": "明日、御社へ伺ってもよろしいでしょうか。",
+   "reading": "あした、おんしゃへうかがってもよろしいでしょうか",
+   "vi": "Ngày mai tôi đến công ty anh/chị được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-24",
+   "situation_vi": "Hỏi thời hạn giao hàng",
+   "jp": "納期をご確認させていただけますか。",
+   "reading": "のうきをごかくにんさせていただけますか",
+   "vi": "Tôi xác nhận thời hạn giao hàng được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-25",
+   "situation_vi": "Xin gia hạn thời hạn",
+   "jp": "期限の延長をお願いできますでしょうか。",
+   "reading": "きげんのえんちょうをおねがいできますでしょうか",
+   "vi": "Tôi xin gia hạn thời hạn được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-26",
+   "situation_vi": "Cảm ơn sự hợp tác",
+   "jp": "ご協力いただき、ありがとうございます。",
+   "reading": "ごきょうりょくいただき、ありがとうございます",
+   "vi": "Cảm ơn anh/chị đã hợp tác.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-27",
+   "situation_vi": "Thông báo hoàn thành công việc",
+   "jp": "作業が完了いたしましたので、ご報告いたします。",
+   "reading": "さぎょうがかんりょういたしましたので、ごほうこくいたします",
+   "vi": "Công việc đã hoàn thành, tôi xin báo cáo.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-28",
+   "situation_vi": "Xin phép sửa tài liệu",
+   "jp": "資料を修正させていただきます。",
+   "reading": "しりょうをしゅうせいさせていただきます",
+   "vi": "Tôi xin phép sửa tài liệu.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-29",
+   "situation_vi": "Nhờ phê duyệt",
+   "jp": "ご承認いただけますでしょうか。",
+   "reading": "ごしょうにんいただけますでしょうか",
+   "vi": "Anh/chị phê duyệt giúp tôi được không ạ?",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-30",
+   "situation_vi": "Kết thúc email",
+   "jp": "引き続きよろしくお願い申し上げます。",
+   "reading": "ひきつづきよろしくおねがいもうしあげます",
+   "vi": "Kính mong anh/chị tiếp tục giúp đỡ.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-31",
+   "situation_vi": "Chào khi khách đến công ty",
+   "jp": "本日はご来社いただき、ありがとうございます。",
+   "reading": "ほんじつはごらいしゃいただき、ありがとうございます",
+   "vi": "Cảm ơn anh/chị đã đến công ty hôm nay.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  },
+  {
+   "id": "kgs-32",
+   "situation_vi": "Xin lỗi không thể đáp ứng yêu cầu",
+   "jp": "ご要望にお応えできず、申し訳ございません。",
+   "reading": "ごようぼうにおこたえできず、もうしわけございません",
+   "vi": "Tôi xin lỗi vì không đáp ứng được yêu cầu.",
+   "source": "tự soạn",
+   "license": "tự soạn"
+  }
+ ]
+}

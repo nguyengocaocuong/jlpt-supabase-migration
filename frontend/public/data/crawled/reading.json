@@ -1,0 +1,907 @@
+[
+ {
+  "id": "rd-01",
+  "title": "羅生門（冒頭）",
+  "level": "N1",
+  "passage_jp": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。広い門の下には、この男のほかに誰もいない。ただ、所々丹塗の剥げた、大きな円柱に、蟋蟀が一匹とまっている。羅生門が、朱雀大路にある以上は、この男のほかにも、雨やみをする市女笠や揉烏帽子が、もう二三人はありそうなものである。それが、この男のほかには誰もいない。何故かと云うと、この二三年、京都には、地震とか辻風とか火事とか饑饉とか云う災がつづいて起った。そこで洛中のさびれ方は一通りではない。旧記によると、仏像や仏具を打砕いて、その丹がついたり、金銀の箔がついたりした木を、路ばたにつみ重ねて、薪の料に売っていたと云う事である。",
+  "vocab": [
+   {
+    "word": "暮方",
+    "reading": "くれがた",
+    "meaning_vi": "lúc chạng vạng, khi trời sắp tối"
+   },
+   {
+    "word": "下人",
+    "reading": "げにん",
+    "meaning_vi": "người hầu, kẻ hạ nhân"
+   },
+   {
+    "word": "雨やみ",
+    "reading": "あまやみ",
+    "meaning_vi": "lúc mưa tạnh"
+   },
+   {
+    "word": "丹塗",
+    "reading": "にぬり",
+    "meaning_vi": "sơn đỏ (màu son)"
+   },
+   {
+    "word": "剥げる",
+    "reading": "はげる",
+    "meaning_vi": "bong tróc, trầy mất lớp sơn"
+   },
+   {
+    "word": "蟋蟀",
+    "reading": "きりぎりす",
+    "meaning_vi": "con dế / châu chấu (ở đây là dế)"
+   },
+   {
+    "word": "辻風",
+    "reading": "つじかぜ",
+    "meaning_vi": "gió lốc, gió xoáy"
+   },
+   {
+    "word": "饑饉",
+    "reading": "ききん",
+    "meaning_vi": "nạn đói, mất mùa đói kém"
+   },
+   {
+    "word": "災",
+    "reading": "わざわい",
+    "meaning_vi": "tai họa, thiên tai"
+   }
+  ],
+  "questions": [
+   {
+    "q": "下人は羅生門の下で何をしていたか。",
+    "options": [
+     "雨がやむのを待っていた",
+     "誰かを迎えに来ていた",
+     "門の修理をしていた",
+     "雨具を売っていた"
+    ],
+    "answer": 0,
+    "explain_vi": "Đáp án đúng là lựa chọn 1: câu đầu nói rõ 下人が羅生門の下で雨やみを待っていた. Lựa chọn 2 sai vì không có chi tiết đón ai. Lựa chọn 3 sai vì không nói đến việc sửa cổng. Lựa chọn 4 sai vì không có việc bán đồ che mưa."
+   },
+   {
+    "q": "広い門の下の様子として正しいものはどれか。",
+    "options": [
+     "多くの人が雨宿りをしていた",
+     "この男のほかに誰もいなかった",
+     "子どもたちが遊んでいた",
+     "商人が店を開いていた"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: văn bản lặp lại この男のほかに誰もいない. Lựa chọn 1 trái ngược vì tác giả nhấn mạnh lẽ ra phải có thêm hai ba người nhưng thực tế không có ai. Lựa chọn 3 và 4 không hề được nhắc đến."
+   },
+   {
+    "q": "京都で門の下に人がいない理由として本文に挙げられているものはどれか。",
+    "options": [
+     "門が新しく建て替えられたから",
+     "地震や火事などの災がつづいて起ったから",
+     "祭りが中止になったから",
+     "雨が特に強かったから"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 何故かと云うと…地震とか辻風とか火事とか饑饉とか云う災がつづいて起った. Lựa chọn 1 sai vì không nói cổng được xây lại. Lựa chọn 3 sai vì không nhắc lễ hội. Lựa chọn 4 sai vì mưa chỉ là bối cảnh, không phải nguyên nhân được nêu cho sự vắng người."
+   }
+  ],
+  "source": "青空文庫: 芥川龍之介「羅生門」 https://www.aozora.gr.jp/cards/000879/card127.html",
+  "license": "Public domain (tác giả mất trên 70 năm)"
+ },
+ {
+  "id": "rd-02",
+  "title": "草枕（冒頭）",
+  "level": "N1",
+  "passage_jp": "山路を登りながら、こう考えた。智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ。とかくに人の世は住みにくい。住みにくさが高じると、安い所へ引き越したくなる。どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る。人の世を作ったものは神でもなければ鬼でもない。やはり向う三軒両隣りにちらちらするただの人である。ただの人が作った人の世が住みにくいからとて、越す国はあるまい。あれば人でなしの国へ行くばかりだ。人でなしの国は人の世よりもなお住みにくかろう。越す事のならぬ世が住みにくければ、住みにくい所をどれほどか、寛容て、束の間の命を、束の間でも住みよくせねばならぬ。ここに詩人という天職が出来て、ここに画家という使命が降る。",
+  "vocab": [
+   {
+    "word": "山路",
+    "reading": "やまみち",
+    "meaning_vi": "đường núi"
+   },
+   {
+    "word": "智",
+    "reading": "ち",
+    "meaning_vi": "trí tuệ, sự khôn ngoan tính toán"
+   },
+   {
+    "word": "角が立つ",
+    "reading": "かどがたつ",
+    "meaning_vi": "gây va chạm, làm người khác khó chịu"
+   },
+   {
+    "word": "棹さす",
+    "reading": "さおさす",
+    "meaning_vi": "chèo thuyền; bóng: nương theo, thuận theo"
+   },
+   {
+    "word": "意地を通す",
+    "reading": "いじをとおす",
+    "meaning_vi": "khăng khăng giữ ý mình, cố chấp"
+   },
+   {
+    "word": "窮屈",
+    "reading": "きゅうくつ",
+    "meaning_vi": "gò bó, chật chội khó chịu"
+   },
+   {
+    "word": "高じる",
+    "reading": "こうじる",
+    "meaning_vi": "tăng lên, trở nên trầm trọng hơn"
+   },
+   {
+    "word": "悟る",
+    "reading": "さとる",
+    "meaning_vi": "ngộ ra, nhận ra chân lý"
+   },
+   {
+    "word": "人でなし",
+    "reading": "ひとでなし",
+    "meaning_vi": "kẻ không ra người, kẻ vô nhân tính"
+   }
+  ],
+  "questions": [
+   {
+    "q": "「智に働けば角が立つ」とはどういう意味か。",
+    "options": [
+     "頭を使いすぎると人とぶつかりやすくなる",
+     "知識が増えると体が強くなる",
+     "山道は角が多い",
+     "勉強すると詩が書ける"
+    ],
+    "answer": 0,
+    "explain_vi": "Đáp án đúng là lựa chọn 1: dùng trí tính toán quá mức thì dễ gây va chạm với người khác (角が立つ). Lựa chọn 2 sai vì không liên quan thể lực. Lựa chọn 3 hiểu 角 theo nghĩa đen góc đường, sai ngữ cảnh. Lựa chọn 4 là hệ quả ở câu sau về thơ, không phải nghĩa của cụm này."
+   },
+   {
+    "q": "筆者はどんな時に詩や画が生まれると言っているか。",
+    "options": [
+     "安い所へ引っ越した時",
+     "どこへ行っても世は住みにくいと悟った時",
+     "神に祈った時",
+     "山の頂上に着いた時"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る. Lựa chọn 1 là mong muốn trước khi ngộ ra, chưa phải điều kiện sinh thơ. Lựa chọn 3 và 4 không được nêu trong đoạn."
+   },
+   {
+    "q": "「人の世を作ったもの」について筆者はどう言っているか。",
+    "options": [
+     "神が作った",
+     "鬼が作った",
+     "ただの人が作った",
+     "詩人が作った"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là lựa chọn 3: やはり…ただの人である. Lựa chọn 1 và 2 bị phủ định trực tiếp (神でもなければ鬼でもない). Lựa chọn 4 sai vì nhà thơ là người làm cho đời dễ sống hơn, không phải người tạo ra cõi người trong câu này."
+   }
+  ],
+  "source": "青空文庫: 夏目漱石「草枕」 https://www.aozora.gr.jp/cards/000148/card776.html",
+  "license": "Public domain (tác giả mất trên 70 năm)"
+ },
+ {
+  "id": "rd-03",
+  "title": "銀河鉄道の夜（午后の授業）",
+  "level": "N2",
+  "passage_jp": "「ではみなさんは、そういうふうに川だと云われたり、乳の流れたあとだと云われたりしていたこのぼんやりと白いものがほんとうは何かご承知ですか。」先生は、黒板に吊した大きな黒い星座の図の、上から下へ白くけぶった銀河帯のようなところを指しながら、みんなに問をかけました。カムパネルラが手をあげました。それから四五人手をあげました。ジョバンニも手をあげようとして、急いでそのままやめました。たしかにあれがみんな星だと、いつか雑誌で読んだのでしたが、このごろはジョバンニはまるで毎日教室でもねむく、本を読むひまも読む本もないので、なんだかどんなこともよくわからないという気持ちがするのでした。",
+  "vocab": [
+   {
+    "word": "承知",
+    "reading": "しょうち",
+    "meaning_vi": "biết rõ, hiểu biết (kính ngữ: ご承知)"
+   },
+   {
+    "word": "ぼんやり",
+    "reading": "ぼんやり",
+    "meaning_vi": "mờ mờ, không rõ nét"
+   },
+   {
+    "word": "吊す",
+    "reading": "つるす",
+    "meaning_vi": "treo, mắc lên"
+   },
+   {
+    "word": "星座",
+    "reading": "せいざ",
+    "meaning_vi": "chòm sao"
+   },
+   {
+    "word": "銀河帯",
+    "reading": "ぎんがたい",
+    "meaning_vi": "dải Ngân Hà"
+   },
+   {
+    "word": "けぶる",
+    "reading": "けぶる",
+    "meaning_vi": "mờ khói, trông như phủ sương khói"
+   },
+   {
+    "word": "問をかける",
+    "reading": "といをかける",
+    "meaning_vi": "đặt câu hỏi"
+   },
+   {
+    "word": "ひま",
+    "reading": "ひま",
+    "meaning_vi": "thời gian rảnh"
+   }
+  ],
+  "questions": [
+   {
+    "q": "先生は何について質問したか。",
+    "options": [
+     "黒板の色について",
+     "ぼんやりと白い銀河の正体について",
+     "雑誌の内容について",
+     "カムパネルラの家について"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: thầy chỉ vào phần trắng mờ như dải Ngân Hà và hỏi nó thật sự là gì. Lựa chọn 1 sai vì màu bảng chỉ là chi tiết mô tả. Lựa chọn 3 sai vì tạp chí là thứ Giovanni từng đọc, không phải câu hỏi của thầy. Lựa chọn 4 không liên quan."
+   },
+   {
+    "q": "ジョバンニはなぜ手をあげるのをやめたか。",
+    "options": [
+     "先生に止められたから",
+     "答えが全く分からなかったから",
+     "知っていたはずなのに自信が持てなかったから",
+     "カムパネルラが先に答えたから"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là lựa chọn 3: cậu từng đọc tạp chí biết đó là sao, nhưng gần đây mệt mỏi, không có thời gian đọc sách nên cảm thấy mọi thứ mơ hồ, thiếu tự tin. Lựa chọn 1 sai vì thầy không ngăn. Lựa chọn 2 quá tuyệt đối vì cậu có biết. Lựa chọn 4 sai vì Campanella mới giơ tay, chưa trả lời."
+   },
+   {
+    "q": "このごろのジョバンニの様子として正しいものはどれか。",
+    "options": [
+     "毎日元気に本を読んでいる",
+     "教室でもねむく、本を読むひまがない",
+     "先生の質問にすぐ答えている",
+     "友達とよく遊んでいる"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2, đúng nguyên văn: まるで毎日教室でもねむく、本を読むひまも読む本もない. Lựa chọn 1 trái ngược. Lựa chọn 3 sai vì cậu ngừng giơ tay. Lựa chọn 4 không được nhắc."
+   }
+  ],
+  "source": "青空文庫: 宮沢賢治「銀河鉄道の夜」 https://www.aozora.gr.jp/cards/000081/card456.html",
+  "license": "Public domain (tác giả mất trên 70 năm)"
+ },
+ {
+  "id": "rd-04",
+  "title": "斜陽（朝の食堂）",
+  "level": "N2",
+  "passage_jp": "朝、食堂でスウプを一さじ、すっと吸ってお母さまが、「あ」と幽かな叫び声をお挙げになった。「髪の毛？」スウプに何か、イヤなものでも入っていたのかしら、と思った。「いいえ」お母さまは、何事も無かったように、またひらりと一さじ、スウプをお口に流し込み、すましてお顔を横に向け、お勝手の窓の、満開の山桜に視線を送り、そうしてお顔を横に向けたまま、またひらりと一さじ、スウプを小さなお唇のあいだに滑り込ませた。ヒラリ、という形容は、お母さまの場合、決して誇張では無い。婦人雑誌などに出ているお食事のいただき方などとは、てんでまるで、違っていらっしゃる。弟の直治がいつか、お酒を飲みながら、姉の私に向ってこう言った事がある。",
+  "vocab": [
+   {
+    "word": "スウプ",
+    "reading": "すうぷ",
+    "meaning_vi": "súp (cách viết cũ của スープ)"
+   },
+   {
+    "word": "一さじ",
+    "reading": "ひとさじ",
+    "meaning_vi": "một thìa"
+   },
+   {
+    "word": "幽か",
+    "reading": "かすか",
+    "meaning_vi": "mờ nhạt, khẽ, yếu ớt"
+   },
+   {
+    "word": "お勝手",
+    "reading": "おかって",
+    "meaning_vi": "nhà bếp, chỗ nấu ăn"
+   },
+   {
+    "word": "満開",
+    "reading": "まんかい",
+    "meaning_vi": "nở rộ đầy (hoa)"
+   },
+   {
+    "word": "視線を送る",
+    "reading": "しせんをおくる",
+    "meaning_vi": "đưa mắt nhìn về phía"
+   },
+   {
+    "word": "滑り込ませる",
+    "reading": "すべりこませる",
+    "meaning_vi": "lùa vào, đưa khéo vào"
+   },
+   {
+    "word": "形容",
+    "reading": "けいよう",
+    "meaning_vi": "từ miêu tả, cách diễn đạt"
+   },
+   {
+    "word": "誇張",
+    "reading": "こちょう",
+    "meaning_vi": "phóng đại, nói quá"
+   }
+  ],
+  "questions": [
+   {
+    "q": "「私」はお母さまの叫び声を聞いて最初に何を思ったか。",
+    "options": [
+     "山桜が咲いたと思った",
+     "スウプに髪の毛などイヤなものが入っていたのかと思った",
+     "お母さまが病気になったと思った",
+     "弟が帰って来たと思った"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: người kể hỏi 髪の毛？ và nghĩ hay trong súp có thứ khó chịu gì. Lựa chọn 1 là cảnh mẹ nhìn sau đó, không phải suy nghĩ đầu tiên. Lựa chọn 3 và 4 không có trong đoạn."
+   },
+   {
+    "q": "お母さまは叫んだ後どうしたか。",
+    "options": [
+     "食堂を出て行った",
+     "何事も無かったようにスウプを飲み続けた",
+     "私を叱った",
+     "窓を閉めた"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 何事も無かったように、またひらりと一さじ…流し込み. Lựa chọn 1, 3, 4 đều không xảy ra; mẹ chỉ quay mặt nhìn hoa anh đào núi ngoài cửa sổ bếp và tiếp tục ăn."
+   },
+   {
+    "q": "「ヒラリ」という形容について筆者はどう言っているか。",
+    "options": [
+     "お母さまの場合、誇張である",
+     "お母さまの場合、決して誇張では無い",
+     "弟にだけ当てはまる",
+     "山桜の形容である"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2, đúng câu cuối đoạn. Lựa chọn 1 trái ngược. Lựa chọn 3 sai vì từ này miêu tả động tác ăn của mẹ. Lựa chọn 4 sai vì ヒラリ tả cử chỉ đưa thìa súp, không tả hoa."
+   }
+  ],
+  "source": "青空文庫: 太宰治「斜陽」 https://www.aozora.gr.jp/cards/000035/card1565.html",
+  "license": "Public domain (tác giả mất trên 70 năm)"
+ },
+ {
+  "id": "rd-05",
+  "title": "たけくらべ（大音寺前）",
+  "level": "N1",
+  "passage_jp": "廻れば大門の見返り柳いと長けれど、お齒ぐろ溝に燈火うつる三階の騷ぎも手に取る如く、明けくれなしの車の行來にはかり知られぬ全盛をうらなひて、大音寺前と名は佛くさけれど、さりとは陽氣の町と住みたる人の申き、三嶋神社の角をまがりてより是れぞと見ゆる大厦もなく、かたぶく軒端の十軒長屋二十軒長や、商ひはかつふつ利かぬ處とて半さしたる雨戸の外に、あやしき形に紙を切りなして、胡粉ぬりくり彩色のある田樂みるやう、裏にはりたる串のさまもをかし、一軒ならず二軒ならず、朝日に干して夕日に仕舞ふ手當ことごとしく、一家内これにかかりて夫れは何ぞと問ふに、知らずや霜月酉の日例の神社に欲深樣のかつぎ給ふ是れぞ熊手の下ごしらへといふ。",
+  "vocab": [
+   {
+    "word": "大門",
+    "reading": "おおもん",
+    "meaning_vi": "cổng lớn (cổng vào khu Yoshiwara)"
+   },
+   {
+    "word": "見返り柳",
+    "reading": "みかえりやなぎ",
+    "meaning_vi": "cây liễu ở cổng lớn, nơi khách quay đầu nhìn lại"
+   },
+   {
+    "word": "燈火",
+    "reading": "とうか",
+    "meaning_vi": "ánh đèn, đèn lửa"
+   },
+   {
+    "word": "全盛",
+    "reading": "ぜんせい",
+    "meaning_vi": "thời kỳ hưng thịnh nhất"
+   },
+   {
+    "word": "陽氣",
+    "reading": "ようき",
+    "meaning_vi": "vui vẻ, rộn ràng, náo nhiệt (陽気)"
+   },
+   {
+    "word": "長屋",
+    "reading": "ながや",
+    "meaning_vi": "dãy nhà ở san sát, nhà trọ dài"
+   },
+   {
+    "word": "雨戸",
+    "reading": "あまど",
+    "meaning_vi": "cửa che mưa bằng gỗ"
+   },
+   {
+    "word": "胡粉",
+    "reading": "ごふん",
+    "meaning_vi": "bột trắng (phấn trắng dùng sơn/tô)"
+   },
+   {
+    "word": "熊手",
+    "reading": "くまで",
+    "meaning_vi": "cái cào tre trang trí cầu may, bán ở lễ hội酉の市"
+   },
+   {
+    "word": "下ごしらへ",
+    "reading": "したごしらえ",
+    "meaning_vi": "chuẩn bị trước, làm sẵn (下ごしらえ)"
+   }
+  ],
+  "questions": [
+   {
+    "q": "大音寺前という町は、住む人の言葉でどう言われているか。",
+    "options": [
+     "静かで寂しい町",
+     "名前は仏くさいが陽気な町",
+     "商売が盛んな大都会",
+     "神社のない町"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 大音寺前と名は佛くさけれど、さりとは陽氣の町と住みたる人の申き. Lựa chọn 1 trái với 陽氣 (rộn ràng). Lựa chọn 3 sai vì đoạn nói không có nhà lớn, buôn bán không thuận lợi. Lựa chọn 4 sai vì có nhắc 三嶋神社."
+   },
+   {
+    "q": "三嶋神社の角を曲がると、どんな家並みが見えるか。",
+    "options": [
+     "立派な大邸宅が並んでいる",
+     "かたぶく軒端の長屋が並んでいる",
+     "新しい商店街が広がっている",
+     "学校と病院が並んでいる"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 是れぞと見ゆる大厦もなく、かたぶく軒端の十軒長屋二十軒長や. Lựa chọn 1 bị phủ định (không có nhà lớn). Lựa chọn 3 và 4 không được nhắc."
+   },
+   {
+    "q": "人々が朝日に干して夕日に仕舞っているものは何の準備か。",
+    "options": [
+     "正月の門松",
+     "熊手の下ごしらえ",
+     "夏祭りの提灯",
+     "結婚式の衣装"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: cuối đoạn giải thích đó là 熊手の下ごしらへ cho ngày 酉の日 tháng 霜月. Lựa chọn 1, 3, 4 không phải vật được chuẩn bị trong đoạn này."
+   }
+  ],
+  "source": "青空文庫: 樋口一葉「たけくらべ」 https://www.aozora.gr.jp/cards/000064/card389.html",
+  "license": "Public domain (tác giả mất trên 70 năm)"
+ },
+ {
+  "id": "rd-06",
+  "title": "朝の駅と小さな習慣",
+  "level": "N3",
+  "passage_jp": "毎朝、田中さんは七時二十分の電車に乗ります。駅までは自転車で十分かかりますが、雨の日はバスを使います。駅の売店では、いつも温かいお茶を買います。店員の佐藤さんは田中さんの顔を覚えていて、「今日も寒いですね」と声をかけてくれます。短い会話ですが、田中さんはそれで少し元気になります。電車の中では、携帯電話を見ないで本を読むことにしています。混んでいる日は立ったまま読みますが、座れた日は窓の外の景色も楽しみます。田中さんは、「一日の始まりを静かに過ごすと、仕事にも集中できる」と話しています。",
+  "vocab": [
+   {
+    "word": "売店",
+    "reading": "ばいてん",
+    "meaning_vi": "quầy bán hàng nhỏ, kiosk"
+   },
+   {
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning_vi": "nhân viên cửa hàng"
+   },
+   {
+    "word": "覚える",
+    "reading": "おぼえる",
+    "meaning_vi": "nhớ, ghi nhớ"
+   },
+   {
+    "word": "声をかける",
+    "reading": "こえをかける",
+    "meaning_vi": "lên tiếng chào hỏi, bắt chuyện"
+   },
+   {
+    "word": "会話",
+    "reading": "かいわ",
+    "meaning_vi": "cuộc trò chuyện"
+   },
+   {
+    "word": "混む",
+    "reading": "こむ",
+    "meaning_vi": "đông đúc, chật chội"
+   },
+   {
+    "word": "景色",
+    "reading": "けしき",
+    "meaning_vi": "phong cảnh"
+   },
+   {
+    "word": "集中する",
+    "reading": "しゅうちゅうする",
+    "meaning_vi": "tập trung"
+   }
+  ],
+  "questions": [
+   {
+    "q": "田中さんは雨の日、駅までどうやって行きますか。",
+    "options": [
+     "自転車で行ききます",
+     "バスを使います",
+     "歩いて行きます",
+     "タクシーを使います"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 雨の日はバスを使います. Lựa chọn 1 là ngày thường. Lựa chọn 3 và 4 không được nhắc trong bài."
+   },
+   {
+    "q": "田中さんが少し元気になるのはなぜですか。",
+    "options": [
+     "お茶が安いから",
+     "店員と短い会話をするから",
+     "電車で座れるから",
+     "本が面白いから"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 短い会話ですが…それで少し元気になります. Lựa chọn 1 sai vì không nói giá trà. Lựa chọn 3 và 4 là thói quen khác, không phải lý do được nêu cho việc thấy khỏe hơn."
+   },
+   {
+    "q": "田中さんは電車の中で何をすることにしていますか。",
+    "options": [
+     "携帯電話を見る",
+     "寝る",
+     "本を読む",
+     "音楽を聞く"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là lựa chọn 3: 携帯電話を見ないで本を読むことにしています. Lựa chọn 1 trái ngược vì anh cố ý không xem điện thoại. Lựa chọn 2 và 4 không có trong bài."
+   }
+  ],
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "rd-07",
+  "title": "リモートワークの工夫",
+  "level": "N3",
+  "passage_jp": "山本さんの会社では、週に二日、家で仕事をすることができます。家では静かに集中できますが、困ることもあります。例えば、資料の意味が分からないとき、すぐに隣の人に聞けません。また、一日中一人でいると、仕事の進み具合が分からなくなります。そこで山本さんは、朝にその日の予定をチームのチャットに書くことにしました。終わった仕事には印を付け、困ったことは早めに相談します。上司は「見えないからこそ、連絡を大切にしよう」と言っています。山本さんは、家でも会社でも、相手を思う気持ちが仕事を進めると感じています。",
+  "vocab": [
+   {
+    "word": "資料",
+    "reading": "しりょう",
+    "meaning_vi": "tài liệu"
+   },
+   {
+    "word": "進み具合",
+    "reading": "すすみぐあい",
+    "meaning_vi": "tiến độ, mức độ tiến triển"
+   },
+   {
+    "word": "予定",
+    "reading": "よてい",
+    "meaning_vi": "kế hoạch, lịch trình"
+   },
+   {
+    "word": "印を付ける",
+    "reading": "しるしをつける",
+    "meaning_vi": "đánh dấu"
+   },
+   {
+    "word": "相談する",
+    "reading": "そうだんする",
+    "meaning_vi": "trao đổi, bàn bạc, hỏi ý kiến"
+   },
+   {
+    "word": "上司",
+    "reading": "じょうし",
+    "meaning_vi": "cấp trên"
+   },
+   {
+    "word": "連絡",
+    "reading": "れんらく",
+    "meaning_vi": "liên lạc"
+   },
+   {
+    "word": "相手を思う",
+    "reading": "あいてをおもう",
+    "meaning_vi": "nghĩ cho đối phương, quan tâm đến người kia"
+   }
+  ],
+  "questions": [
+   {
+    "q": "家で仕事をするとき、山本さんが困ることは何ですか。",
+    "options": [
+     "家がうるさいこと",
+     "分からないことをすぐに隣の人に聞けないこと",
+     "電車が混むこと",
+     "給料が下がること"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2, đúng ví dụ trong bài. Lựa chọn 1 trái ngược vì ở nhà yên tĩnh. Lựa chọn 3 và 4 không được nhắc."
+   },
+   {
+    "q": "山本さんは困らないように何をすることにしましたか。",
+    "options": [
+     "毎日会社へ行く",
+     "朝に予定をチャットに書き、困ったことは早めに相談する",
+     "仕事を減らす",
+     "上司に連絡しない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 朝にその日の予定を…書き、困ったことは早めに相談します. Lựa chọn 1 trái với chế độ làm ở nhà hai ngày. Lựa chọn 3 không có. Lựa chọn 4 trái với lời cấp trên coi trọng liên lạc."
+   },
+   {
+    "q": "上司の言葉の意味として正しいものはどれですか。",
+    "options": [
+     "見えないときは連絡しなくてよい",
+     "見えないときこそ連絡が大切だ",
+     "家では仕事をしなくてよい",
+     "予定は書かなくてよい"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 見えないからこそ、連絡を大切にしよう. Lựa chọn 1 và 4 trái ngược. Lựa chọn 3 sai vì làm ở nhà vẫn là làm việc."
+   }
+  ],
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "rd-08",
+  "title": "高齢化する町と支え合い",
+  "level": "N2",
+  "passage_jp": "日本の多くの町では、高齢者の割合が増え、若い世代が減っています。買い物や病院への移動が難しい高齢者にとって、地域の支えは欠かせません。ある町では、住民が交代で高齢者の買い物を手伝う仕組みを作りました。注文は電話でも受け付け、配達の際に短い会話も生まれます。単に物を届けるだけでなく、顔を合わせることで孤立を防ぐ効果もあります。一方で、担い手の不足や費用の問題も残されています。持続可能な地域づくりには、行政の支援と住民の協力の両方が必要だと言えるでしょう。",
+  "vocab": [
+   {
+    "word": "高齢者",
+    "reading": "こうれいしゃ",
+    "meaning_vi": "người cao tuổi"
+   },
+   {
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning_vi": "tỉ lệ"
+   },
+   {
+    "word": "世代",
+    "reading": "せだい",
+    "meaning_vi": "thế hệ"
+   },
+   {
+    "word": "移動",
+    "reading": "いどう",
+    "meaning_vi": "di chuyển"
+   },
+   {
+    "word": "欠かせない",
+    "reading": "かかせない",
+    "meaning_vi": "không thể thiếu"
+   },
+   {
+    "word": "仕組み",
+    "reading": "しくみ",
+    "meaning_vi": "cơ chế, hệ thống tổ chức"
+   },
+   {
+    "word": "孤立",
+    "reading": "こりつ",
+    "meaning_vi": "sự cô lập"
+   },
+   {
+    "word": "担い手",
+    "reading": "にないて",
+    "meaning_vi": "người gánh vác, người đảm nhận"
+   },
+   {
+    "word": "持続可能",
+    "reading": "じぞくかのう",
+    "meaning_vi": "bền vững, có thể duy trì lâu dài"
+   },
+   {
+    "word": "行政",
+    "reading": "ぎょうせい",
+    "meaning_vi": "chính quyền, hành chính nhà nước"
+   }
+  ],
+  "questions": [
+   {
+    "q": "この町で作られた仕組みはどんなものか。",
+    "options": [
+     "高齢者が若者の買い物を手伝う仕組み",
+     "住民が交代で高齢者の買い物を手伝う仕組み",
+     "病院を新しく建てる仕組み",
+     "若者を町に呼び戻す仕組み"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 住民が交代で高齢者の買い物を手伝う仕組み. Lựa chọn 1 đảo ngược vai trò. Lựa chọn 3 và 4 không phải cơ chế được mô tả, dù bệnh viện và giới trẻ có được nhắc trong bối cảnh."
+   },
+   {
+    "q": "配達の際に顔を合わせることの効果として挙げられているものはどれか。",
+    "options": [
+     "費用が安くなる",
+     "孤立を防ぐ",
+     "注文が増える",
+     "移動が速くなる"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 顔を合わせることで孤立を防ぐ効果もあります. Lựa chọn 1 sai vì chi phí vẫn là vấn đề còn tồn tại. Lựa chọn 3 và 4 không được nêu là hiệu quả."
+   },
+   {
+    "q": "筆者が最後に必要だと述べているものはどれか。",
+    "options": [
+     "行政の支援だけ",
+     "住民の協力だけ",
+     "行政の支援と住民の協力の両方",
+     "新しい病院の建設"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là lựa chọn 3: 行政の支援と住民の協力の両方が必要. Lựa chọn 1 và 2 chỉ lấy một nửa ý. Lựa chọn 4 không phải kết luận của bài."
+   }
+  ],
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "rd-09",
+  "title": "睡眠と記憶の科学",
+  "level": "N2",
+  "passage_jp": "眠っている間、脳は休んでいるだけではありません。研究によると、睡眠中には昼間に学んだ情報が整理され、記憶として定着しやすくなります。特に、深い眠りの段階では、脳の中で情報の取捨選択が行われ、大切な内容が残りやすいとされています。反対に、睡眠が不足すると注意力が下がり、新しいことを覚える力も弱まります。試験の前日に徹夜するよりも、十分に眠ってから復習する方が効果的だという指摘もあります。規則正しい睡眠は、健康だけでなく学習の質を支える基盤なのです。",
+  "vocab": [
+   {
+    "word": "脳",
+    "reading": "のう",
+    "meaning_vi": "não"
+   },
+   {
+    "word": "整理する",
+    "reading": "せいりする",
+    "meaning_vi": "sắp xếp, hệ thống hóa"
+   },
+   {
+    "word": "定着する",
+    "reading": "ていちゃくする",
+    "meaning_vi": "cố định, bám chặt, trở nên ổn định"
+   },
+   {
+    "word": "段階",
+    "reading": "だんかい",
+    "meaning_vi": "giai đoạn"
+   },
+   {
+    "word": "取捨選択",
+    "reading": "しゅしゃせんたく",
+    "meaning_vi": "chọn lọc giữ/bỏ"
+   },
+   {
+    "word": "不足する",
+    "reading": "ふそくする",
+    "meaning_vi": "thiếu hụt"
+   },
+   {
+    "word": "注意力",
+    "reading": "ちゅういりょく",
+    "meaning_vi": "khả năng chú ý"
+   },
+   {
+    "word": "徹夜する",
+    "reading": "てつやする",
+    "meaning_vi": "thức trắng đêm"
+   },
+   {
+    "word": "規則正しい",
+    "reading": "きそくただしい",
+    "meaning_vi": "điều độ, đúng quy luật"
+   },
+   {
+    "word": "基盤",
+    "reading": "きばん",
+    "meaning_vi": "nền tảng"
+   }
+  ],
+  "questions": [
+   {
+    "q": "睡眠中、脳では何が起こるとされているか。",
+    "options": [
+     "何も起こらない",
+     "学んだ情報が整理され、記憶として定着しやすくなる",
+     "昼間の記憶がすべて消える",
+     "体だけが休み、脳は働かない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 睡眠中には…情報が整理され、記憶として定着しやすくなります. Lựa chọn 1 và 4 bị phủ định ngay câu đầu. Lựa chọn 3 sai vì chỉ có chọn lọc giữ lại nội dung quan trọng, không xóa hết."
+   },
+   {
+    "q": "睡眠が不足するとどうなるか。",
+    "options": [
+     "注意力が上がる",
+     "新しいことを覚える力が弱まる",
+     "記憶が定着しやすくなる",
+     "学習の質が上がる"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 睡眠が不足すると注意力が下がり、新しいことを覚える力も弱まります. Các lựa chọn còn lại đều trái ngược với nội dung bài."
+   },
+   {
+    "q": "試験前の過ごし方として筆者が勧める方向はどれか。",
+    "options": [
+     "前日に徹夜して詰め込む",
+     "十分に眠ってから復習する",
+     "睡眠を削って問題を解く",
+     "復習せずに寝るだけにする"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 徹夜するよりも、十分に眠ってから復習する方が効果的. Lựa chọn 1 và 3 là cách bài phê phán. Lựa chọn 4 sai vì bài vẫn nhấn mạnh ôn tập sau khi ngủ đủ."
+   }
+  ],
+  "source": "tự soạn",
+  "license": "tự soạn"
+ },
+ {
+  "id": "rd-10",
+  "title": "季節を味わう日本の食文化",
+  "level": "N1",
+  "passage_jp": "日本の食文化には、季節の移ろいを味わう感性が色濃く表れています。春には山菜や桜の香り、夏には清涼感のある食材、秋には実りの豊かさ、冬には体を温める料理が重んじられます。旬の食材は味がよいだけでなく、その時期にしか出会えないという一期一会の感覚をもたらします。器や盛り付けにも季節感が取り入れられ、食事は単なる栄養補給ではなく、自然と向き合う営みとなります。忙しい日常の中でも、食卓に季節を取り入れることは、時間の流れを意識し、心を整える手がかりになるのです。",
+  "vocab": [
+   {
+    "word": "移ろい",
+    "reading": "うつろい",
+    "meaning_vi": "sự chuyển dời, biến đổi theo thời gian"
+   },
+   {
+    "word": "感性",
+    "reading": "かんせい",
+    "meaning_vi": "cảm tính, khả năng cảm nhận tinh tế"
+   },
+   {
+    "word": "色濃い",
+    "reading": "いろこい",
+    "meaning_vi": "đậm nét, thể hiện rõ rệt"
+   },
+   {
+    "word": "山菜",
+    "reading": "さんさい",
+    "meaning_vi": "rau rừng, rau dại ăn được"
+   },
+   {
+    "word": "清涼感",
+    "reading": "せいりょうかん",
+    "meaning_vi": "cảm giác mát mẻ, sảng khoái"
+   },
+   {
+    "word": "実り",
+    "reading": "みのり",
+    "meaning_vi": "sự kết trái, mùa thu hoạch"
+   },
+   {
+    "word": "旬",
+    "reading": "しゅん",
+    "meaning_vi": "mùa ngon nhất, đúng vụ"
+   },
+   {
+    "word": "一期一会",
+    "reading": "いちごいちえ",
+    "meaning_vi": "mỗi cuộc gặp là duy nhất không lặp lại"
+   },
+   {
+    "word": "器",
+    "reading": "うつわ",
+    "meaning_vi": "đồ đựng, bát đĩa"
+   },
+   {
+    "word": "営み",
+    "reading": "いとなみ",
+    "meaning_vi": "hoạt động, việc làm thường ngày"
+   }
+  ],
+  "questions": [
+   {
+    "q": "日本の食文化の特徴として筆者が挙げているものはどれか。",
+    "options": [
+     "一年中同じ食材を使うこと",
+     "季節の移ろいを味わう感性が表れていること",
+     "栄養補給だけを目的とすること",
+     "器を一切使わないこと"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: 季節の移ろいを味わう感性が色濃く表れています. Lựa chọn 1 trái ngược vì mỗi mùa có nguyên liệu riêng. Lựa chọn 3 bị phủ định (単なる栄養補給ではなく). Lựa chọn 4 sai vì bài nói đồ đựng và cách bày cũng mang cảm giác mùa."
+   },
+   {
+    "q": "旬の食材がもたらすものとして述べられているものはどれか。",
+    "options": [
+     "一年中手に入る安心感",
+     "その時期にしか出会えないという感覚",
+     "安さだけの魅力",
+     "調理の手間を省く効果"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2: その時期にしか出会えないという一期一会の感覚. Lựa chọn 1 trái ngược tính mùa vụ. Lựa chọn 3 và 4 không được nêu."
+   },
+   {
+    "q": "食卓に季節を取り入れることの意義として正しいものはどれか。",
+    "options": [
+     "食事の時間を短くすること",
+     "時間の流れを意識し、心を整える手がかりになること",
+     "栄養を減らすこと",
+     "自然を避けること"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là lựa chọn 2, đúng câu cuối bài. Lựa chọn 1 không được nhắc. Lựa chọn 3 trái ý. Lựa chọn 4 trái ngược vì ăn uống là hoạt động đối diện với thiên nhiên."
+   }
+  ],
+  "source": "tự soạn",
+  "license": "tự soạn"
+ }
+]
